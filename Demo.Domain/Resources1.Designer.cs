@@ -44,5 +44,59 @@ namespace Demo.Domain {
                 resourceCulture = value;
             }
         }
+        
+        internal static string test1 {
+            get {
+                return ResourceManager.GetString("test1", resourceCulture);
+            }
+        }
+        
+        internal static string test2 {
+            get {
+                return ResourceManager.GetString("test2", resourceCulture);
+            }
+        }
+        
+        internal static string test3 {
+            get {
+                return ResourceManager.GetString("test3", resourceCulture);
+            }
+        }
+        
+        internal static string test4 {
+            get {
+                return ResourceManager.GetString("test4", resourceCulture);
+            }
+        }
+        
+        internal static string test5 {
+            get {
+                return ResourceManager.GetString("test5", resourceCulture);
+            }
+        }
+        
+        internal static string test6 {
+            get {
+                return ResourceManager.GetString("test6", resourceCulture);
+            }
+        }
+        
+        internal static string test7 {
+            get {
+                return ResourceManager.GetString("test7", resourceCulture);
+            }
+        }
+        
+        internal static string test8 {
+            get {
+                return ResourceManager.GetString("test8", resourceCulture);
+            }
+        }
+        
+        internal static string test9 {
+            get {
+                return ResourceManager.GetString("test9", resourceCulture);
+            }
+        }
     }
 }

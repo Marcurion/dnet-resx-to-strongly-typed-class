@@ -18,4 +18,37 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
+    <data name="test1" xml:space="preserve">
+        <value>testing</value>
+    </data>
+    <data name="test2" xml:space="preserve">
+        <value />
+    </data>
+    <data name="test3" xml:space="preserve">
+        <value />
+    </data>
+    <data name="test4" xml:space="preserve">
+        <value />
+    </data>
+    <data name="test5" xml:space="preserve">
+        <value>test thing</value>
+    </data>
+    <data name="test6" xml:space="preserve">
+        <value>must</value>
+    </data>
+    <data name="test7" xml:space="preserve">
+        <value />
+    </data>
+    <data name="test8" xml:space="preserve">
+        <value />
+    </data>
+    <data name="test9" xml:space="preserve">
+        <value> echo</value>
+    </data>
+    <data name="UserGreeting" xml:space="preserve" params="userName">
+        <value>Hello {0}, welcome to our application!</value>
+    </data>
+    <data name="MessageWithTwoParams" xml:space="preserve" params="userName, messageCount">
+        <value>User {0} has {1} messages</value>
+    </data>
 </root>

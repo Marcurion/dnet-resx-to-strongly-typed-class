@@ -5,6 +5,7 @@
         <LangVersion>latest</LangVersion>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
+        <!-- Generate copies of source generated files on file system for review purposes -->
         <EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
         <CompilerGeneratedFilesOutputPath>Generated\$(TargetFramework)</CompilerGeneratedFilesOutputPath>
     </PropertyGroup>
@@ -15,29 +16,74 @@
 	</ItemGroup>
     
     <ItemGroup>
+        <!-- Do not make these files count towards compilation they are only included as part of the file system for review purposes, the actual ones that count towards compilation are listed in Rider under Demo.Domain->Dependencies->.Net 8.0->SourceGenerators -->
         <Compile Remove="$(CompilerGeneratedFilesOutputPath)/**/*.cs"></Compile>
         <Folder Include="Generated\**" />
-        <Compile Update="MyResource.Designer.cs">
-          <DesignTime>True</DesignTime>
-          <AutoGen>True</AutoGen>
-          <DependentUpon>MyResource.resx</DependentUpon>
-        </Compile>
+        <!-- This setup for .resx files is possible but optional, see Performance*.resx files -->
         <Compile Update="Resources1.Designer.cs">
           <DesignTime>True</DesignTime>
           <AutoGen>True</AutoGen>
           <DependentUpon>Resources1.resx</DependentUpon>
         </Compile>
+        <Compile Update="Resources1.de.Designer.cs">
+          <DesignTime>True</DesignTime>
+          <AutoGen>True</AutoGen>
+          <DependentUpon>Resources1.de.resx</DependentUpon>
+        </Compile>
+        <Compile Update="Resources2.Designer.cs">
+          <DesignTime>True</DesignTime>
+          <AutoGen>True</AutoGen>
+          <DependentUpon>Resources2.resx</DependentUpon>
+        </Compile>
+        <Compile Update="Resources2.de.Designer.cs">
+          <DesignTime>True</DesignTime>
+          <AutoGen>True</AutoGen>
+          <DependentUpon>Resources2.de.resx</DependentUpon>
+        </Compile>
     </ItemGroup>
     
     <ItemGroup>
-      <EmbeddedResource Update="MyResource.resx">
-        <Generator>ResXFileCodeGenerator</Generator>
-        <LastGenOutput>MyResource.Designer.cs</LastGenOutput>
-      </EmbeddedResource>
-      <EmbeddedResource Update="Resources1.resx">
+      <EmbeddedResource Update="Resources1.resx" />
+      <AdditionalFiles Include="Resources1.resx">
         <Generator>ResXFileCodeGenerator</Generator>
         <LastGenOutput>Resources1.Designer.cs</LastGenOutput>
-      </EmbeddedResource>
+      </AdditionalFiles>
+      <EmbeddedResource Update="Resources1.de.resx" >
+          <DependentUpon>Resource1.resx</DependentUpon>
+              </EmbeddedResource>
+      <AdditionalFiles Include="Resources1.de.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>Resources1.de.Designer.cs</LastGenOutput>
+      </AdditionalFiles>
+      <EmbeddedResource Remove="Resources2.resx" />
+      <AdditionalFiles Include="Resources2.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>Resources2.Designer.cs</LastGenOutput>
+      </AdditionalFiles>
+      <EmbeddedResource Remove="Resources2.de.resx" />
+      <AdditionalFiles Include="Resources2.de.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>Resources2.de.Designer.cs</LastGenOutput>
+      </AdditionalFiles>
+      
+      <!-- Performance test files -->
+      <AdditionalFiles Include="Performance1.resx" />
+      <AdditionalFiles Include="Performance1.de.resx" />
+      <AdditionalFiles Include="Performance1.es.resx" />
+      <AdditionalFiles Include="Performance1.fr.resx" />
+      <AdditionalFiles Include="Performance1.it.resx" />
+      
+      <AdditionalFiles Include="Performance2.resx" />
+      <AdditionalFiles Include="Performance2.de.resx" />
+      <AdditionalFiles Include="Performance2.es.resx" />
+      <AdditionalFiles Include="Performance2.fr.resx" />
+      <AdditionalFiles Include="Performance2.it.resx" />
+      
+      <AdditionalFiles Include="Performance3.resx" />
+      <AdditionalFiles Include="Performance3.de.resx" />
+      <AdditionalFiles Include="Performance3.es.resx" />
+      <AdditionalFiles Include="Performance3.fr.resx" />
+      <AdditionalFiles Include="Performance3.it.resx" />
     </ItemGroup>
 
 </Project>

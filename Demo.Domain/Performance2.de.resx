@@ -1,0 +1,3021 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+            
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="Entry0001" xml:space="preserve">
+        <value>Anwendung willkommen fehler fenster hallo</value>
+    </data>
+    <data name="Entry0002" xml:space="preserve">
+        <value>Nachricht welt fehler</value>
+    </data>
+    <data name="Entry0003" xml:space="preserve">
+        <value>Menü benutzer willkommen prozess</value>
+    </data>
+    <data name="Entry0004" xml:space="preserve">
+        <value>{2} {0} System erfolg fenster hallo daten {1}</value>
+    </data>
+    <data name="Entry0005" xml:space="preserve">
+        <value>Menü information schnittstelle warnung anwendung fehler {0}</value>
+    </data>
+    <data name="Entry0006" xml:space="preserve">
+        <value>Daten fehler warnung erfolg schnittstelle anwendung</value>
+    </data>
+    <data name="Entry0007" xml:space="preserve">
+        <value>Hallo nachricht fehler information system</value>
+    </data>
+    <data name="Entry0008" xml:space="preserve">
+        <value>Prozess menü hallo system benutzer anwendung</value>
+    </data>
+    <data name="Entry0009" xml:space="preserve">
+        <value>Warnung erfolg welt prozess dialog</value>
+    </data>
+    <data name="Entry0010" xml:space="preserve">
+        <value>{2} {0} Benutzer willkommen welt nachricht {1} {3}</value>
+    </data>
+    <data name="Entry0011" xml:space="preserve">
+        <value>Fenster information prozess system anwendung erfolg</value>
+    </data>
+    <data name="Entry0012" xml:space="preserve">
+        <value>Schaltfläche benutzer</value>
+    </data>
+    <data name="Entry0013" xml:space="preserve">
+        <value>Hallo schaltfläche fenster menü symbolleiste status</value>
+    </data>
+    <data name="Entry0014" xml:space="preserve">
+        <value>Nachricht schnittstelle welt</value>
+    </data>
+    <data name="Entry0015" xml:space="preserve">
+        <value>Status nachricht welt benutzer</value>
+    </data>
+    <data name="Entry0016" xml:space="preserve">
+        <value>Fehler willkommen prozess</value>
+    </data>
+    <data name="Entry0017" xml:space="preserve">
+        <value>{2} {0} Schnittstelle fenster hallo menü {1}</value>
+    </data>
+    <data name="Entry0018" xml:space="preserve">
+        <value>Fenster status anwendung welt dialog nachricht</value>
+    </data>
+    <data name="Entry0019" xml:space="preserve">
+        <value>Nachricht status symbolleiste {0} {1} {2} {3}</value>
+    </data>
+    <data name="Entry0020" xml:space="preserve">
+        <value>Menü symbolleiste prozess schnittstelle anwendung erfolg</value>
+    </data>
+    <data name="Entry0021" xml:space="preserve">
+        <value>Menü prozess fenster</value>
+    </data>
+    <data name="Entry0022" xml:space="preserve">
+        <value>Symbolleiste benutzer schaltfläche nachricht menü willkommen</value>
+    </data>
+    <data name="Entry0023" xml:space="preserve">
+        <value>Welt information menü benutzer</value>
+    </data>
+    <data name="Entry0024" xml:space="preserve">
+        <value>Nachricht anwendung welt prozess daten fehler</value>
+    </data>
+    <data name="Entry0025" xml:space="preserve">
+        <value>Erfolg status dialog warnung</value>
+    </data>
+    <data name="Entry0026" xml:space="preserve">
+        <value>Anwendung schaltfläche welt</value>
+    </data>
+    <data name="Entry0027" xml:space="preserve">
+        <value>Fenster fehler system daten dialog</value>
+    </data>
+    <data name="Entry0028" xml:space="preserve">
+        <value>{0} Hallo schaltfläche status dialog warnung {1}</value>
+    </data>
+    <data name="Entry0029" xml:space="preserve">
+        <value>Prozess welt hallo</value>
+    </data>
+    <data name="Entry0030" xml:space="preserve">
+        <value>Daten schaltfläche</value>
+    </data>
+    <data name="Entry0031" xml:space="preserve">
+        <value>Information menü</value>
+    </data>
+    <data name="Entry0032" xml:space="preserve">
+        <value>{2} Information daten benutzer prozess system status {0} {1}</value>
+    </data>
+    <data name="Entry0033" xml:space="preserve">
+        <value>Daten schaltfläche status</value>
+    </data>
+    <data name="Entry0034" xml:space="preserve">
+        <value>{0} Schnittstelle anwendung schaltfläche fehler menü {1} {2}</value>
+    </data>
+    <data name="Entry0035" xml:space="preserve">
+        <value>Fenster anwendung</value>
+    </data>
+    <data name="Entry0036" xml:space="preserve">
+        <value>Fehler willkommen menü information fenster dialog</value>
+    </data>
+    <data name="Entry0037" xml:space="preserve">
+        <value>Fenster nachricht schnittstelle</value>
+    </data>
+    <data name="Entry0038" xml:space="preserve">
+        <value>Willkommen system fenster anwendung hallo nachricht</value>
+    </data>
+    <data name="Entry0039" xml:space="preserve">
+        <value>Daten nachricht warnung</value>
+    </data>
+    <data name="Entry0040" xml:space="preserve">
+        <value>Status warnung nachricht hallo</value>
+    </data>
+    <data name="Entry0041" xml:space="preserve">
+        <value>Welt status information system nachricht fenster</value>
+    </data>
+    <data name="Entry0042" xml:space="preserve">
+        <value>Status nachricht</value>
+    </data>
+    <data name="Entry0043" xml:space="preserve">
+        <value>Information anwendung menü</value>
+    </data>
+    <data name="Entry0044" xml:space="preserve">
+        <value>Nachricht erfolg information</value>
+    </data>
+    <data name="Entry0045" xml:space="preserve">
+        <value>Warnung schaltfläche erfolg willkommen</value>
+    </data>
+    <data name="Entry0046" xml:space="preserve">
+        <value>Daten benutzer warnung</value>
+    </data>
+    <data name="Entry0047" xml:space="preserve">
+        <value>Schaltfläche schnittstelle status {0} {1}</value>
+    </data>
+    <data name="Entry0048" xml:space="preserve">
+        <value>Erfolg nachricht</value>
+    </data>
+    <data name="Entry0049" xml:space="preserve">
+        <value>Hallo benutzer prozess nachricht</value>
+    </data>
+    <data name="Entry0050" xml:space="preserve">
+        <value>Status daten nachricht anwendung</value>
+    </data>
+    <data name="Entry0051" xml:space="preserve">
+        <value>{2} {0} Benutzer daten status system prozess warnung {1}</value>
+    </data>
+    <data name="Entry0052" xml:space="preserve">
+        <value>Schaltfläche hallo schnittstelle prozess information system</value>
+    </data>
+    <data name="Entry0053" xml:space="preserve">
+        <value>{1} Erfolg information willkommen {0} {2}</value>
+    </data>
+    <data name="Entry0054" xml:space="preserve">
+        <value>Status erfolg fenster</value>
+    </data>
+    <data name="Entry0055" xml:space="preserve">
+        <value>Menü fehler</value>
+    </data>
+    <data name="Entry0056" xml:space="preserve">
+        <value>Status benutzer nachricht</value>
+    </data>
+    <data name="Entry0057" xml:space="preserve">
+        <value>{1} Hallo anwendung dialog menü {0}</value>
+    </data>
+    <data name="Entry0058" xml:space="preserve">
+        <value>Menü willkommen fehler</value>
+    </data>
+    <data name="Entry0059" xml:space="preserve">
+        <value>Anwendung hallo fenster</value>
+    </data>
+    <data name="Entry0060" xml:space="preserve">
+        <value>System fenster symbolleiste</value>
+    </data>
+    <data name="Entry0061" xml:space="preserve">
+        <value>{3} {0} Symbolleiste information schnittstelle willkommen schaltfläche anwendung {1} {2}</value>
+    </data>
+    <data name="Entry0062" xml:space="preserve">
+        <value>Symbolleiste daten benutzer</value>
+    </data>
+    <data name="Entry0063" xml:space="preserve">
+        <value>Schnittstelle hallo status anwendung daten schaltfläche</value>
+    </data>
+    <data name="Entry0064" xml:space="preserve">
+        <value>Schnittstelle willkommen</value>
+    </data>
+    <data name="Entry0065" xml:space="preserve">
+        <value>Warnung willkommen welt</value>
+    </data>
+    <data name="Entry0066" xml:space="preserve">
+        <value>Anwendung fehler willkommen benutzer menü daten</value>
+    </data>
+    <data name="Entry0067" xml:space="preserve">
+        <value>Information dialog schnittstelle welt</value>
+    </data>
+    <data name="Entry0068" xml:space="preserve">
+        <value>Hallo fehler willkommen dialog erfolg</value>
+    </data>
+    <data name="Entry0069" xml:space="preserve">
+        <value>Fenster erfolg prozess schnittstelle daten menü</value>
+    </data>
+    <data name="Entry0070" xml:space="preserve">
+        <value>Menü status daten schaltfläche dialog</value>
+    </data>
+    <data name="Entry0071" xml:space="preserve">
+        <value>Nachricht schnittstelle system welt menü</value>
+    </data>
+    <data name="Entry0072" xml:space="preserve">
+        <value>Information status</value>
+    </data>
+    <data name="Entry0073" xml:space="preserve">
+        <value>Dialog willkommen daten fehler hallo symbolleiste</value>
+    </data>
+    <data name="Entry0074" xml:space="preserve">
+        <value>Benutzer status dialog</value>
+    </data>
+    <data name="Entry0075" xml:space="preserve">
+        <value>Prozess information fenster daten erfolg benutzer</value>
+    </data>
+    <data name="Entry0076" xml:space="preserve">
+        <value>Information fenster nachricht</value>
+    </data>
+    <data name="Entry0077" xml:space="preserve">
+        <value>Benutzer status daten system fenster fehler</value>
+    </data>
+    <data name="Entry0078" xml:space="preserve">
+        <value>Nachricht menü symbolleiste</value>
+    </data>
+    <data name="Entry0079" xml:space="preserve">
+        <value>Willkommen status system</value>
+    </data>
+    <data name="Entry0080" xml:space="preserve">
+        <value>Status system</value>
+    </data>
+    <data name="Entry0081" xml:space="preserve">
+        <value>{0} Status erfolg schaltfläche welt anwendung {1} {2} {3}</value>
+    </data>
+    <data name="Entry0082" xml:space="preserve">
+        <value>Welt schaltfläche schnittstelle benutzer fenster</value>
+    </data>
+    <data name="Entry0083" xml:space="preserve">
+        <value>Benutzer welt status dialog hallo schnittstelle</value>
+    </data>
+    <data name="Entry0084" xml:space="preserve">
+        <value>Daten hallo benutzer prozess</value>
+    </data>
+    <data name="Entry0085" xml:space="preserve">
+        <value>Warnung system benutzer nachricht anwendung</value>
+    </data>
+    <data name="Entry0086" xml:space="preserve">
+        <value>Symbolleiste hallo status welt</value>
+    </data>
+    <data name="Entry0087" xml:space="preserve">
+        <value>Symbolleiste system erfolg warnung</value>
+    </data>
+    <data name="Entry0088" xml:space="preserve">
+        <value>{3} {1} {0} Schaltfläche willkommen nachricht benutzer {2}</value>
+    </data>
+    <data name="Entry0089" xml:space="preserve">
+        <value>{1} {0} Daten dialog fehler anwendung system</value>
+    </data>
+    <data name="Entry0090" xml:space="preserve">
+        <value>Menü fehler system hallo dialog schaltfläche</value>
+    </data>
+    <data name="Entry0091" xml:space="preserve">
+        <value>Menü symbolleiste daten anwendung dialog fehler</value>
+    </data>
+    <data name="Entry0092" xml:space="preserve">
+        <value>Daten fenster</value>
+    </data>
+    <data name="Entry0093" xml:space="preserve">
+        <value>Fehler daten prozess benutzer</value>
+    </data>
+    <data name="Entry0094" xml:space="preserve">
+        <value>Hallo schaltfläche anwendung fenster</value>
+    </data>
+    <data name="Entry0095" xml:space="preserve">
+        <value>Information fehler welt</value>
+    </data>
+    <data name="Entry0096" xml:space="preserve">
+        <value>Schnittstelle hallo status erfolg</value>
+    </data>
+    <data name="Entry0097" xml:space="preserve">
+        <value>Schaltfläche hallo fehler anwendung benutzer system</value>
+    </data>
+    <data name="Entry0098" xml:space="preserve">
+        <value>{2} {1} Fenster prozess {0} {3}</value>
+    </data>
+    <data name="Entry0099" xml:space="preserve">
+        <value>Menü hallo</value>
+    </data>
+    <data name="Entry0100" xml:space="preserve">
+        <value>Prozess welt hallo fenster</value>
+    </data>
+    <data name="Entry0101" xml:space="preserve">
+        <value>Information system erfolg status</value>
+    </data>
+    <data name="Entry0102" xml:space="preserve">
+        <value>Prozess nachricht information</value>
+    </data>
+    <data name="Entry0103" xml:space="preserve">
+        <value>Schnittstelle nachricht information symbolleiste schaltfläche erfolg</value>
+    </data>
+    <data name="Entry0104" xml:space="preserve">
+        <value>{0} Welt schaltfläche erfolg</value>
+    </data>
+    <data name="Entry0105" xml:space="preserve">
+        <value>Anwendung symbolleiste</value>
+    </data>
+    <data name="Entry0106" xml:space="preserve">
+        <value>{3} {2} {0} Schaltfläche schnittstelle {1}</value>
+    </data>
+    <data name="Entry0107" xml:space="preserve">
+        <value>Information schaltfläche nachricht willkommen system symbolleiste</value>
+    </data>
+    <data name="Entry0108" xml:space="preserve">
+        <value>Willkommen symbolleiste information erfolg benutzer</value>
+    </data>
+    <data name="Entry0109" xml:space="preserve">
+        <value>Schnittstelle prozess warnung fenster</value>
+    </data>
+    <data name="Entry0110" xml:space="preserve">
+        <value>Dialog fehler warnung information status</value>
+    </data>
+    <data name="Entry0111" xml:space="preserve">
+        <value>Schaltfläche hallo information anwendung</value>
+    </data>
+    <data name="Entry0112" xml:space="preserve">
+        <value>Dialog anwendung</value>
+    </data>
+    <data name="Entry0113" xml:space="preserve">
+        <value>Information warnung nachricht</value>
+    </data>
+    <data name="Entry0114" xml:space="preserve">
+        <value>System willkommen dialog hallo</value>
+    </data>
+    <data name="Entry0115" xml:space="preserve">
+        <value>Dialog erfolg prozess anwendung schaltfläche</value>
+    </data>
+    <data name="Entry0116" xml:space="preserve">
+        <value>Dialog nachricht</value>
+    </data>
+    <data name="Entry0117" xml:space="preserve">
+        <value>Status menü symbolleiste</value>
+    </data>
+    <data name="Entry0118" xml:space="preserve">
+        <value>Symbolleiste fenster dialog benutzer schaltfläche</value>
+    </data>
+    <data name="Entry0119" xml:space="preserve">
+        <value>Erfolg symbolleiste nachricht benutzer system fenster</value>
+    </data>
+    <data name="Entry0120" xml:space="preserve">
+        <value>Welt willkommen nachricht menü schaltfläche system</value>
+    </data>
+    <data name="Entry0121" xml:space="preserve">
+        <value>Status warnung benutzer menü schaltfläche</value>
+    </data>
+    <data name="Entry0122" xml:space="preserve">
+        <value>Information prozess schaltfläche dialog</value>
+    </data>
+    <data name="Entry0123" xml:space="preserve">
+        <value>Dialog warnung fehler daten erfolg</value>
+    </data>
+    <data name="Entry0124" xml:space="preserve">
+        <value>Information daten dialog welt menü {0}</value>
+    </data>
+    <data name="Entry0125" xml:space="preserve">
+        <value>Menü anwendung warnung willkommen nachricht</value>
+    </data>
+    <data name="Entry0126" xml:space="preserve">
+        <value>Information daten</value>
+    </data>
+    <data name="Entry0127" xml:space="preserve">
+        <value>Fenster daten dialog hallo</value>
+    </data>
+    <data name="Entry0128" xml:space="preserve">
+        <value>Erfolg willkommen</value>
+    </data>
+    <data name="Entry0129" xml:space="preserve">
+        <value>Hallo prozess erfolg</value>
+    </data>
+    <data name="Entry0130" xml:space="preserve">
+        <value>Welt warnung fehler menü information</value>
+    </data>
+    <data name="Entry0131" xml:space="preserve">
+        <value>Prozess benutzer</value>
+    </data>
+    <data name="Entry0132" xml:space="preserve">
+        <value>{1} {0} Hallo schaltfläche fenster status system {2} {3}</value>
+    </data>
+    <data name="Entry0133" xml:space="preserve">
+        <value>Symbolleiste status prozess</value>
+    </data>
+    <data name="Entry0134" xml:space="preserve">
+        <value>Schnittstelle symbolleiste hallo system</value>
+    </data>
+    <data name="Entry0135" xml:space="preserve">
+        <value>Dialog information fehler</value>
+    </data>
+    <data name="Entry0136" xml:space="preserve">
+        <value>Symbolleiste status schnittstelle dialog</value>
+    </data>
+    <data name="Entry0137" xml:space="preserve">
+        <value>Willkommen fehler fenster</value>
+    </data>
+    <data name="Entry0138" xml:space="preserve">
+        <value>Information warnung</value>
+    </data>
+    <data name="Entry0139" xml:space="preserve">
+        <value>System information daten fehler anwendung warnung</value>
+    </data>
+    <data name="Entry0140" xml:space="preserve">
+        <value>Dialog erfolg status fenster schnittstelle fehler</value>
+    </data>
+    <data name="Entry0141" xml:space="preserve">
+        <value>Warnung willkommen</value>
+    </data>
+    <data name="Entry0142" xml:space="preserve">
+        <value>Hallo prozess schnittstelle willkommen system</value>
+    </data>
+    <data name="Entry0143" xml:space="preserve">
+        <value>Information prozess dialog</value>
+    </data>
+    <data name="Entry0144" xml:space="preserve">
+        <value>Daten fenster willkommen warnung</value>
+    </data>
+    <data name="Entry0145" xml:space="preserve">
+        <value>Fenster information</value>
+    </data>
+    <data name="Entry0146" xml:space="preserve">
+        <value>Prozess information anwendung nachricht menü erfolg</value>
+    </data>
+    <data name="Entry0147" xml:space="preserve">
+        <value>Schnittstelle nachricht</value>
+    </data>
+    <data name="Entry0148" xml:space="preserve">
+        <value>Willkommen anwendung benutzer fehler schnittstelle hallo</value>
+    </data>
+    <data name="Entry0149" xml:space="preserve">
+        <value>{0} Anwendung schaltfläche benutzer schnittstelle {1} {2}</value>
+    </data>
+    <data name="Entry0150" xml:space="preserve">
+        <value>{2} Status dialog welt daten {0} {1}</value>
+    </data>
+    <data name="Entry0151" xml:space="preserve">
+        <value>Hallo fehler anwendung</value>
+    </data>
+    <data name="Entry0152" xml:space="preserve">
+        <value>System status erfolg information nachricht</value>
+    </data>
+    <data name="Entry0153" xml:space="preserve">
+        <value>Fenster willkommen fehler nachricht schaltfläche system</value>
+    </data>
+    <data name="Entry0154" xml:space="preserve">
+        <value>Nachricht prozess fehler status</value>
+    </data>
+    <data name="Entry0155" xml:space="preserve">
+        <value>Welt system symbolleiste information prozess</value>
+    </data>
+    <data name="Entry0156" xml:space="preserve">
+        <value>Information erfolg daten dialog menü</value>
+    </data>
+    <data name="Entry0157" xml:space="preserve">
+        <value>Schaltfläche fehler prozess</value>
+    </data>
+    <data name="Entry0158" xml:space="preserve">
+        <value>Symbolleiste system daten</value>
+    </data>
+    <data name="Entry0159" xml:space="preserve">
+        <value>Erfolg anwendung willkommen</value>
+    </data>
+    <data name="Entry0160" xml:space="preserve">
+        <value>Hallo erfolg</value>
+    </data>
+    <data name="Entry0161" xml:space="preserve">
+        <value>Information benutzer schnittstelle warnung hallo system {0} {1}</value>
+    </data>
+    <data name="Entry0162" xml:space="preserve">
+        <value>Anwendung schaltfläche dialog hallo prozess nachricht</value>
+    </data>
+    <data name="Entry0163" xml:space="preserve">
+        <value>Fehler anwendung dialog schaltfläche nachricht menü</value>
+    </data>
+    <data name="Entry0164" xml:space="preserve">
+        <value>Benutzer willkommen</value>
+    </data>
+    <data name="Entry0165" xml:space="preserve">
+        <value>Warnung nachricht fehler daten willkommen information</value>
+    </data>
+    <data name="Entry0166" xml:space="preserve">
+        <value>Fehler information fenster nachricht anwendung system</value>
+    </data>
+    <data name="Entry0167" xml:space="preserve">
+        <value>Daten prozess warnung</value>
+    </data>
+    <data name="Entry0168" xml:space="preserve">
+        <value>Prozess menü schaltfläche symbolleiste</value>
+    </data>
+    <data name="Entry0169" xml:space="preserve">
+        <value>Willkommen menü</value>
+    </data>
+    <data name="Entry0170" xml:space="preserve">
+        <value>Benutzer system warnung schnittstelle anwendung prozess</value>
+    </data>
+    <data name="Entry0171" xml:space="preserve">
+        <value>Willkommen symbolleiste nachricht schaltfläche warnung</value>
+    </data>
+    <data name="Entry0172" xml:space="preserve">
+        <value>Schnittstelle schaltfläche daten symbolleiste</value>
+    </data>
+    <data name="Entry0173" xml:space="preserve">
+        <value>Information nachricht menü schnittstelle</value>
+    </data>
+    <data name="Entry0174" xml:space="preserve">
+        <value>{1} {0} Menü daten fehler anwendung</value>
+    </data>
+    <data name="Entry0175" xml:space="preserve">
+        <value>Daten schaltfläche willkommen</value>
+    </data>
+    <data name="Entry0176" xml:space="preserve">
+        <value>Dialog schnittstelle warnung</value>
+    </data>
+    <data name="Entry0177" xml:space="preserve">
+        <value>Nachricht erfolg</value>
+    </data>
+    <data name="Entry0178" xml:space="preserve">
+        <value>Nachricht schaltfläche dialog</value>
+    </data>
+    <data name="Entry0179" xml:space="preserve">
+        <value>{2} Warnung fehler dialog fenster daten benutzer {0} {1}</value>
+    </data>
+    <data name="Entry0180" xml:space="preserve">
+        <value>Erfolg nachricht prozess schaltfläche dialog warnung</value>
+    </data>
+    <data name="Entry0181" xml:space="preserve">
+        <value>Dialog willkommen status prozess benutzer welt</value>
+    </data>
+    <data name="Entry0182" xml:space="preserve">
+        <value>Warnung erfolg status nachricht willkommen prozess</value>
+    </data>
+    <data name="Entry0183" xml:space="preserve">
+        <value>Hallo warnung</value>
+    </data>
+    <data name="Entry0184" xml:space="preserve">
+        <value>Menü benutzer prozess schaltfläche</value>
+    </data>
+    <data name="Entry0185" xml:space="preserve">
+        <value>Schnittstelle status anwendung welt willkommen</value>
+    </data>
+    <data name="Entry0186" xml:space="preserve">
+        <value>Prozess menü schaltfläche hallo</value>
+    </data>
+    <data name="Entry0187" xml:space="preserve">
+        <value>Hallo warnung willkommen system schnittstelle</value>
+    </data>
+    <data name="Entry0188" xml:space="preserve">
+        <value>Schaltfläche daten anwendung benutzer</value>
+    </data>
+    <data name="Entry0189" xml:space="preserve">
+        <value>Daten erfolg information fenster</value>
+    </data>
+    <data name="Entry0190" xml:space="preserve">
+        <value>Willkommen hallo menü schaltfläche</value>
+    </data>
+    <data name="Entry0191" xml:space="preserve">
+        <value>{0} Benutzer prozess schaltfläche menü fehler {1}</value>
+    </data>
+    <data name="Entry0192" xml:space="preserve">
+        <value>Fenster anwendung benutzer hallo erfolg</value>
+    </data>
+    <data name="Entry0193" xml:space="preserve">
+        <value>Welt dialog prozess nachricht</value>
+    </data>
+    <data name="Entry0194" xml:space="preserve">
+        <value>Information status</value>
+    </data>
+    <data name="Entry0195" xml:space="preserve">
+        <value>System anwendung hallo schnittstelle dialog benutzer</value>
+    </data>
+    <data name="Entry0196" xml:space="preserve">
+        <value>Information schaltfläche fehler symbolleiste</value>
+    </data>
+    <data name="Entry0197" xml:space="preserve">
+        <value>Status willkommen</value>
+    </data>
+    <data name="Entry0198" xml:space="preserve">
+        <value>Dialog hallo anwendung daten prozess</value>
+    </data>
+    <data name="Entry0199" xml:space="preserve">
+        <value>Erfolg schaltfläche menü fenster information prozess</value>
+    </data>
+    <data name="Entry0200" xml:space="preserve">
+        <value>Fenster daten prozess menü</value>
+    </data>
+    <data name="Entry0201" xml:space="preserve">
+        <value>{3} {1} {0} Fenster schnittstelle {2}</value>
+    </data>
+    <data name="Entry0202" xml:space="preserve">
+        <value>Dialog nachricht symbolleiste schnittstelle hallo status</value>
+    </data>
+    <data name="Entry0203" xml:space="preserve">
+        <value>{2} {1} Benutzer daten {0}</value>
+    </data>
+    <data name="Entry0204" xml:space="preserve">
+        <value>Warnung fenster status</value>
+    </data>
+    <data name="Entry0205" xml:space="preserve">
+        <value>Daten symbolleiste system anwendung benutzer</value>
+    </data>
+    <data name="Entry0206" xml:space="preserve">
+        <value>Nachricht information fehler</value>
+    </data>
+    <data name="Entry0207" xml:space="preserve">
+        <value>Warnung fehler status welt nachricht</value>
+    </data>
+    <data name="Entry0208" xml:space="preserve">
+        <value>System daten warnung nachricht</value>
+    </data>
+    <data name="Entry0209" xml:space="preserve">
+        <value>Menü benutzer erfolg</value>
+    </data>
+    <data name="Entry0210" xml:space="preserve">
+        <value>Symbolleiste warnung</value>
+    </data>
+    <data name="Entry0211" xml:space="preserve">
+        <value>Willkommen schnittstelle status schaltfläche nachricht</value>
+    </data>
+    <data name="Entry0212" xml:space="preserve">
+        <value>Daten system</value>
+    </data>
+    <data name="Entry0213" xml:space="preserve">
+        <value>Prozess menü nachricht symbolleiste fenster</value>
+    </data>
+    <data name="Entry0214" xml:space="preserve">
+        <value>Dialog fenster status fehler information</value>
+    </data>
+    <data name="Entry0215" xml:space="preserve">
+        <value>Willkommen menü schaltfläche {0}</value>
+    </data>
+    <data name="Entry0216" xml:space="preserve">
+        <value>Warnung prozess hallo benutzer fehler anwendung</value>
+    </data>
+    <data name="Entry0217" xml:space="preserve">
+        <value>Information fenster status</value>
+    </data>
+    <data name="Entry0218" xml:space="preserve">
+        <value>Warnung welt</value>
+    </data>
+    <data name="Entry0219" xml:space="preserve">
+        <value>{2} {1} Willkommen status hallo {0}</value>
+    </data>
+    <data name="Entry0220" xml:space="preserve">
+        <value>Welt anwendung</value>
+    </data>
+    <data name="Entry0221" xml:space="preserve">
+        <value>Fehler information menü system {0}</value>
+    </data>
+    <data name="Entry0222" xml:space="preserve">
+        <value>Benutzer information nachricht symbolleiste</value>
+    </data>
+    <data name="Entry0223" xml:space="preserve">
+        <value>Schaltfläche information</value>
+    </data>
+    <data name="Entry0224" xml:space="preserve">
+        <value>Daten system willkommen warnung</value>
+    </data>
+    <data name="Entry0225" xml:space="preserve">
+        <value>{3} {1} Status warnung {0} {2}</value>
+    </data>
+    <data name="Entry0226" xml:space="preserve">
+        <value>Nachricht schnittstelle status schaltfläche prozess fehler</value>
+    </data>
+    <data name="Entry0227" xml:space="preserve">
+        <value>Erfolg schaltfläche dialog willkommen nachricht</value>
+    </data>
+    <data name="Entry0228" xml:space="preserve">
+        <value>Schaltfläche schnittstelle fenster willkommen fehler</value>
+    </data>
+    <data name="Entry0229" xml:space="preserve">
+        <value>Schaltfläche schnittstelle symbolleiste daten information welt</value>
+    </data>
+    <data name="Entry0230" xml:space="preserve">
+        <value>Fenster schaltfläche benutzer symbolleiste daten menü</value>
+    </data>
+    <data name="Entry0231" xml:space="preserve">
+        <value>Prozess fenster</value>
+    </data>
+    <data name="Entry0232" xml:space="preserve">
+        <value>{1} {0} Fenster information</value>
+    </data>
+    <data name="Entry0233" xml:space="preserve">
+        <value>Hallo fehler</value>
+    </data>
+    <data name="Entry0234" xml:space="preserve">
+        <value>Warnung schnittstelle</value>
+    </data>
+    <data name="Entry0235" xml:space="preserve">
+        <value>Anwendung erfolg symbolleiste dialog daten warnung</value>
+    </data>
+    <data name="Entry0236" xml:space="preserve">
+        <value>Schaltfläche fehler benutzer {0}</value>
+    </data>
+    <data name="Entry0237" xml:space="preserve">
+        <value>{0} Dialog benutzer {1} {2}</value>
+    </data>
+    <data name="Entry0238" xml:space="preserve">
+        <value>Willkommen system warnung</value>
+    </data>
+    <data name="Entry0239" xml:space="preserve">
+        <value>Anwendung dialog information</value>
+    </data>
+    <data name="Entry0240" xml:space="preserve">
+        <value>{2} {1} {0} Schnittstelle fenster welt schaltfläche {3}</value>
+    </data>
+    <data name="Entry0241" xml:space="preserve">
+        <value>Erfolg warnung</value>
+    </data>
+    <data name="Entry0242" xml:space="preserve">
+        <value>Welt fehler daten status prozess schnittstelle</value>
+    </data>
+    <data name="Entry0243" xml:space="preserve">
+        <value>Hallo nachricht</value>
+    </data>
+    <data name="Entry0244" xml:space="preserve">
+        <value>Status schnittstelle welt symbolleiste system</value>
+    </data>
+    <data name="Entry0245" xml:space="preserve">
+        <value>Prozess benutzer schnittstelle</value>
+    </data>
+    <data name="Entry0246" xml:space="preserve">
+        <value>Nachricht willkommen anwendung</value>
+    </data>
+    <data name="Entry0247" xml:space="preserve">
+        <value>Status menü system erfolg willkommen schaltfläche {0} {1} {2} {3}</value>
+    </data>
+    <data name="Entry0248" xml:space="preserve">
+        <value>Fenster anwendung</value>
+    </data>
+    <data name="Entry0249" xml:space="preserve">
+        <value>Nachricht erfolg status warnung welt</value>
+    </data>
+    <data name="Entry0250" xml:space="preserve">
+        <value>Welt symbolleiste hallo daten</value>
+    </data>
+    <data name="Entry0251" xml:space="preserve">
+        <value>Fehler hallo nachricht anwendung</value>
+    </data>
+    <data name="Entry0252" xml:space="preserve">
+        <value>Status menü</value>
+    </data>
+    <data name="Entry0253" xml:space="preserve">
+        <value>Nachricht erfolg dialog prozess</value>
+    </data>
+    <data name="Entry0254" xml:space="preserve">
+        <value>Information status</value>
+    </data>
+    <data name="Entry0255" xml:space="preserve">
+        <value>Information benutzer</value>
+    </data>
+    <data name="Entry0256" xml:space="preserve">
+        <value>{0} Status system welt benutzer {1} {2}</value>
+    </data>
+    <data name="Entry0257" xml:space="preserve">
+        <value>{3} {1} {0} Benutzer schnittstelle nachricht symbolleiste schaltfläche {2}</value>
+    </data>
+    <data name="Entry0258" xml:space="preserve">
+        <value>System dialog prozess fehler schaltfläche</value>
+    </data>
+    <data name="Entry0259" xml:space="preserve">
+        <value>Dialog schnittstelle</value>
+    </data>
+    <data name="Entry0260" xml:space="preserve">
+        <value>Daten benutzer willkommen erfolg</value>
+    </data>
+    <data name="Entry0261" xml:space="preserve">
+        <value>System dialog anwendung benutzer hallo fehler</value>
+    </data>
+    <data name="Entry0262" xml:space="preserve">
+        <value>Schaltfläche status symbolleiste information nachricht warnung</value>
+    </data>
+    <data name="Entry0263" xml:space="preserve">
+        <value>Warnung prozess</value>
+    </data>
+    <data name="Entry0264" xml:space="preserve">
+        <value>Anwendung system hallo</value>
+    </data>
+    <data name="Entry0265" xml:space="preserve">
+        <value>Status welt anwendung</value>
+    </data>
+    <data name="Entry0266" xml:space="preserve">
+        <value>Schaltfläche fenster symbolleiste status information</value>
+    </data>
+    <data name="Entry0267" xml:space="preserve">
+        <value>System nachricht welt</value>
+    </data>
+    <data name="Entry0268" xml:space="preserve">
+        <value>Hallo warnung</value>
+    </data>
+    <data name="Entry0269" xml:space="preserve">
+        <value>Welt anwendung nachricht status</value>
+    </data>
+    <data name="Entry0270" xml:space="preserve">
+        <value>Warnung nachricht system status fehler welt</value>
+    </data>
+    <data name="Entry0271" xml:space="preserve">
+        <value>Dialog symbolleiste willkommen</value>
+    </data>
+    <data name="Entry0272" xml:space="preserve">
+        <value>Menü willkommen</value>
+    </data>
+    <data name="Entry0273" xml:space="preserve">
+        <value>Schaltfläche system anwendung nachricht</value>
+    </data>
+    <data name="Entry0274" xml:space="preserve">
+        <value>Erfolg warnung status menü daten benutzer</value>
+    </data>
+    <data name="Entry0275" xml:space="preserve">
+        <value>{0} System status schaltfläche anwendung nachricht erfolg</value>
+    </data>
+    <data name="Entry0276" xml:space="preserve">
+        <value>Hallo welt benutzer schaltfläche daten</value>
+    </data>
+    <data name="Entry0277" xml:space="preserve">
+        <value>Nachricht system fehler status menü willkommen</value>
+    </data>
+    <data name="Entry0278" xml:space="preserve">
+        <value>System menü fenster fehler anwendung</value>
+    </data>
+    <data name="Entry0279" xml:space="preserve">
+        <value>System schnittstelle schaltfläche anwendung erfolg symbolleiste</value>
+    </data>
+    <data name="Entry0280" xml:space="preserve">
+        <value>Menü daten</value>
+    </data>
+    <data name="Entry0281" xml:space="preserve">
+        <value>{2} {1} Dialog system schnittstelle {0}</value>
+    </data>
+    <data name="Entry0282" xml:space="preserve">
+        <value>Symbolleiste welt schaltfläche status erfolg schnittstelle</value>
+    </data>
+    <data name="Entry0283" xml:space="preserve">
+        <value>Prozess dialog</value>
+    </data>
+    <data name="Entry0284" xml:space="preserve">
+        <value>Dialog prozess hallo</value>
+    </data>
+    <data name="Entry0285" xml:space="preserve">
+        <value>Status anwendung benutzer menü</value>
+    </data>
+    <data name="Entry0286" xml:space="preserve">
+        <value>Warnung schaltfläche status hallo</value>
+    </data>
+    <data name="Entry0287" xml:space="preserve">
+        <value>Information erfolg prozess anwendung warnung welt</value>
+    </data>
+    <data name="Entry0288" xml:space="preserve">
+        <value>Fehler hallo schaltfläche schnittstelle status prozess {0} {1}</value>
+    </data>
+    <data name="Entry0289" xml:space="preserve">
+        <value>{0} System willkommen benutzer {1} {2} {3}</value>
+    </data>
+    <data name="Entry0290" xml:space="preserve">
+        <value>Dialog warnung fehler information fenster</value>
+    </data>
+    <data name="Entry0291" xml:space="preserve">
+        <value>Hallo schnittstelle fenster welt menü</value>
+    </data>
+    <data name="Entry0292" xml:space="preserve">
+        <value>{0} Anwendung fenster</value>
+    </data>
+    <data name="Entry0293" xml:space="preserve">
+        <value>Anwendung warnung status</value>
+    </data>
+    <data name="Entry0294" xml:space="preserve">
+        <value>{2} Willkommen hallo schaltfläche {0} {1} {3}</value>
+    </data>
+    <data name="Entry0295" xml:space="preserve">
+        <value>{2} Schnittstelle prozess welt willkommen menü fehler {0} {1}</value>
+    </data>
+    <data name="Entry0296" xml:space="preserve">
+        <value>Schnittstelle information daten fehler nachricht hallo</value>
+    </data>
+    <data name="Entry0297" xml:space="preserve">
+        <value>Schnittstelle anwendung benutzer fenster willkommen fehler</value>
+    </data>
+    <data name="Entry0298" xml:space="preserve">
+        <value>Fehler daten</value>
+    </data>
+    <data name="Entry0299" xml:space="preserve">
+        <value>Daten menü</value>
+    </data>
+    <data name="Entry0300" xml:space="preserve">
+        <value>Nachricht warnung willkommen</value>
+    </data>
+    <data name="Entry0301" xml:space="preserve">
+        <value>Menü hallo welt</value>
+    </data>
+    <data name="Entry0302" xml:space="preserve">
+        <value>Erfolg anwendung benutzer</value>
+    </data>
+    <data name="Entry0303" xml:space="preserve">
+        <value>Anwendung system</value>
+    </data>
+    <data name="Entry0304" xml:space="preserve">
+        <value>Schaltfläche hallo anwendung</value>
+    </data>
+    <data name="Entry0305" xml:space="preserve">
+        <value>Fehler status benutzer fenster daten prozess</value>
+    </data>
+    <data name="Entry0306" xml:space="preserve">
+        <value>Symbolleiste schnittstelle</value>
+    </data>
+    <data name="Entry0307" xml:space="preserve">
+        <value>{3} {2} {0} System symbolleiste benutzer {1}</value>
+    </data>
+    <data name="Entry0308" xml:space="preserve">
+        <value>Prozess benutzer</value>
+    </data>
+    <data name="Entry0309" xml:space="preserve">
+        <value>Anwendung dialog benutzer warnung status erfolg</value>
+    </data>
+    <data name="Entry0310" xml:space="preserve">
+        <value>Willkommen welt anwendung fenster information</value>
+    </data>
+    <data name="Entry0311" xml:space="preserve">
+        <value>{3} {0} Fehler fenster anwendung {1} {2}</value>
+    </data>
+    <data name="Entry0312" xml:space="preserve">
+        <value>Schnittstelle status</value>
+    </data>
+    <data name="Entry0313" xml:space="preserve">
+        <value>Benutzer erfolg</value>
+    </data>
+    <data name="Entry0314" xml:space="preserve">
+        <value>Dialog benutzer</value>
+    </data>
+    <data name="Entry0315" xml:space="preserve">
+        <value>Willkommen symbolleiste information hallo warnung</value>
+    </data>
+    <data name="Entry0316" xml:space="preserve">
+        <value>Nachricht menü schaltfläche</value>
+    </data>
+    <data name="Entry0317" xml:space="preserve">
+        <value>Welt benutzer status</value>
+    </data>
+    <data name="Entry0318" xml:space="preserve">
+        <value>Anwendung willkommen</value>
+    </data>
+    <data name="Entry0319" xml:space="preserve">
+        <value>Schaltfläche nachricht</value>
+    </data>
+    <data name="Entry0320" xml:space="preserve">
+        <value>Fenster nachricht</value>
+    </data>
+    <data name="Entry0321" xml:space="preserve">
+        <value>Fehler status</value>
+    </data>
+    <data name="Entry0322" xml:space="preserve">
+        <value>Benutzer status system fehler menü information</value>
+    </data>
+    <data name="Entry0323" xml:space="preserve">
+        <value>Schnittstelle system</value>
+    </data>
+    <data name="Entry0324" xml:space="preserve">
+        <value>Hallo schaltfläche</value>
+    </data>
+    <data name="Entry0325" xml:space="preserve">
+        <value>System warnung benutzer</value>
+    </data>
+    <data name="Entry0326" xml:space="preserve">
+        <value>Schnittstelle daten status</value>
+    </data>
+    <data name="Entry0327" xml:space="preserve">
+        <value>Warnung fehler anwendung nachricht status daten</value>
+    </data>
+    <data name="Entry0328" xml:space="preserve">
+        <value>Status system</value>
+    </data>
+    <data name="Entry0329" xml:space="preserve">
+        <value>Information daten fenster anwendung schaltfläche symbolleiste</value>
+    </data>
+    <data name="Entry0330" xml:space="preserve">
+        <value>Status daten erfolg {0}</value>
+    </data>
+    <data name="Entry0331" xml:space="preserve">
+        <value>{0} Fehler system erfolg {1} {2}</value>
+    </data>
+    <data name="Entry0332" xml:space="preserve">
+        <value>{2} {1} {0} Menü warnung information</value>
+    </data>
+    <data name="Entry0333" xml:space="preserve">
+        <value>Information status willkommen welt</value>
+    </data>
+    <data name="Entry0334" xml:space="preserve">
+        <value>System benutzer</value>
+    </data>
+    <data name="Entry0335" xml:space="preserve">
+        <value>Menü fehler status symbolleiste</value>
+    </data>
+    <data name="Entry0336" xml:space="preserve">
+        <value>Prozess erfolg symbolleiste</value>
+    </data>
+    <data name="Entry0337" xml:space="preserve">
+        <value>Welt hallo schnittstelle willkommen prozess</value>
+    </data>
+    <data name="Entry0338" xml:space="preserve">
+        <value>Prozess dialog</value>
+    </data>
+    <data name="Entry0339" xml:space="preserve">
+        <value>Erfolg schaltfläche</value>
+    </data>
+    <data name="Entry0340" xml:space="preserve">
+        <value>System schaltfläche prozess hallo</value>
+    </data>
+    <data name="Entry0341" xml:space="preserve">
+        <value>Information schaltfläche system dialog status</value>
+    </data>
+    <data name="Entry0342" xml:space="preserve">
+        <value>Menü symbolleiste {0} {1}</value>
+    </data>
+    <data name="Entry0343" xml:space="preserve">
+        <value>Schaltfläche daten</value>
+    </data>
+    <data name="Entry0344" xml:space="preserve">
+        <value>{2} {1} Prozess benutzer information fenster erfolg {0} {3}</value>
+    </data>
+    <data name="Entry0345" xml:space="preserve">
+        <value>Hallo warnung symbolleiste prozess nachricht</value>
+    </data>
+    <data name="Entry0346" xml:space="preserve">
+        <value>Schnittstelle menü</value>
+    </data>
+    <data name="Entry0347" xml:space="preserve">
+        <value>Dialog erfolg prozess system willkommen schaltfläche</value>
+    </data>
+    <data name="Entry0348" xml:space="preserve">
+        <value>Erfolg symbolleiste willkommen nachricht welt</value>
+    </data>
+    <data name="Entry0349" xml:space="preserve">
+        <value>Schnittstelle anwendung status dialog</value>
+    </data>
+    <data name="Entry0350" xml:space="preserve">
+        <value>Erfolg nachricht prozess warnung fehler willkommen</value>
+    </data>
+    <data name="Entry0351" xml:space="preserve">
+        <value>Symbolleiste daten</value>
+    </data>
+    <data name="Entry0352" xml:space="preserve">
+        <value>Schnittstelle information menü fehler anwendung status</value>
+    </data>
+    <data name="Entry0353" xml:space="preserve">
+        <value>Prozess dialog schnittstelle erfolg warnung hallo {0}</value>
+    </data>
+    <data name="Entry0354" xml:space="preserve">
+        <value>Erfolg schnittstelle</value>
+    </data>
+    <data name="Entry0355" xml:space="preserve">
+        <value>{3} {2} Fehler fenster system {0} {1}</value>
+    </data>
+    <data name="Entry0356" xml:space="preserve">
+        <value>Menü system</value>
+    </data>
+    <data name="Entry0357" xml:space="preserve">
+        <value>Status schaltfläche hallo</value>
+    </data>
+    <data name="Entry0358" xml:space="preserve">
+        <value>{0} Fenster system fehler welt status {1}</value>
+    </data>
+    <data name="Entry0359" xml:space="preserve">
+        <value>{2} {1} Prozess daten erfolg anwendung nachricht {0}</value>
+    </data>
+    <data name="Entry0360" xml:space="preserve">
+        <value>Dialog erfolg system menü</value>
+    </data>
+    <data name="Entry0361" xml:space="preserve">
+        <value>Daten anwendung</value>
+    </data>
+    <data name="Entry0362" xml:space="preserve">
+        <value>Symbolleiste status dialog menü</value>
+    </data>
+    <data name="Entry0363" xml:space="preserve">
+        <value>Fenster welt information erfolg benutzer prozess</value>
+    </data>
+    <data name="Entry0364" xml:space="preserve">
+        <value>Prozess schaltfläche</value>
+    </data>
+    <data name="Entry0365" xml:space="preserve">
+        <value>Status fenster</value>
+    </data>
+    <data name="Entry0366" xml:space="preserve">
+        <value>Anwendung fenster willkommen information welt status</value>
+    </data>
+    <data name="Entry0367" xml:space="preserve">
+        <value>Welt nachricht benutzer daten system</value>
+    </data>
+    <data name="Entry0368" xml:space="preserve">
+        <value>Anwendung hallo information erfolg</value>
+    </data>
+    <data name="Entry0369" xml:space="preserve">
+        <value>Anwendung fenster</value>
+    </data>
+    <data name="Entry0370" xml:space="preserve">
+        <value>Anwendung schaltfläche {0} {1} {2} {3}</value>
+    </data>
+    <data name="Entry0371" xml:space="preserve">
+        <value>Prozess symbolleiste status dialog</value>
+    </data>
+    <data name="Entry0372" xml:space="preserve">
+        <value>System schnittstelle fenster dialog schaltfläche warnung</value>
+    </data>
+    <data name="Entry0373" xml:space="preserve">
+        <value>Daten system menü</value>
+    </data>
+    <data name="Entry0374" xml:space="preserve">
+        <value>Erfolg benutzer warnung dialog fenster</value>
+    </data>
+    <data name="Entry0375" xml:space="preserve">
+        <value>{1} Symbolleiste prozess benutzer daten warnung {0} {2} {3}</value>
+    </data>
+    <data name="Entry0376" xml:space="preserve">
+        <value>Schaltfläche benutzer symbolleiste system</value>
+    </data>
+    <data name="Entry0377" xml:space="preserve">
+        <value>Willkommen status dialog</value>
+    </data>
+    <data name="Entry0378" xml:space="preserve">
+        <value>System schnittstelle erfolg hallo</value>
+    </data>
+    <data name="Entry0379" xml:space="preserve">
+        <value>Menü welt status prozess willkommen {0} {1}</value>
+    </data>
+    <data name="Entry0380" xml:space="preserve">
+        <value>Nachricht symbolleiste willkommen dialog</value>
+    </data>
+    <data name="Entry0381" xml:space="preserve">
+        <value>Nachricht daten menü erfolg</value>
+    </data>
+    <data name="Entry0382" xml:space="preserve">
+        <value>Hallo nachricht schaltfläche symbolleiste prozess warnung</value>
+    </data>
+    <data name="Entry0383" xml:space="preserve">
+        <value>Hallo welt anwendung fenster</value>
+    </data>
+    <data name="Entry0384" xml:space="preserve">
+        <value>Nachricht schnittstelle willkommen welt symbolleiste erfolg</value>
+    </data>
+    <data name="Entry0385" xml:space="preserve">
+        <value>Schnittstelle dialog willkommen hallo warnung</value>
+    </data>
+    <data name="Entry0386" xml:space="preserve">
+        <value>Daten erfolg information hallo fenster</value>
+    </data>
+    <data name="Entry0387" xml:space="preserve">
+        <value>Hallo prozess</value>
+    </data>
+    <data name="Entry0388" xml:space="preserve">
+        <value>Anwendung menü fenster</value>
+    </data>
+    <data name="Entry0389" xml:space="preserve">
+        <value>Warnung prozess hallo</value>
+    </data>
+    <data name="Entry0390" xml:space="preserve">
+        <value>Hallo status erfolg willkommen</value>
+    </data>
+    <data name="Entry0391" xml:space="preserve">
+        <value>{0} Fenster hallo dialog information menü symbolleiste {1}</value>
+    </data>
+    <data name="Entry0392" xml:space="preserve">
+        <value>Warnung willkommen</value>
+    </data>
+    <data name="Entry0393" xml:space="preserve">
+        <value>Schaltfläche willkommen dialog benutzer schnittstelle status</value>
+    </data>
+    <data name="Entry0394" xml:space="preserve">
+        <value>Symbolleiste dialog willkommen erfolg menü welt</value>
+    </data>
+    <data name="Entry0395" xml:space="preserve">
+        <value>Welt anwendung schaltfläche fehler</value>
+    </data>
+    <data name="Entry0396" xml:space="preserve">
+        <value>{1} {0} Erfolg dialog</value>
+    </data>
+    <data name="Entry0397" xml:space="preserve">
+        <value>Hallo symbolleiste prozess erfolg menü</value>
+    </data>
+    <data name="Entry0398" xml:space="preserve">
+        <value>Welt fehler {0}</value>
+    </data>
+    <data name="Entry0399" xml:space="preserve">
+        <value>Fehler welt information</value>
+    </data>
+    <data name="Entry0400" xml:space="preserve">
+        <value>{0} Fehler schnittstelle {1}</value>
+    </data>
+    <data name="Entry0401" xml:space="preserve">
+        <value>{2} {1} {0} Schaltfläche hallo fehler prozess status dialog</value>
+    </data>
+    <data name="Entry0402" xml:space="preserve">
+        <value>Erfolg information system fenster</value>
+    </data>
+    <data name="Entry0403" xml:space="preserve">
+        <value>Willkommen anwendung daten schnittstelle prozess</value>
+    </data>
+    <data name="Entry0404" xml:space="preserve">
+        <value>Fenster information hallo prozess welt anwendung</value>
+    </data>
+    <data name="Entry0405" xml:space="preserve">
+        <value>Symbolleiste dialog welt nachricht status {0} {1}</value>
+    </data>
+    <data name="Entry0406" xml:space="preserve">
+        <value>Schaltfläche daten benutzer dialog status</value>
+    </data>
+    <data name="Entry0407" xml:space="preserve">
+        <value>Symbolleiste prozess fenster hallo benutzer</value>
+    </data>
+    <data name="Entry0408" xml:space="preserve">
+        <value>Schaltfläche welt</value>
+    </data>
+    <data name="Entry0409" xml:space="preserve">
+        <value>Status fenster menü information</value>
+    </data>
+    <data name="Entry0410" xml:space="preserve">
+        <value>Menü erfolg fenster</value>
+    </data>
+    <data name="Entry0411" xml:space="preserve">
+        <value>Welt fenster benutzer</value>
+    </data>
+    <data name="Entry0412" xml:space="preserve">
+        <value>Schnittstelle warnung symbolleiste</value>
+    </data>
+    <data name="Entry0413" xml:space="preserve">
+        <value>Nachricht welt hallo anwendung</value>
+    </data>
+    <data name="Entry0414" xml:space="preserve">
+        <value>Schnittstelle erfolg benutzer nachricht</value>
+    </data>
+    <data name="Entry0415" xml:space="preserve">
+        <value>{0} Erfolg menü</value>
+    </data>
+    <data name="Entry0416" xml:space="preserve">
+        <value>Symbolleiste fehler daten willkommen</value>
+    </data>
+    <data name="Entry0417" xml:space="preserve">
+        <value>{2} {1} {0} System information erfolg</value>
+    </data>
+    <data name="Entry0418" xml:space="preserve">
+        <value>Daten prozess willkommen fenster schaltfläche</value>
+    </data>
+    <data name="Entry0419" xml:space="preserve">
+        <value>Warnung daten schnittstelle system menü</value>
+    </data>
+    <data name="Entry0420" xml:space="preserve">
+        <value>System benutzer welt willkommen nachricht warnung</value>
+    </data>
+    <data name="Entry0421" xml:space="preserve">
+        <value>Prozess nachricht erfolg menü</value>
+    </data>
+    <data name="Entry0422" xml:space="preserve">
+        <value>Nachricht benutzer dialog fehler</value>
+    </data>
+    <data name="Entry0423" xml:space="preserve">
+        <value>Symbolleiste dialog</value>
+    </data>
+    <data name="Entry0424" xml:space="preserve">
+        <value>{1} Information erfolg {0} {2}</value>
+    </data>
+    <data name="Entry0425" xml:space="preserve">
+        <value>{1} Schaltfläche daten information fehler benutzer {0} {2} {3}</value>
+    </data>
+    <data name="Entry0426" xml:space="preserve">
+        <value>Benutzer welt nachricht schaltfläche symbolleiste willkommen</value>
+    </data>
+    <data name="Entry0427" xml:space="preserve">
+        <value>Status system warnung fehler information</value>
+    </data>
+    <data name="Entry0428" xml:space="preserve">
+        <value>Schaltfläche status prozess willkommen daten</value>
+    </data>
+    <data name="Entry0429" xml:space="preserve">
+        <value>{3} {0} Anwendung schaltfläche prozess symbolleiste willkommen {1} {2}</value>
+    </data>
+    <data name="Entry0430" xml:space="preserve">
+        <value>Erfolg information welt</value>
+    </data>
+    <data name="Entry0431" xml:space="preserve">
+        <value>Information erfolg dialog system menü</value>
+    </data>
+    <data name="Entry0432" xml:space="preserve">
+        <value>{0} Erfolg hallo information {1}</value>
+    </data>
+    <data name="Entry0433" xml:space="preserve">
+        <value>Status willkommen</value>
+    </data>
+    <data name="Entry0434" xml:space="preserve">
+        <value>Daten prozess</value>
+    </data>
+    <data name="Entry0435" xml:space="preserve">
+        <value>Benutzer status nachricht erfolg</value>
+    </data>
+    <data name="Entry0436" xml:space="preserve">
+        <value>Erfolg nachricht fenster benutzer hallo</value>
+    </data>
+    <data name="Entry0437" xml:space="preserve">
+        <value>Fenster prozess</value>
+    </data>
+    <data name="Entry0438" xml:space="preserve">
+        <value>Erfolg information fenster warnung anwendung willkommen</value>
+    </data>
+    <data name="Entry0439" xml:space="preserve">
+        <value>Status symbolleiste</value>
+    </data>
+    <data name="Entry0440" xml:space="preserve">
+        <value>Menü welt nachricht</value>
+    </data>
+    <data name="Entry0441" xml:space="preserve">
+        <value>Anwendung willkommen fehler</value>
+    </data>
+    <data name="Entry0442" xml:space="preserve">
+        <value>Welt symbolleiste fehler</value>
+    </data>
+    <data name="Entry0443" xml:space="preserve">
+        <value>Symbolleiste willkommen warnung hallo welt fenster</value>
+    </data>
+    <data name="Entry0444" xml:space="preserve">
+        <value>{1} Schnittstelle schaltfläche hallo {0}</value>
+    </data>
+    <data name="Entry0445" xml:space="preserve">
+        <value>Schaltfläche menü fenster schnittstelle</value>
+    </data>
+    <data name="Entry0446" xml:space="preserve">
+        <value>Schnittstelle nachricht prozess fehler dialog menü</value>
+    </data>
+    <data name="Entry0447" xml:space="preserve">
+        <value>Daten benutzer</value>
+    </data>
+    <data name="Entry0448" xml:space="preserve">
+        <value>Schnittstelle prozess daten welt nachricht</value>
+    </data>
+    <data name="Entry0449" xml:space="preserve">
+        <value>Schaltfläche nachricht benutzer</value>
+    </data>
+    <data name="Entry0450" xml:space="preserve">
+        <value>Nachricht hallo</value>
+    </data>
+    <data name="Entry0451" xml:space="preserve">
+        <value>Hallo daten welt fehler {0}</value>
+    </data>
+    <data name="Entry0452" xml:space="preserve">
+        <value>Status warnung erfolg hallo</value>
+    </data>
+    <data name="Entry0453" xml:space="preserve">
+        <value>System prozess warnung welt</value>
+    </data>
+    <data name="Entry0454" xml:space="preserve">
+        <value>Status nachricht daten schaltfläche hallo dialog</value>
+    </data>
+    <data name="Entry0455" xml:space="preserve">
+        <value>Daten schaltfläche schnittstelle status fehler prozess</value>
+    </data>
+    <data name="Entry0456" xml:space="preserve">
+        <value>Welt warnung status system hallo erfolg</value>
+    </data>
+    <data name="Entry0457" xml:space="preserve">
+        <value>Willkommen erfolg welt warnung status schnittstelle</value>
+    </data>
+    <data name="Entry0458" xml:space="preserve">
+        <value>Schnittstelle status warnung</value>
+    </data>
+    <data name="Entry0459" xml:space="preserve">
+        <value>Welt schaltfläche dialog symbolleiste</value>
+    </data>
+    <data name="Entry0460" xml:space="preserve">
+        <value>{1} Information dialog prozess system fenster benutzer {0}</value>
+    </data>
+    <data name="Entry0461" xml:space="preserve">
+        <value>Welt willkommen schnittstelle daten schaltfläche hallo</value>
+    </data>
+    <data name="Entry0462" xml:space="preserve">
+        <value>Hallo benutzer</value>
+    </data>
+    <data name="Entry0463" xml:space="preserve">
+        <value>Welt nachricht willkommen hallo system prozess</value>
+    </data>
+    <data name="Entry0464" xml:space="preserve">
+        <value>Daten benutzer system</value>
+    </data>
+    <data name="Entry0465" xml:space="preserve">
+        <value>Symbolleiste fenster</value>
+    </data>
+    <data name="Entry0466" xml:space="preserve">
+        <value>Daten menü</value>
+    </data>
+    <data name="Entry0467" xml:space="preserve">
+        <value>Willkommen welt erfolg hallo dialog</value>
+    </data>
+    <data name="Entry0468" xml:space="preserve">
+        <value>{3} {2} {0} Nachricht schaltfläche hallo menü anwendung {1}</value>
+    </data>
+    <data name="Entry0469" xml:space="preserve">
+        <value>Hallo system schaltfläche nachricht welt</value>
+    </data>
+    <data name="Entry0470" xml:space="preserve">
+        <value>Welt schnittstelle fenster dialog</value>
+    </data>
+    <data name="Entry0471" xml:space="preserve">
+        <value>Dialog willkommen daten information nachricht prozess</value>
+    </data>
+    <data name="Entry0472" xml:space="preserve">
+        <value>Fehler schaltfläche</value>
+    </data>
+    <data name="Entry0473" xml:space="preserve">
+        <value>Welt willkommen fehler system status</value>
+    </data>
+    <data name="Entry0474" xml:space="preserve">
+        <value>Warnung symbolleiste welt erfolg</value>
+    </data>
+    <data name="Entry0475" xml:space="preserve">
+        <value>Willkommen symbolleiste prozess</value>
+    </data>
+    <data name="Entry0476" xml:space="preserve">
+        <value>Willkommen status welt hallo erfolg</value>
+    </data>
+    <data name="Entry0477" xml:space="preserve">
+        <value>Fehler prozess menü</value>
+    </data>
+    <data name="Entry0478" xml:space="preserve">
+        <value>System hallo prozess fehler willkommen</value>
+    </data>
+    <data name="Entry0479" xml:space="preserve">
+        <value>{3} Anwendung nachricht willkommen symbolleiste {0} {1} {2}</value>
+    </data>
+    <data name="Entry0480" xml:space="preserve">
+        <value>Anwendung warnung daten system symbolleiste</value>
+    </data>
+    <data name="Entry0481" xml:space="preserve">
+        <value>Anwendung system welt menü {0}</value>
+    </data>
+    <data name="Entry0482" xml:space="preserve">
+        <value>Information daten fenster</value>
+    </data>
+    <data name="Entry0483" xml:space="preserve">
+        <value>Fenster hallo schnittstelle</value>
+    </data>
+    <data name="Entry0484" xml:space="preserve">
+        <value>Symbolleiste fenster system</value>
+    </data>
+    <data name="Entry0485" xml:space="preserve">
+        <value>Dialog fehler benutzer</value>
+    </data>
+    <data name="Entry0486" xml:space="preserve">
+        <value>Fenster dialog schnittstelle</value>
+    </data>
+    <data name="Entry0487" xml:space="preserve">
+        <value>Status anwendung erfolg dialog</value>
+    </data>
+    <data name="Entry0488" xml:space="preserve">
+        <value>Hallo prozess warnung system</value>
+    </data>
+    <data name="Entry0489" xml:space="preserve">
+        <value>Prozess hallo</value>
+    </data>
+    <data name="Entry0490" xml:space="preserve">
+        <value>Schaltfläche welt prozess nachricht status daten</value>
+    </data>
+    <data name="Entry0491" xml:space="preserve">
+        <value>Status prozess anwendung warnung dialog</value>
+    </data>
+    <data name="Entry0492" xml:space="preserve">
+        <value>Fehler nachricht erfolg status warnung</value>
+    </data>
+    <data name="Entry0493" xml:space="preserve">
+        <value>Benutzer system fehler dialog</value>
+    </data>
+    <data name="Entry0494" xml:space="preserve">
+        <value>Hallo fenster dialog</value>
+    </data>
+    <data name="Entry0495" xml:space="preserve">
+        <value>Daten fenster warnung</value>
+    </data>
+    <data name="Entry0496" xml:space="preserve">
+        <value>Information symbolleiste anwendung system willkommen</value>
+    </data>
+    <data name="Entry0497" xml:space="preserve">
+        <value>Warnung dialog menü system</value>
+    </data>
+    <data name="Entry0498" xml:space="preserve">
+        <value>{0} Symbolleiste dialog system welt {1}</value>
+    </data>
+    <data name="Entry0499" xml:space="preserve">
+        <value>Daten prozess warnung nachricht willkommen schnittstelle</value>
+    </data>
+    <data name="Entry0500" xml:space="preserve">
+        <value>Benutzer welt fenster information</value>
+    </data>
+    <data name="Entry0501" xml:space="preserve">
+        <value>Fehler warnung dialog anwendung erfolg welt {0} {1}</value>
+    </data>
+    <data name="Entry0502" xml:space="preserve">
+        <value>Benutzer schaltfläche dialog {0} {1}</value>
+    </data>
+    <data name="Entry0503" xml:space="preserve">
+        <value>{2} {1} {0} Fenster daten willkommen menü dialog anwendung {3}</value>
+    </data>
+    <data name="Entry0504" xml:space="preserve">
+        <value>Symbolleiste status system</value>
+    </data>
+    <data name="Entry0505" xml:space="preserve">
+        <value>Symbolleiste information willkommen</value>
+    </data>
+    <data name="Entry0506" xml:space="preserve">
+        <value>Schnittstelle warnung</value>
+    </data>
+    <data name="Entry0507" xml:space="preserve">
+        <value>Daten symbolleiste</value>
+    </data>
+    <data name="Entry0508" xml:space="preserve">
+        <value>Dialog benutzer prozess</value>
+    </data>
+    <data name="Entry0509" xml:space="preserve">
+        <value>Daten hallo information</value>
+    </data>
+    <data name="Entry0510" xml:space="preserve">
+        <value>Warnung symbolleiste system nachricht fehler menü</value>
+    </data>
+    <data name="Entry0511" xml:space="preserve">
+        <value>Benutzer status hallo dialog nachricht schaltfläche {0} {1}</value>
+    </data>
+    <data name="Entry0512" xml:space="preserve">
+        <value>Willkommen daten prozess system information fehler</value>
+    </data>
+    <data name="Entry0513" xml:space="preserve">
+        <value>Anwendung symbolleiste</value>
+    </data>
+    <data name="Entry0514" xml:space="preserve">
+        <value>Erfolg hallo</value>
+    </data>
+    <data name="Entry0515" xml:space="preserve">
+        <value>{0} Fenster daten erfolg schaltfläche system</value>
+    </data>
+    <data name="Entry0516" xml:space="preserve">
+        <value>Symbolleiste schnittstelle prozess</value>
+    </data>
+    <data name="Entry0517" xml:space="preserve">
+        <value>Information prozess benutzer</value>
+    </data>
+    <data name="Entry0518" xml:space="preserve">
+        <value>Menü benutzer welt warnung symbolleiste status</value>
+    </data>
+    <data name="Entry0519" xml:space="preserve">
+        <value>Status anwendung fehler daten</value>
+    </data>
+    <data name="Entry0520" xml:space="preserve">
+        <value>Anwendung nachricht daten status prozess</value>
+    </data>
+    <data name="Entry0521" xml:space="preserve">
+        <value>Benutzer warnung anwendung hallo schaltfläche</value>
+    </data>
+    <data name="Entry0522" xml:space="preserve">
+        <value>{3} {2} Welt willkommen prozess fenster dialog daten {0} {1}</value>
+    </data>
+    <data name="Entry0523" xml:space="preserve">
+        <value>Dialog information system fenster schnittstelle daten {0}</value>
+    </data>
+    <data name="Entry0524" xml:space="preserve">
+        <value>Schaltfläche information schnittstelle system fenster warnung</value>
+    </data>
+    <data name="Entry0525" xml:space="preserve">
+        <value>Anwendung hallo prozess welt fehler schnittstelle</value>
+    </data>
+    <data name="Entry0526" xml:space="preserve">
+        <value>Fenster symbolleiste</value>
+    </data>
+    <data name="Entry0527" xml:space="preserve">
+        <value>Fehler dialog</value>
+    </data>
+    <data name="Entry0528" xml:space="preserve">
+        <value>Prozess welt hallo</value>
+    </data>
+    <data name="Entry0529" xml:space="preserve">
+        <value>{1} Warnung dialog anwendung nachricht {0}</value>
+    </data>
+    <data name="Entry0530" xml:space="preserve">
+        <value>{1} Schnittstelle benutzer symbolleiste schaltfläche welt {0}</value>
+    </data>
+    <data name="Entry0531" xml:space="preserve">
+        <value>Dialog fenster anwendung prozess</value>
+    </data>
+    <data name="Entry0532" xml:space="preserve">
+        <value>Schnittstelle welt nachricht</value>
+    </data>
+    <data name="Entry0533" xml:space="preserve">
+        <value>Warnung prozess</value>
+    </data>
+    <data name="Entry0534" xml:space="preserve">
+        <value>Hallo prozess daten</value>
+    </data>
+    <data name="Entry0535" xml:space="preserve">
+        <value>Daten welt</value>
+    </data>
+    <data name="Entry0536" xml:space="preserve">
+        <value>Schnittstelle status</value>
+    </data>
+    <data name="Entry0537" xml:space="preserve">
+        <value>Anwendung benutzer</value>
+    </data>
+    <data name="Entry0538" xml:space="preserve">
+        <value>Welt erfolg fehler anwendung {0} {1}</value>
+    </data>
+    <data name="Entry0539" xml:space="preserve">
+        <value>Benutzer information welt dialog</value>
+    </data>
+    <data name="Entry0540" xml:space="preserve">
+        <value>Prozess daten fenster system willkommen</value>
+    </data>
+    <data name="Entry0541" xml:space="preserve">
+        <value>System nachricht warnung</value>
+    </data>
+    <data name="Entry0542" xml:space="preserve">
+        <value>{2} Erfolg anwendung schnittstelle dialog status schaltfläche {0} {1}</value>
+    </data>
+    <data name="Entry0543" xml:space="preserve">
+        <value>{2} Prozess welt menü anwendung fehler {0} {1}</value>
+    </data>
+    <data name="Entry0544" xml:space="preserve">
+        <value>Welt schaltfläche symbolleiste schnittstelle erfolg</value>
+    </data>
+    <data name="Entry0545" xml:space="preserve">
+        <value>Daten erfolg schaltfläche</value>
+    </data>
+    <data name="Entry0546" xml:space="preserve">
+        <value>Fenster anwendung information schaltfläche</value>
+    </data>
+    <data name="Entry0547" xml:space="preserve">
+        <value>System menü</value>
+    </data>
+    <data name="Entry0548" xml:space="preserve">
+        <value>Prozess symbolleiste welt schnittstelle status hallo</value>
+    </data>
+    <data name="Entry0549" xml:space="preserve">
+        <value>Fenster schaltfläche menü</value>
+    </data>
+    <data name="Entry0550" xml:space="preserve">
+        <value>System symbolleiste</value>
+    </data>
+    <data name="Entry0551" xml:space="preserve">
+        <value>Symbolleiste daten status</value>
+    </data>
+    <data name="Entry0552" xml:space="preserve">
+        <value>System fenster</value>
+    </data>
+    <data name="Entry0553" xml:space="preserve">
+        <value>System fehler prozess erfolg anwendung menü</value>
+    </data>
+    <data name="Entry0554" xml:space="preserve">
+        <value>Erfolg symbolleiste</value>
+    </data>
+    <data name="Entry0555" xml:space="preserve">
+        <value>Prozess warnung schnittstelle</value>
+    </data>
+    <data name="Entry0556" xml:space="preserve">
+        <value>Daten warnung nachricht anwendung status hallo</value>
+    </data>
+    <data name="Entry0557" xml:space="preserve">
+        <value>{0} Menü dialog symbolleiste hallo nachricht welt</value>
+    </data>
+    <data name="Entry0558" xml:space="preserve">
+        <value>Welt willkommen</value>
+    </data>
+    <data name="Entry0559" xml:space="preserve">
+        <value>Symbolleiste welt dialog hallo warnung prozess</value>
+    </data>
+    <data name="Entry0560" xml:space="preserve">
+        <value>Erfolg symbolleiste warnung schaltfläche anwendung hallo {0}</value>
+    </data>
+    <data name="Entry0561" xml:space="preserve">
+        <value>Nachricht information schaltfläche erfolg</value>
+    </data>
+    <data name="Entry0562" xml:space="preserve">
+        <value>Anwendung schaltfläche</value>
+    </data>
+    <data name="Entry0563" xml:space="preserve">
+        <value>Information fenster fehler</value>
+    </data>
+    <data name="Entry0564" xml:space="preserve">
+        <value>Prozess hallo</value>
+    </data>
+    <data name="Entry0565" xml:space="preserve">
+        <value>Symbolleiste schaltfläche</value>
+    </data>
+    <data name="Entry0566" xml:space="preserve">
+        <value>Information fenster prozess</value>
+    </data>
+    <data name="Entry0567" xml:space="preserve">
+        <value>Information benutzer willkommen</value>
+    </data>
+    <data name="Entry0568" xml:space="preserve">
+        <value>Hallo schaltfläche information fehler prozess erfolg {0} {1} {2}</value>
+    </data>
+    <data name="Entry0569" xml:space="preserve">
+        <value>Welt dialog information schaltfläche</value>
+    </data>
+    <data name="Entry0570" xml:space="preserve">
+        <value>Welt fehler system information daten anwendung</value>
+    </data>
+    <data name="Entry0571" xml:space="preserve">
+        <value>Information prozess dialog schaltfläche fehler erfolg</value>
+    </data>
+    <data name="Entry0572" xml:space="preserve">
+        <value>Status fehler hallo erfolg benutzer nachricht</value>
+    </data>
+    <data name="Entry0573" xml:space="preserve">
+        <value>Schaltfläche dialog fenster {0} {1} {2}</value>
+    </data>
+    <data name="Entry0574" xml:space="preserve">
+        <value>Status hallo information fenster schnittstelle</value>
+    </data>
+    <data name="Entry0575" xml:space="preserve">
+        <value>Daten erfolg system menü schnittstelle status</value>
+    </data>
+    <data name="Entry0576" xml:space="preserve">
+        <value>Symbolleiste status benutzer warnung nachricht fehler</value>
+    </data>
+    <data name="Entry0577" xml:space="preserve">
+        <value>Welt schaltfläche information dialog daten benutzer</value>
+    </data>
+    <data name="Entry0578" xml:space="preserve">
+        <value>Welt erfolg</value>
+    </data>
+    <data name="Entry0579" xml:space="preserve">
+        <value>Dialog nachricht</value>
+    </data>
+    <data name="Entry0580" xml:space="preserve">
+        <value>Hallo willkommen anwendung welt status prozess</value>
+    </data>
+    <data name="Entry0581" xml:space="preserve">
+        <value>Anwendung system welt information</value>
+    </data>
+    <data name="Entry0582" xml:space="preserve">
+        <value>Daten warnung information willkommen fenster</value>
+    </data>
+    <data name="Entry0583" xml:space="preserve">
+        <value>System anwendung symbolleiste {0}</value>
+    </data>
+    <data name="Entry0584" xml:space="preserve">
+        <value>Schaltfläche prozess dialog fehler</value>
+    </data>
+    <data name="Entry0585" xml:space="preserve">
+        <value>Fenster welt benutzer nachricht warnung</value>
+    </data>
+    <data name="Entry0586" xml:space="preserve">
+        <value>Dialog benutzer information willkommen fehler</value>
+    </data>
+    <data name="Entry0587" xml:space="preserve">
+        <value>Schaltfläche prozess warnung</value>
+    </data>
+    <data name="Entry0588" xml:space="preserve">
+        <value>Warnung information schaltfläche schnittstelle hallo</value>
+    </data>
+    <data name="Entry0589" xml:space="preserve">
+        <value>Warnung symbolleiste dialog</value>
+    </data>
+    <data name="Entry0590" xml:space="preserve">
+        <value>{0} Nachricht schaltfläche menü prozess information {1} {2}</value>
+    </data>
+    <data name="Entry0591" xml:space="preserve">
+        <value>Prozess anwendung hallo willkommen</value>
+    </data>
+    <data name="Entry0592" xml:space="preserve">
+        <value>{0} Schaltfläche benutzer status information nachricht</value>
+    </data>
+    <data name="Entry0593" xml:space="preserve">
+        <value>Status daten willkommen dialog schnittstelle fehler</value>
+    </data>
+    <data name="Entry0594" xml:space="preserve">
+        <value>Fehler menü status information daten benutzer</value>
+    </data>
+    <data name="Entry0595" xml:space="preserve">
+        <value>Schnittstelle anwendung daten hallo</value>
+    </data>
+    <data name="Entry0596" xml:space="preserve">
+        <value>Status dialog</value>
+    </data>
+    <data name="Entry0597" xml:space="preserve">
+        <value>Schaltfläche erfolg symbolleiste welt</value>
+    </data>
+    <data name="Entry0598" xml:space="preserve">
+        <value>Fehler nachricht welt schnittstelle willkommen</value>
+    </data>
+    <data name="Entry0599" xml:space="preserve">
+        <value>Symbolleiste fehler benutzer daten nachricht system</value>
+    </data>
+    <data name="Entry0600" xml:space="preserve">
+        <value>Prozess schaltfläche warnung fehler symbolleiste</value>
+    </data>
+    <data name="Entry0601" xml:space="preserve">
+        <value>Anwendung welt menü warnung information</value>
+    </data>
+    <data name="Entry0602" xml:space="preserve">
+        <value>Nachricht dialog prozess erfolg fenster menü</value>
+    </data>
+    <data name="Entry0603" xml:space="preserve">
+        <value>Status system information welt</value>
+    </data>
+    <data name="Entry0604" xml:space="preserve">
+        <value>Hallo daten schaltfläche fehler prozess status</value>
+    </data>
+    <data name="Entry0605" xml:space="preserve">
+        <value>Welt warnung</value>
+    </data>
+    <data name="Entry0606" xml:space="preserve">
+        <value>Erfolg fenster symbolleiste {0} {1}</value>
+    </data>
+    <data name="Entry0607" xml:space="preserve">
+        <value>Hallo schaltfläche nachricht information warnung</value>
+    </data>
+    <data name="Entry0608" xml:space="preserve">
+        <value>Information status system schnittstelle</value>
+    </data>
+    <data name="Entry0609" xml:space="preserve">
+        <value>Erfolg daten dialog anwendung schnittstelle schaltfläche</value>
+    </data>
+    <data name="Entry0610" xml:space="preserve">
+        <value>Hallo fehler anwendung benutzer erfolg</value>
+    </data>
+    <data name="Entry0611" xml:space="preserve">
+        <value>Anwendung fehler willkommen fenster dialog daten</value>
+    </data>
+    <data name="Entry0612" xml:space="preserve">
+        <value>Fenster schaltfläche</value>
+    </data>
+    <data name="Entry0613" xml:space="preserve">
+        <value>System hallo symbolleiste {0}</value>
+    </data>
+    <data name="Entry0614" xml:space="preserve">
+        <value>Menü welt erfolg schaltfläche</value>
+    </data>
+    <data name="Entry0615" xml:space="preserve">
+        <value>Fenster welt schnittstelle anwendung</value>
+    </data>
+    <data name="Entry0616" xml:space="preserve">
+        <value>Warnung schnittstelle status willkommen benutzer anwendung {0} {1} {2} {3}</value>
+    </data>
+    <data name="Entry0617" xml:space="preserve">
+        <value>{0} Information erfolg fehler system daten fenster</value>
+    </data>
+    <data name="Entry0618" xml:space="preserve">
+        <value>{1} {0} Status information dialog prozess benutzer fenster {2}</value>
+    </data>
+    <data name="Entry0619" xml:space="preserve">
+        <value>Symbolleiste menü</value>
+    </data>
+    <data name="Entry0620" xml:space="preserve">
+        <value>Anwendung fehler status menü nachricht hallo</value>
+    </data>
+    <data name="Entry0621" xml:space="preserve">
+        <value>Information daten welt benutzer fenster hallo</value>
+    </data>
+    <data name="Entry0622" xml:space="preserve">
+        <value>Nachricht dialog status symbolleiste</value>
+    </data>
+    <data name="Entry0623" xml:space="preserve">
+        <value>Anwendung willkommen daten</value>
+    </data>
+    <data name="Entry0624" xml:space="preserve">
+        <value>Erfolg willkommen welt</value>
+    </data>
+    <data name="Entry0625" xml:space="preserve">
+        <value>Prozess schnittstelle warnung daten fehler {0} {1} {2} {3}</value>
+    </data>
+    <data name="Entry0626" xml:space="preserve">
+        <value>Erfolg fenster welt</value>
+    </data>
+    <data name="Entry0627" xml:space="preserve">
+        <value>Symbolleiste erfolg welt schnittstelle nachricht information</value>
+    </data>
+    <data name="Entry0628" xml:space="preserve">
+        <value>Hallo fehler willkommen schaltfläche</value>
+    </data>
+    <data name="Entry0629" xml:space="preserve">
+        <value>Status erfolg anwendung schnittstelle welt hallo</value>
+    </data>
+    <data name="Entry0630" xml:space="preserve">
+        <value>Nachricht schnittstelle fehler warnung prozess willkommen</value>
+    </data>
+    <data name="Entry0631" xml:space="preserve">
+        <value>{0} Symbolleiste fenster erfolg welt</value>
+    </data>
+    <data name="Entry0632" xml:space="preserve">
+        <value>Daten welt system anwendung benutzer prozess</value>
+    </data>
+    <data name="Entry0633" xml:space="preserve">
+        <value>Benutzer schnittstelle daten erfolg</value>
+    </data>
+    <data name="Entry0634" xml:space="preserve">
+        <value>Willkommen information dialog fenster fehler daten</value>
+    </data>
+    <data name="Entry0635" xml:space="preserve">
+        <value>Fenster prozess</value>
+    </data>
+    <data name="Entry0636" xml:space="preserve">
+        <value>{0} Dialog erfolg daten nachricht schaltfläche status</value>
+    </data>
+    <data name="Entry0637" xml:space="preserve">
+        <value>Nachricht schaltfläche</value>
+    </data>
+    <data name="Entry0638" xml:space="preserve">
+        <value>Schnittstelle erfolg</value>
+    </data>
+    <data name="Entry0639" xml:space="preserve">
+        <value>Symbolleiste fehler warnung status</value>
+    </data>
+    <data name="Entry0640" xml:space="preserve">
+        <value>Hallo daten fenster benutzer</value>
+    </data>
+    <data name="Entry0641" xml:space="preserve">
+        <value>Welt daten warnung dialog fenster menü</value>
+    </data>
+    <data name="Entry0642" xml:space="preserve">
+        <value>{0} Anwendung system {1} {2}</value>
+    </data>
+    <data name="Entry0643" xml:space="preserve">
+        <value>Fenster schaltfläche erfolg benutzer information</value>
+    </data>
+    <data name="Entry0644" xml:space="preserve">
+        <value>Schnittstelle status nachricht hallo anwendung erfolg</value>
+    </data>
+    <data name="Entry0645" xml:space="preserve">
+        <value>Menü schaltfläche</value>
+    </data>
+    <data name="Entry0646" xml:space="preserve">
+        <value>{0} Daten information schnittstelle</value>
+    </data>
+    <data name="Entry0647" xml:space="preserve">
+        <value>Status willkommen menü prozess</value>
+    </data>
+    <data name="Entry0648" xml:space="preserve">
+        <value>Daten information symbolleiste benutzer</value>
+    </data>
+    <data name="Entry0649" xml:space="preserve">
+        <value>Prozess system</value>
+    </data>
+    <data name="Entry0650" xml:space="preserve">
+        <value>Prozess system benutzer</value>
+    </data>
+    <data name="Entry0651" xml:space="preserve">
+        <value>{1} Warnung schaltfläche {0}</value>
+    </data>
+    <data name="Entry0652" xml:space="preserve">
+        <value>Daten benutzer symbolleiste</value>
+    </data>
+    <data name="Entry0653" xml:space="preserve">
+        <value>Dialog daten status benutzer</value>
+    </data>
+    <data name="Entry0654" xml:space="preserve">
+        <value>Status dialog</value>
+    </data>
+    <data name="Entry0655" xml:space="preserve">
+        <value>System fenster dialog</value>
+    </data>
+    <data name="Entry0656" xml:space="preserve">
+        <value>Prozess warnung information</value>
+    </data>
+    <data name="Entry0657" xml:space="preserve">
+        <value>Hallo anwendung erfolg daten status</value>
+    </data>
+    <data name="Entry0658" xml:space="preserve">
+        <value>Willkommen menü nachricht warnung dialog fehler</value>
+    </data>
+    <data name="Entry0659" xml:space="preserve">
+        <value>Benutzer menü fehler schnittstelle</value>
+    </data>
+    <data name="Entry0660" xml:space="preserve">
+        <value>Menü fehler {0} {1} {2}</value>
+    </data>
+    <data name="Entry0661" xml:space="preserve">
+        <value>Erfolg fenster</value>
+    </data>
+    <data name="Entry0662" xml:space="preserve">
+        <value>Prozess erfolg</value>
+    </data>
+    <data name="Entry0663" xml:space="preserve">
+        <value>Symbolleiste information</value>
+    </data>
+    <data name="Entry0664" xml:space="preserve">
+        <value>Anwendung fehler menü willkommen fenster</value>
+    </data>
+    <data name="Entry0665" xml:space="preserve">
+        <value>Anwendung hallo</value>
+    </data>
+    <data name="Entry0666" xml:space="preserve">
+        <value>Symbolleiste erfolg nachricht willkommen fenster</value>
+    </data>
+    <data name="Entry0667" xml:space="preserve">
+        <value>Willkommen information hallo fehler</value>
+    </data>
+    <data name="Entry0668" xml:space="preserve">
+        <value>Warnung system dialog fehler benutzer fenster</value>
+    </data>
+    <data name="Entry0669" xml:space="preserve">
+        <value>Schaltfläche symbolleiste</value>
+    </data>
+    <data name="Entry0670" xml:space="preserve">
+        <value>Status erfolg anwendung</value>
+    </data>
+    <data name="Entry0671" xml:space="preserve">
+        <value>{3} {2} Warnung welt {0} {1}</value>
+    </data>
+    <data name="Entry0672" xml:space="preserve">
+        <value>Dialog anwendung</value>
+    </data>
+    <data name="Entry0673" xml:space="preserve">
+        <value>Daten erfolg willkommen nachricht {0} {1} {2}</value>
+    </data>
+    <data name="Entry0674" xml:space="preserve">
+        <value>System schaltfläche prozess welt erfolg fenster</value>
+    </data>
+    <data name="Entry0675" xml:space="preserve">
+        <value>Anwendung willkommen system status schaltfläche</value>
+    </data>
+    <data name="Entry0676" xml:space="preserve">
+        <value>Status information system anwendung</value>
+    </data>
+    <data name="Entry0677" xml:space="preserve">
+        <value>Daten schnittstelle fehler warnung welt menü</value>
+    </data>
+    <data name="Entry0678" xml:space="preserve">
+        <value>Dialog erfolg fenster schnittstelle</value>
+    </data>
+    <data name="Entry0679" xml:space="preserve">
+        <value>{0} Nachricht information menü welt schaltfläche warnung {1}</value>
+    </data>
+    <data name="Entry0680" xml:space="preserve">
+        <value>Menü fenster willkommen fehler daten schnittstelle</value>
+    </data>
+    <data name="Entry0681" xml:space="preserve">
+        <value>{2} {1} Daten system fehler willkommen information {0}</value>
+    </data>
+    <data name="Entry0682" xml:space="preserve">
+        <value>Erfolg schaltfläche dialog fehler</value>
+    </data>
+    <data name="Entry0683" xml:space="preserve">
+        <value>Schaltfläche menü</value>
+    </data>
+    <data name="Entry0684" xml:space="preserve">
+        <value>Dialog nachricht</value>
+    </data>
+    <data name="Entry0685" xml:space="preserve">
+        <value>Warnung anwendung hallo</value>
+    </data>
+    <data name="Entry0686" xml:space="preserve">
+        <value>Welt symbolleiste dialog</value>
+    </data>
+    <data name="Entry0687" xml:space="preserve">
+        <value>Warnung menü daten information nachricht schnittstelle {0}</value>
+    </data>
+    <data name="Entry0688" xml:space="preserve">
+        <value>{0} Hallo menü dialog benutzer schnittstelle</value>
+    </data>
+    <data name="Entry0689" xml:space="preserve">
+        <value>System warnung information</value>
+    </data>
+    <data name="Entry0690" xml:space="preserve">
+        <value>{0} Nachricht fehler</value>
+    </data>
+    <data name="Entry0691" xml:space="preserve">
+        <value>Nachricht warnung</value>
+    </data>
+    <data name="Entry0692" xml:space="preserve">
+        <value>Schnittstelle benutzer schaltfläche {0} {1}</value>
+    </data>
+    <data name="Entry0693" xml:space="preserve">
+        <value>Status menü erfolg system schaltfläche anwendung</value>
+    </data>
+    <data name="Entry0694" xml:space="preserve">
+        <value>{2} Willkommen menü dialog welt fehler {0} {1}</value>
+    </data>
+    <data name="Entry0695" xml:space="preserve">
+        <value>Anwendung schnittstelle erfolg willkommen fehler menü</value>
+    </data>
+    <data name="Entry0696" xml:space="preserve">
+        <value>Menü status benutzer symbolleiste</value>
+    </data>
+    <data name="Entry0697" xml:space="preserve">
+        <value>Fehler anwendung</value>
+    </data>
+    <data name="Entry0698" xml:space="preserve">
+        <value>System schnittstelle menü symbolleiste fehler warnung</value>
+    </data>
+    <data name="Entry0699" xml:space="preserve">
+        <value>Fenster information willkommen erfolg</value>
+    </data>
+    <data name="Entry0700" xml:space="preserve">
+        <value>Hallo anwendung symbolleiste</value>
+    </data>
+    <data name="Entry0701" xml:space="preserve">
+        <value>Fenster anwendung</value>
+    </data>
+    <data name="Entry0702" xml:space="preserve">
+        <value>Status warnung dialog schnittstelle information erfolg</value>
+    </data>
+    <data name="Entry0703" xml:space="preserve">
+        <value>Daten prozess</value>
+    </data>
+    <data name="Entry0704" xml:space="preserve">
+        <value>Menü fenster welt dialog nachricht</value>
+    </data>
+    <data name="Entry0705" xml:space="preserve">
+        <value>Menü warnung status anwendung fehler</value>
+    </data>
+    <data name="Entry0706" xml:space="preserve">
+        <value>Dialog system symbolleiste anwendung information warnung</value>
+    </data>
+    <data name="Entry0707" xml:space="preserve">
+        <value>System schaltfläche prozess erfolg</value>
+    </data>
+    <data name="Entry0708" xml:space="preserve">
+        <value>{0} Warnung fenster fehler welt {1}</value>
+    </data>
+    <data name="Entry0709" xml:space="preserve">
+        <value>Status willkommen</value>
+    </data>
+    <data name="Entry0710" xml:space="preserve">
+        <value>Symbolleiste dialog</value>
+    </data>
+    <data name="Entry0711" xml:space="preserve">
+        <value>Warnung fenster system</value>
+    </data>
+    <data name="Entry0712" xml:space="preserve">
+        <value>Erfolg system dialog status</value>
+    </data>
+    <data name="Entry0713" xml:space="preserve">
+        <value>Willkommen hallo prozess benutzer system</value>
+    </data>
+    <data name="Entry0714" xml:space="preserve">
+        <value>System willkommen fehler hallo</value>
+    </data>
+    <data name="Entry0715" xml:space="preserve">
+        <value>Symbolleiste welt nachricht fehler prozess information</value>
+    </data>
+    <data name="Entry0716" xml:space="preserve">
+        <value>Fenster menü</value>
+    </data>
+    <data name="Entry0717" xml:space="preserve">
+        <value>Schaltfläche hallo</value>
+    </data>
+    <data name="Entry0718" xml:space="preserve">
+        <value>Nachricht hallo information daten schnittstelle</value>
+    </data>
+    <data name="Entry0719" xml:space="preserve">
+        <value>{0} Status system nachricht</value>
+    </data>
+    <data name="Entry0720" xml:space="preserve">
+        <value>Menü benutzer symbolleiste fehler erfolg</value>
+    </data>
+    <data name="Entry0721" xml:space="preserve">
+        <value>Welt anwendung</value>
+    </data>
+    <data name="Entry0722" xml:space="preserve">
+        <value>Warnung schnittstelle</value>
+    </data>
+    <data name="Entry0723" xml:space="preserve">
+        <value>Dialog daten menü fenster erfolg</value>
+    </data>
+    <data name="Entry0724" xml:space="preserve">
+        <value>{0} Fenster schnittstelle</value>
+    </data>
+    <data name="Entry0725" xml:space="preserve">
+        <value>Status menü erfolg information system {0}</value>
+    </data>
+    <data name="Entry0726" xml:space="preserve">
+        <value>Warnung dialog</value>
+    </data>
+    <data name="Entry0727" xml:space="preserve">
+        <value>Nachricht prozess erfolg dialog hallo</value>
+    </data>
+    <data name="Entry0728" xml:space="preserve">
+        <value>Fenster nachricht schaltfläche system daten prozess {0}</value>
+    </data>
+    <data name="Entry0729" xml:space="preserve">
+        <value>Menü anwendung warnung system dialog fehler</value>
+    </data>
+    <data name="Entry0730" xml:space="preserve">
+        <value>Hallo nachricht symbolleiste anwendung</value>
+    </data>
+    <data name="Entry0731" xml:space="preserve">
+        <value>Information dialog system fenster</value>
+    </data>
+    <data name="Entry0732" xml:space="preserve">
+        <value>Benutzer daten schaltfläche schnittstelle</value>
+    </data>
+    <data name="Entry0733" xml:space="preserve">
+        <value>Dialog nachricht</value>
+    </data>
+    <data name="Entry0734" xml:space="preserve">
+        <value>Information status</value>
+    </data>
+    <data name="Entry0735" xml:space="preserve">
+        <value>Nachricht schnittstelle schaltfläche hallo fenster</value>
+    </data>
+    <data name="Entry0736" xml:space="preserve">
+        <value>Menü anwendung</value>
+    </data>
+    <data name="Entry0737" xml:space="preserve">
+        <value>Benutzer anwendung</value>
+    </data>
+    <data name="Entry0738" xml:space="preserve">
+        <value>Welt menü</value>
+    </data>
+    <data name="Entry0739" xml:space="preserve">
+        <value>Anwendung status information fehler welt</value>
+    </data>
+    <data name="Entry0740" xml:space="preserve">
+        <value>{3} {2} {1} Schaltfläche dialog symbolleiste {0}</value>
+    </data>
+    <data name="Entry0741" xml:space="preserve">
+        <value>Anwendung fehler benutzer</value>
+    </data>
+    <data name="Entry0742" xml:space="preserve">
+        <value>System fehler information</value>
+    </data>
+    <data name="Entry0743" xml:space="preserve">
+        <value>Menü warnung fehler</value>
+    </data>
+    <data name="Entry0744" xml:space="preserve">
+        <value>System nachricht symbolleiste hallo</value>
+    </data>
+    <data name="Entry0745" xml:space="preserve">
+        <value>Erfolg prozess menü daten symbolleiste schnittstelle</value>
+    </data>
+    <data name="Entry0746" xml:space="preserve">
+        <value>{0} Prozess fehler {1} {2} {3}</value>
+    </data>
+    <data name="Entry0747" xml:space="preserve">
+        <value>Fenster nachricht fehler schaltfläche</value>
+    </data>
+    <data name="Entry0748" xml:space="preserve">
+        <value>System welt</value>
+    </data>
+    <data name="Entry0749" xml:space="preserve">
+        <value>Daten system welt status fenster</value>
+    </data>
+    <data name="Entry0750" xml:space="preserve">
+        <value>Schnittstelle anwendung</value>
+    </data>
+    <data name="Entry0751" xml:space="preserve">
+        <value>Benutzer warnung anwendung daten symbolleiste</value>
+    </data>
+    <data name="Entry0752" xml:space="preserve">
+        <value>{2} {1} Welt erfolg willkommen {0}</value>
+    </data>
+    <data name="Entry0753" xml:space="preserve">
+        <value>Fehler menü benutzer prozess warnung</value>
+    </data>
+    <data name="Entry0754" xml:space="preserve">
+        <value>{1} Dialog symbolleiste {0}</value>
+    </data>
+    <data name="Entry0755" xml:space="preserve">
+        <value>Status dialog</value>
+    </data>
+    <data name="Entry0756" xml:space="preserve">
+        <value>Menü schaltfläche fenster anwendung</value>
+    </data>
+    <data name="Entry0757" xml:space="preserve">
+        <value>Dialog fenster symbolleiste status warnung</value>
+    </data>
+    <data name="Entry0758" xml:space="preserve">
+        <value>Symbolleiste willkommen schaltfläche information system schnittstelle</value>
+    </data>
+    <data name="Entry0759" xml:space="preserve">
+        <value>Schnittstelle symbolleiste erfolg {0} {1}</value>
+    </data>
+    <data name="Entry0760" xml:space="preserve">
+        <value>{1} Nachricht symbolleiste {0}</value>
+    </data>
+    <data name="Entry0761" xml:space="preserve">
+        <value>{1} {0} Menü prozess benutzer information dialog</value>
+    </data>
+    <data name="Entry0762" xml:space="preserve">
+        <value>Schaltfläche status anwendung information welt benutzer</value>
+    </data>
+    <data name="Entry0763" xml:space="preserve">
+        <value>Hallo status</value>
+    </data>
+    <data name="Entry0764" xml:space="preserve">
+        <value>{3} {1} {0} Welt willkommen information dialog {2}</value>
+    </data>
+    <data name="Entry0765" xml:space="preserve">
+        <value>Information welt system</value>
+    </data>
+    <data name="Entry0766" xml:space="preserve">
+        <value>Schnittstelle symbolleiste willkommen welt daten fenster</value>
+    </data>
+    <data name="Entry0767" xml:space="preserve">
+        <value>Fenster symbolleiste information anwendung</value>
+    </data>
+    <data name="Entry0768" xml:space="preserve">
+        <value>Status schaltfläche willkommen information benutzer hallo</value>
+    </data>
+    <data name="Entry0769" xml:space="preserve">
+        <value>Nachricht system</value>
+    </data>
+    <data name="Entry0770" xml:space="preserve">
+        <value>Willkommen dialog schnittstelle warnung</value>
+    </data>
+    <data name="Entry0771" xml:space="preserve">
+        <value>Dialog schaltfläche willkommen</value>
+    </data>
+    <data name="Entry0772" xml:space="preserve">
+        <value>Prozess menü erfolg system</value>
+    </data>
+    <data name="Entry0773" xml:space="preserve">
+        <value>Daten willkommen warnung nachricht system</value>
+    </data>
+    <data name="Entry0774" xml:space="preserve">
+        <value>Benutzer willkommen prozess fenster</value>
+    </data>
+    <data name="Entry0775" xml:space="preserve">
+        <value>Symbolleiste anwendung</value>
+    </data>
+    <data name="Entry0776" xml:space="preserve">
+        <value>Fehler nachricht</value>
+    </data>
+    <data name="Entry0777" xml:space="preserve">
+        <value>Willkommen warnung fehler symbolleiste system daten</value>
+    </data>
+    <data name="Entry0778" xml:space="preserve">
+        <value>Prozess status anwendung schnittstelle</value>
+    </data>
+    <data name="Entry0779" xml:space="preserve">
+        <value>Schaltfläche warnung menü willkommen benutzer hallo</value>
+    </data>
+    <data name="Entry0780" xml:space="preserve">
+        <value>Anwendung menü information schaltfläche warnung fenster</value>
+    </data>
+    <data name="Entry0781" xml:space="preserve">
+        <value>Benutzer daten</value>
+    </data>
+    <data name="Entry0782" xml:space="preserve">
+        <value>{0} Hallo fenster fehler status warnung benutzer {1}</value>
+    </data>
+    <data name="Entry0783" xml:space="preserve">
+        <value>Warnung fenster schnittstelle symbolleiste</value>
+    </data>
+    <data name="Entry0784" xml:space="preserve">
+        <value>Welt anwendung schnittstelle hallo willkommen dialog</value>
+    </data>
+    <data name="Entry0785" xml:space="preserve">
+        <value>Willkommen schaltfläche hallo</value>
+    </data>
+    <data name="Entry0786" xml:space="preserve">
+        <value>Nachricht anwendung menü schnittstelle</value>
+    </data>
+    <data name="Entry0787" xml:space="preserve">
+        <value>Fenster warnung anwendung willkommen schaltfläche</value>
+    </data>
+    <data name="Entry0788" xml:space="preserve">
+        <value>Status dialog hallo warnung anwendung schaltfläche</value>
+    </data>
+    <data name="Entry0789" xml:space="preserve">
+        <value>Dialog symbolleiste hallo fenster</value>
+    </data>
+    <data name="Entry0790" xml:space="preserve">
+        <value>Nachricht system erfolg anwendung benutzer</value>
+    </data>
+    <data name="Entry0791" xml:space="preserve">
+        <value>Menü dialog benutzer fehler</value>
+    </data>
+    <data name="Entry0792" xml:space="preserve">
+        <value>Warnung erfolg hallo schnittstelle menü nachricht</value>
+    </data>
+    <data name="Entry0793" xml:space="preserve">
+        <value>{0} Daten status fehler fenster {1} {2}</value>
+    </data>
+    <data name="Entry0794" xml:space="preserve">
+        <value>Status erfolg</value>
+    </data>
+    <data name="Entry0795" xml:space="preserve">
+        <value>Menü warnung</value>
+    </data>
+    <data name="Entry0796" xml:space="preserve">
+        <value>Symbolleiste schaltfläche schnittstelle nachricht</value>
+    </data>
+    <data name="Entry0797" xml:space="preserve">
+        <value>Benutzer hallo nachricht</value>
+    </data>
+    <data name="Entry0798" xml:space="preserve">
+        <value>System symbolleiste status daten hallo benutzer</value>
+    </data>
+    <data name="Entry0799" xml:space="preserve">
+        <value>Daten welt hallo information menü</value>
+    </data>
+    <data name="Entry0800" xml:space="preserve">
+        <value>Daten erfolg benutzer fehler</value>
+    </data>
+    <data name="Entry0801" xml:space="preserve">
+        <value>Symbolleiste anwendung daten information schnittstelle</value>
+    </data>
+    <data name="Entry0802" xml:space="preserve">
+        <value>Status system information</value>
+    </data>
+    <data name="Entry0803" xml:space="preserve">
+        <value>Menü prozess nachricht</value>
+    </data>
+    <data name="Entry0804" xml:space="preserve">
+        <value>{3} {1} {0} System schnittstelle fenster schaltfläche {2}</value>
+    </data>
+    <data name="Entry0805" xml:space="preserve">
+        <value>Fehler benutzer {0}</value>
+    </data>
+    <data name="Entry0806" xml:space="preserve">
+        <value>Dialog schnittstelle information daten schaltfläche erfolg</value>
+    </data>
+    <data name="Entry0807" xml:space="preserve">
+        <value>Fenster prozess information daten hallo</value>
+    </data>
+    <data name="Entry0808" xml:space="preserve">
+        <value>Dialog daten</value>
+    </data>
+    <data name="Entry0809" xml:space="preserve">
+        <value>Welt fehler benutzer system</value>
+    </data>
+    <data name="Entry0810" xml:space="preserve">
+        <value>Schaltfläche hallo</value>
+    </data>
+    <data name="Entry0811" xml:space="preserve">
+        <value>Benutzer warnung status symbolleiste</value>
+    </data>
+    <data name="Entry0812" xml:space="preserve">
+        <value>Benutzer warnung</value>
+    </data>
+    <data name="Entry0813" xml:space="preserve">
+        <value>{2} {0} Daten system fehler hallo schnittstelle schaltfläche {1}</value>
+    </data>
+    <data name="Entry0814" xml:space="preserve">
+        <value>Welt dialog</value>
+    </data>
+    <data name="Entry0815" xml:space="preserve">
+        <value>Fenster daten erfolg information anwendung fehler</value>
+    </data>
+    <data name="Entry0816" xml:space="preserve">
+        <value>Schaltfläche menü hallo anwendung fenster</value>
+    </data>
+    <data name="Entry0817" xml:space="preserve">
+        <value>Anwendung system fehler daten</value>
+    </data>
+    <data name="Entry0818" xml:space="preserve">
+        <value>Anwendung welt fehler willkommen</value>
+    </data>
+    <data name="Entry0819" xml:space="preserve">
+        <value>Anwendung system daten</value>
+    </data>
+    <data name="Entry0820" xml:space="preserve">
+        <value>Schnittstelle welt system</value>
+    </data>
+    <data name="Entry0821" xml:space="preserve">
+        <value>Dialog prozess welt willkommen symbolleiste schaltfläche</value>
+    </data>
+    <data name="Entry0822" xml:space="preserve">
+        <value>Symbolleiste welt erfolg willkommen menü</value>
+    </data>
+    <data name="Entry0823" xml:space="preserve">
+        <value>Anwendung dialog</value>
+    </data>
+    <data name="Entry0824" xml:space="preserve">
+        <value>Menü daten system</value>
+    </data>
+    <data name="Entry0825" xml:space="preserve">
+        <value>Willkommen nachricht benutzer</value>
+    </data>
+    <data name="Entry0826" xml:space="preserve">
+        <value>{2} {1} {0} Information nachricht fenster welt warnung symbolleiste</value>
+    </data>
+    <data name="Entry0827" xml:space="preserve">
+        <value>Anwendung welt</value>
+    </data>
+    <data name="Entry0828" xml:space="preserve">
+        <value>Warnung nachricht hallo willkommen</value>
+    </data>
+    <data name="Entry0829" xml:space="preserve">
+        <value>Schnittstelle symbolleiste prozess welt menü</value>
+    </data>
+    <data name="Entry0830" xml:space="preserve">
+        <value>Menü welt symbolleiste willkommen</value>
+    </data>
+    <data name="Entry0831" xml:space="preserve">
+        <value>Menü schnittstelle symbolleiste information</value>
+    </data>
+    <data name="Entry0832" xml:space="preserve">
+        <value>Dialog menü nachricht symbolleiste information</value>
+    </data>
+    <data name="Entry0833" xml:space="preserve">
+        <value>Schaltfläche information system</value>
+    </data>
+    <data name="Entry0834" xml:space="preserve">
+        <value>Menü schnittstelle hallo fehler prozess {0}</value>
+    </data>
+    <data name="Entry0835" xml:space="preserve">
+        <value>Welt information</value>
+    </data>
+    <data name="Entry0836" xml:space="preserve">
+        <value>Fenster willkommen</value>
+    </data>
+    <data name="Entry0837" xml:space="preserve">
+        <value>Hallo status</value>
+    </data>
+    <data name="Entry0838" xml:space="preserve">
+        <value>System daten benutzer hallo schnittstelle</value>
+    </data>
+    <data name="Entry0839" xml:space="preserve">
+        <value>Fenster erfolg system symbolleiste dialog</value>
+    </data>
+    <data name="Entry0840" xml:space="preserve">
+        <value>Warnung nachricht</value>
+    </data>
+    <data name="Entry0841" xml:space="preserve">
+        <value>Dialog prozess nachricht</value>
+    </data>
+    <data name="Entry0842" xml:space="preserve">
+        <value>Schnittstelle menü nachricht warnung dialog hallo</value>
+    </data>
+    <data name="Entry0843" xml:space="preserve">
+        <value>{1} Willkommen dialog nachricht schnittstelle anwendung prozess {0}</value>
+    </data>
+    <data name="Entry0844" xml:space="preserve">
+        <value>Fenster menü information nachricht benutzer daten</value>
+    </data>
+    <data name="Entry0845" xml:space="preserve">
+        <value>Hallo dialog welt {0}</value>
+    </data>
+    <data name="Entry0846" xml:space="preserve">
+        <value>{0} Anwendung benutzer erfolg schaltfläche warnung {1} {2}</value>
+    </data>
+    <data name="Entry0847" xml:space="preserve">
+        <value>Welt hallo nachricht symbolleiste information</value>
+    </data>
+    <data name="Entry0848" xml:space="preserve">
+        <value>Anwendung schnittstelle dialog nachricht welt hallo</value>
+    </data>
+    <data name="Entry0849" xml:space="preserve">
+        <value>{0} Fenster symbolleiste daten willkommen {1} {2}</value>
+    </data>
+    <data name="Entry0850" xml:space="preserve">
+        <value>Dialog symbolleiste information</value>
+    </data>
+    <data name="Entry0851" xml:space="preserve">
+        <value>Symbolleiste erfolg warnung menü status anwendung</value>
+    </data>
+    <data name="Entry0852" xml:space="preserve">
+        <value>Schaltfläche warnung erfolg dialog fenster symbolleiste</value>
+    </data>
+    <data name="Entry0853" xml:space="preserve">
+        <value>Menü information anwendung benutzer hallo symbolleiste</value>
+    </data>
+    <data name="Entry0854" xml:space="preserve">
+        <value>Prozess erfolg hallo fehler information schaltfläche</value>
+    </data>
+    <data name="Entry0855" xml:space="preserve">
+        <value>Fenster daten nachricht warnung</value>
+    </data>
+    <data name="Entry0856" xml:space="preserve">
+        <value>Welt erfolg anwendung hallo prozess warnung</value>
+    </data>
+    <data name="Entry0857" xml:space="preserve">
+        <value>{1} {0} Erfolg prozess daten dialog willkommen benutzer {2} {3}</value>
+    </data>
+    <data name="Entry0858" xml:space="preserve">
+        <value>Fenster erfolg menü</value>
+    </data>
+    <data name="Entry0859" xml:space="preserve">
+        <value>Status fehler warnung</value>
+    </data>
+    <data name="Entry0860" xml:space="preserve">
+        <value>Nachricht symbolleiste system</value>
+    </data>
+    <data name="Entry0861" xml:space="preserve">
+        <value>Menü fenster fehler</value>
+    </data>
+    <data name="Entry0862" xml:space="preserve">
+        <value>Fenster information fehler dialog daten</value>
+    </data>
+    <data name="Entry0863" xml:space="preserve">
+        <value>Schnittstelle hallo information menü</value>
+    </data>
+    <data name="Entry0864" xml:space="preserve">
+        <value>Fehler system willkommen</value>
+    </data>
+    <data name="Entry0865" xml:space="preserve">
+        <value>Daten warnung fenster</value>
+    </data>
+    <data name="Entry0866" xml:space="preserve">
+        <value>Fehler schaltfläche</value>
+    </data>
+    <data name="Entry0867" xml:space="preserve">
+        <value>Menü fehler</value>
+    </data>
+    <data name="Entry0868" xml:space="preserve">
+        <value>{0} Schaltfläche erfolg {1} {2}</value>
+    </data>
+    <data name="Entry0869" xml:space="preserve">
+        <value>Daten warnung system benutzer</value>
+    </data>
+    <data name="Entry0870" xml:space="preserve">
+        <value>Fenster dialog</value>
+    </data>
+    <data name="Entry0871" xml:space="preserve">
+        <value>Daten dialog warnung information fehler</value>
+    </data>
+    <data name="Entry0872" xml:space="preserve">
+        <value>Erfolg schaltfläche willkommen status fenster</value>
+    </data>
+    <data name="Entry0873" xml:space="preserve">
+        <value>{0} Erfolg nachricht menü symbolleiste</value>
+    </data>
+    <data name="Entry0874" xml:space="preserve">
+        <value>{0} Schaltfläche welt hallo dialog anwendung symbolleiste</value>
+    </data>
+    <data name="Entry0875" xml:space="preserve">
+        <value>Fenster hallo welt</value>
+    </data>
+    <data name="Entry0876" xml:space="preserve">
+        <value>Prozess anwendung willkommen</value>
+    </data>
+    <data name="Entry0877" xml:space="preserve">
+        <value>Hallo nachricht fehler anwendung</value>
+    </data>
+    <data name="Entry0878" xml:space="preserve">
+        <value>System prozess willkommen fenster</value>
+    </data>
+    <data name="Entry0879" xml:space="preserve">
+        <value>Prozess status welt</value>
+    </data>
+    <data name="Entry0880" xml:space="preserve">
+        <value>Anwendung daten schnittstelle</value>
+    </data>
+    <data name="Entry0881" xml:space="preserve">
+        <value>Information daten menü erfolg system status</value>
+    </data>
+    <data name="Entry0882" xml:space="preserve">
+        <value>Schaltfläche hallo prozess status</value>
+    </data>
+    <data name="Entry0883" xml:space="preserve">
+        <value>Dialog willkommen information system</value>
+    </data>
+    <data name="Entry0884" xml:space="preserve">
+        <value>Erfolg anwendung warnung menü schnittstelle benutzer</value>
+    </data>
+    <data name="Entry0885" xml:space="preserve">
+        <value>Warnung nachricht</value>
+    </data>
+    <data name="Entry0886" xml:space="preserve">
+        <value>Symbolleiste warnung schaltfläche benutzer system</value>
+    </data>
+    <data name="Entry0887" xml:space="preserve">
+        <value>Status schaltfläche dialog {0}</value>
+    </data>
+    <data name="Entry0888" xml:space="preserve">
+        <value>Fehler prozess</value>
+    </data>
+    <data name="Entry0889" xml:space="preserve">
+        <value>Benutzer prozess schaltfläche schnittstelle</value>
+    </data>
+    <data name="Entry0890" xml:space="preserve">
+        <value>System schnittstelle menü anwendung fehler {0} {1} {2}</value>
+    </data>
+    <data name="Entry0891" xml:space="preserve">
+        <value>Willkommen symbolleiste system hallo anwendung</value>
+    </data>
+    <data name="Entry0892" xml:space="preserve">
+        <value>Anwendung daten symbolleiste willkommen prozess</value>
+    </data>
+    <data name="Entry0893" xml:space="preserve">
+        <value>Menü fenster daten</value>
+    </data>
+    <data name="Entry0894" xml:space="preserve">
+        <value>Benutzer system fenster willkommen</value>
+    </data>
+    <data name="Entry0895" xml:space="preserve">
+        <value>Menü willkommen erfolg</value>
+    </data>
+    <data name="Entry0896" xml:space="preserve">
+        <value>Anwendung welt</value>
+    </data>
+    <data name="Entry0897" xml:space="preserve">
+        <value>Nachricht prozess fehler</value>
+    </data>
+    <data name="Entry0898" xml:space="preserve">
+        <value>Nachricht dialog benutzer</value>
+    </data>
+    <data name="Entry0899" xml:space="preserve">
+        <value>Information schnittstelle</value>
+    </data>
+    <data name="Entry0900" xml:space="preserve">
+        <value>Fenster schnittstelle</value>
+    </data>
+    <data name="Entry0901" xml:space="preserve">
+        <value>Willkommen dialog</value>
+    </data>
+    <data name="Entry0902" xml:space="preserve">
+        <value>Symbolleiste status daten nachricht prozess</value>
+    </data>
+    <data name="Entry0903" xml:space="preserve">
+        <value>{2} System information willkommen symbolleiste {0} {1}</value>
+    </data>
+    <data name="Entry0904" xml:space="preserve">
+        <value>Symbolleiste system prozess schnittstelle benutzer information</value>
+    </data>
+    <data name="Entry0905" xml:space="preserve">
+        <value>Status information welt daten erfolg {0} {1}</value>
+    </data>
+    <data name="Entry0906" xml:space="preserve">
+        <value>Status hallo prozess fehler schaltfläche fenster</value>
+    </data>
+    <data name="Entry0907" xml:space="preserve">
+        <value>Schnittstelle dialog nachricht willkommen information</value>
+    </data>
+    <data name="Entry0908" xml:space="preserve">
+        <value>Symbolleiste nachricht status warnung erfolg</value>
+    </data>
+    <data name="Entry0909" xml:space="preserve">
+        <value>Prozess willkommen</value>
+    </data>
+    <data name="Entry0910" xml:space="preserve">
+        <value>Welt system nachricht fenster</value>
+    </data>
+    <data name="Entry0911" xml:space="preserve">
+        <value>Prozess schnittstelle schaltfläche</value>
+    </data>
+    <data name="Entry0912" xml:space="preserve">
+        <value>Fehler prozess menü</value>
+    </data>
+    <data name="Entry0913" xml:space="preserve">
+        <value>System warnung</value>
+    </data>
+    <data name="Entry0914" xml:space="preserve">
+        <value>Hallo menü daten schnittstelle nachricht</value>
+    </data>
+    <data name="Entry0915" xml:space="preserve">
+        <value>Nachricht dialog symbolleiste</value>
+    </data>
+    <data name="Entry0916" xml:space="preserve">
+        <value>Hallo schnittstelle nachricht status willkommen erfolg</value>
+    </data>
+    <data name="Entry0917" xml:space="preserve">
+        <value>Status menü benutzer dialog hallo</value>
+    </data>
+    <data name="Entry0918" xml:space="preserve">
+        <value>Erfolg fenster willkommen menü</value>
+    </data>
+    <data name="Entry0919" xml:space="preserve">
+        <value>Warnung prozess schaltfläche menü anwendung willkommen</value>
+    </data>
+    <data name="Entry0920" xml:space="preserve">
+        <value>Daten menü schnittstelle anwendung information</value>
+    </data>
+    <data name="Entry0921" xml:space="preserve">
+        <value>{0} Daten willkommen fehler information</value>
+    </data>
+    <data name="Entry0922" xml:space="preserve">
+        <value>Benutzer menü</value>
+    </data>
+    <data name="Entry0923" xml:space="preserve">
+        <value>{1} {0} Erfolg status welt prozess schaltfläche</value>
+    </data>
+    <data name="Entry0924" xml:space="preserve">
+        <value>Daten prozess</value>
+    </data>
+    <data name="Entry0925" xml:space="preserve">
+        <value>Menü fehler warnung daten welt benutzer</value>
+    </data>
+    <data name="Entry0926" xml:space="preserve">
+        <value>Menü erfolg benutzer nachricht hallo</value>
+    </data>
+    <data name="Entry0927" xml:space="preserve">
+        <value>Benutzer menü nachricht information willkommen</value>
+    </data>
+    <data name="Entry0928" xml:space="preserve">
+        <value>Status symbolleiste willkommen</value>
+    </data>
+    <data name="Entry0929" xml:space="preserve">
+        <value>Erfolg dialog system symbolleiste anwendung welt</value>
+    </data>
+    <data name="Entry0930" xml:space="preserve">
+        <value>Schnittstelle nachricht</value>
+    </data>
+    <data name="Entry0931" xml:space="preserve">
+        <value>Hallo information</value>
+    </data>
+    <data name="Entry0932" xml:space="preserve">
+        <value>Hallo daten nachricht schaltfläche willkommen benutzer</value>
+    </data>
+    <data name="Entry0933" xml:space="preserve">
+        <value>Welt anwendung</value>
+    </data>
+    <data name="Entry0934" xml:space="preserve">
+        <value>{3} {1} {0} Welt information willkommen nachricht {2}</value>
+    </data>
+    <data name="Entry0935" xml:space="preserve">
+        <value>Welt fehler schaltfläche</value>
+    </data>
+    <data name="Entry0936" xml:space="preserve">
+        <value>System anwendung erfolg schaltfläche information schnittstelle</value>
+    </data>
+    <data name="Entry0937" xml:space="preserve">
+        <value>Anwendung schnittstelle system nachricht warnung fehler</value>
+    </data>
+    <data name="Entry0938" xml:space="preserve">
+        <value>Daten fenster</value>
+    </data>
+    <data name="Entry0939" xml:space="preserve">
+        <value>Daten hallo nachricht willkommen welt {0} {1}</value>
+    </data>
+    <data name="Entry0940" xml:space="preserve">
+        <value>{0} Prozess menü</value>
+    </data>
+    <data name="Entry0941" xml:space="preserve">
+        <value>Fehler schaltfläche menü anwendung</value>
+    </data>
+    <data name="Entry0942" xml:space="preserve">
+        <value>Symbolleiste prozess system fehler warnung status</value>
+    </data>
+    <data name="Entry0943" xml:space="preserve">
+        <value>Warnung hallo dialog nachricht</value>
+    </data>
+    <data name="Entry0944" xml:space="preserve">
+        <value>Schaltfläche fehler willkommen symbolleiste welt</value>
+    </data>
+    <data name="Entry0945" xml:space="preserve">
+        <value>Menü benutzer</value>
+    </data>
+    <data name="Entry0946" xml:space="preserve">
+        <value>{0} Daten hallo menü information schaltfläche</value>
+    </data>
+    <data name="Entry0947" xml:space="preserve">
+        <value>Warnung dialog nachricht</value>
+    </data>
+    <data name="Entry0948" xml:space="preserve">
+        <value>Fehler menü status schaltfläche system daten</value>
+    </data>
+    <data name="Entry0949" xml:space="preserve">
+        <value>System status schaltfläche fenster benutzer welt</value>
+    </data>
+    <data name="Entry0950" xml:space="preserve">
+        <value>Prozess fenster status</value>
+    </data>
+    <data name="Entry0951" xml:space="preserve">
+        <value>Symbolleiste dialog fenster hallo schnittstelle</value>
+    </data>
+    <data name="Entry0952" xml:space="preserve">
+        <value>System nachricht information fenster welt willkommen</value>
+    </data>
+    <data name="Entry0953" xml:space="preserve">
+        <value>Fenster status willkommen hallo nachricht schaltfläche</value>
+    </data>
+    <data name="Entry0954" xml:space="preserve">
+        <value>{0} Schnittstelle menü nachricht fenster</value>
+    </data>
+    <data name="Entry0955" xml:space="preserve">
+        <value>Schaltfläche nachricht</value>
+    </data>
+    <data name="Entry0956" xml:space="preserve">
+        <value>Anwendung warnung hallo prozess</value>
+    </data>
+    <data name="Entry0957" xml:space="preserve">
+        <value>Dialog welt daten symbolleiste prozess fenster</value>
+    </data>
+    <data name="Entry0958" xml:space="preserve">
+        <value>Symbolleiste anwendung schnittstelle fehler</value>
+    </data>
+    <data name="Entry0959" xml:space="preserve">
+        <value>{1} {0} Information system dialog prozess menü status {2} {3}</value>
+    </data>
+    <data name="Entry0960" xml:space="preserve">
+        <value>Fenster status menü willkommen</value>
+    </data>
+    <data name="Entry0961" xml:space="preserve">
+        <value>System benutzer</value>
+    </data>
+    <data name="Entry0962" xml:space="preserve">
+        <value>{0} Fenster hallo status {1} {2}</value>
+    </data>
+    <data name="Entry0963" xml:space="preserve">
+        <value>Dialog fenster prozess erfolg</value>
+    </data>
+    <data name="Entry0964" xml:space="preserve">
+        <value>Anwendung schaltfläche system status nachricht</value>
+    </data>
+    <data name="Entry0965" xml:space="preserve">
+        <value>{2} {1} {0} Prozess information symbolleiste dialog</value>
+    </data>
+    <data name="Entry0966" xml:space="preserve">
+        <value>Prozess menü erfolg warnung status</value>
+    </data>
+    <data name="Entry0967" xml:space="preserve">
+        <value>Status schnittstelle willkommen daten</value>
+    </data>
+    <data name="Entry0968" xml:space="preserve">
+        <value>Dialog menü nachricht anwendung</value>
+    </data>
+    <data name="Entry0969" xml:space="preserve">
+        <value>Menü daten fenster hallo</value>
+    </data>
+    <data name="Entry0970" xml:space="preserve">
+        <value>Hallo system schnittstelle</value>
+    </data>
+    <data name="Entry0971" xml:space="preserve">
+        <value>Welt system</value>
+    </data>
+    <data name="Entry0972" xml:space="preserve">
+        <value>Benutzer fenster prozess system welt schaltfläche {0} {1}</value>
+    </data>
+    <data name="Entry0973" xml:space="preserve">
+        <value>Dialog anwendung prozess schnittstelle fenster</value>
+    </data>
+    <data name="Entry0974" xml:space="preserve">
+        <value>Anwendung symbolleiste schnittstelle erfolg</value>
+    </data>
+    <data name="Entry0975" xml:space="preserve">
+        <value>{1} Symbolleiste nachricht schaltfläche fenster warnung {0}</value>
+    </data>
+    <data name="Entry0976" xml:space="preserve">
+        <value>Dialog nachricht prozess welt schnittstelle</value>
+    </data>
+    <data name="Entry0977" xml:space="preserve">
+        <value>Warnung fenster dialog anwendung</value>
+    </data>
+    <data name="Entry0978" xml:space="preserve">
+        <value>Fehler anwendung</value>
+    </data>
+    <data name="Entry0979" xml:space="preserve">
+        <value>Fenster willkommen</value>
+    </data>
+    <data name="Entry0980" xml:space="preserve">
+        <value>Status schnittstelle fehler anwendung system</value>
+    </data>
+    <data name="Entry0981" xml:space="preserve">
+        <value>Schaltfläche erfolg menü anwendung hallo daten</value>
+    </data>
+    <data name="Entry0982" xml:space="preserve">
+        <value>Welt prozess erfolg symbolleiste hallo</value>
+    </data>
+    <data name="Entry0983" xml:space="preserve">
+        <value>Anwendung daten</value>
+    </data>
+    <data name="Entry0984" xml:space="preserve">
+        <value>{3} {1} Schaltfläche nachricht willkommen welt {0} {2}</value>
+    </data>
+    <data name="Entry0985" xml:space="preserve">
+        <value>Welt fenster fehler status system information</value>
+    </data>
+    <data name="Entry0986" xml:space="preserve">
+        <value>Erfolg welt</value>
+    </data>
+    <data name="Entry0987" xml:space="preserve">
+        <value>Welt schaltfläche</value>
+    </data>
+    <data name="Entry0988" xml:space="preserve">
+        <value>{0} Schnittstelle fehler welt anwendung</value>
+    </data>
+    <data name="Entry0989" xml:space="preserve">
+        <value>{2} {1} Symbolleiste daten {0} {3}</value>
+    </data>
+    <data name="Entry0990" xml:space="preserve">
+        <value>Fehler status welt fenster schaltfläche information</value>
+    </data>
+    <data name="Entry0991" xml:space="preserve">
+        <value>Erfolg menü</value>
+    </data>
+    <data name="Entry0992" xml:space="preserve">
+        <value>System daten prozess</value>
+    </data>
+    <data name="Entry0993" xml:space="preserve">
+        <value>Nachricht warnung system schnittstelle status {0}</value>
+    </data>
+    <data name="Entry0994" xml:space="preserve">
+        <value>Prozess daten erfolg</value>
+    </data>
+    <data name="Entry0995" xml:space="preserve">
+        <value>Warnung hallo willkommen welt</value>
+    </data>
+    <data name="Entry0996" xml:space="preserve">
+        <value>{0} Symbolleiste erfolg fenster fehler menü system {1} {2}</value>
+    </data>
+    <data name="Entry0997" xml:space="preserve">
+        <value>Erfolg prozess anwendung system</value>
+    </data>
+    <data name="Entry0998" xml:space="preserve">
+        <value>{1} {0} Hallo willkommen prozess fehler schaltfläche {2} {3}</value>
+    </data>
+    <data name="Entry0999" xml:space="preserve">
+        <value>Fenster anwendung daten benutzer hallo welt</value>
+    </data>
+    <data name="Entry1000" xml:space="preserve">
+        <value>Hallo dialog schnittstelle warnung nachricht system</value>
+    </data>
+</root>

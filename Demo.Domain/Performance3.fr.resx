@@ -1,0 +1,3021 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+            
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="Entry0001" xml:space="preserve">
+        <value>Barre menu bouton</value>
+    </data>
+    <data name="Entry0002" xml:space="preserve">
+        <value>Menu succès statut interface avertissement données</value>
+    </data>
+    <data name="Entry0003" xml:space="preserve">
+        <value>Erreur bouton avertissement données fenêtre succès</value>
+    </data>
+    <data name="Entry0004" xml:space="preserve">
+        <value>Menu erreur bouton message application système</value>
+    </data>
+    <data name="Entry0005" xml:space="preserve">
+        <value>{0} Processus information données</value>
+    </data>
+    <data name="Entry0006" xml:space="preserve">
+        <value>Utilisateur application message succès</value>
+    </data>
+    <data name="Entry0007" xml:space="preserve">
+        <value>Application barre fenêtre bonjour données succès</value>
+    </data>
+    <data name="Entry0008" xml:space="preserve">
+        <value>Dialogue bonjour information succès</value>
+    </data>
+    <data name="Entry0009" xml:space="preserve">
+        <value>Menu utilisateur information fenêtre erreur avertissement</value>
+    </data>
+    <data name="Entry0010" xml:space="preserve">
+        <value>Données bonjour</value>
+    </data>
+    <data name="Entry0011" xml:space="preserve">
+        <value>Données avertissement système</value>
+    </data>
+    <data name="Entry0012" xml:space="preserve">
+        <value>{0} Dialogue application</value>
+    </data>
+    <data name="Entry0013" xml:space="preserve">
+        <value>Erreur statut</value>
+    </data>
+    <data name="Entry0014" xml:space="preserve">
+        <value>Bonjour interface application statut</value>
+    </data>
+    <data name="Entry0015" xml:space="preserve">
+        <value>Données processus système</value>
+    </data>
+    <data name="Entry0016" xml:space="preserve">
+        <value>Menu information application système</value>
+    </data>
+    <data name="Entry0017" xml:space="preserve">
+        <value>Message statut erreur</value>
+    </data>
+    <data name="Entry0018" xml:space="preserve">
+        <value>Bonjour message système interface erreur monde</value>
+    </data>
+    <data name="Entry0019" xml:space="preserve">
+        <value>{2} Données utilisateur avertissement statut {0} {1}</value>
+    </data>
+    <data name="Entry0020" xml:space="preserve">
+        <value>{2} {0} Fenêtre interface utilisateur processus {1}</value>
+    </data>
+    <data name="Entry0021" xml:space="preserve">
+        <value>Application données bonjour</value>
+    </data>
+    <data name="Entry0022" xml:space="preserve">
+        <value>Erreur avertissement bouton</value>
+    </data>
+    <data name="Entry0023" xml:space="preserve">
+        <value>Processus données utilisateur barre bonjour dialogue</value>
+    </data>
+    <data name="Entry0024" xml:space="preserve">
+        <value>Statut bonjour</value>
+    </data>
+    <data name="Entry0025" xml:space="preserve">
+        <value>Avertissement interface</value>
+    </data>
+    <data name="Entry0026" xml:space="preserve">
+        <value>Bonjour succès interface</value>
+    </data>
+    <data name="Entry0027" xml:space="preserve">
+        <value>Utilisateur bouton erreur statut</value>
+    </data>
+    <data name="Entry0028" xml:space="preserve">
+        <value>{2} {1} {0} Processus bonjour</value>
+    </data>
+    <data name="Entry0029" xml:space="preserve">
+        <value>Bonjour avertissement</value>
+    </data>
+    <data name="Entry0030" xml:space="preserve">
+        <value>{0} Données dialogue fenêtre barre bouton {1} {2}</value>
+    </data>
+    <data name="Entry0031" xml:space="preserve">
+        <value>Fenêtre processus barre monde {0}</value>
+    </data>
+    <data name="Entry0032" xml:space="preserve">
+        <value>Message données avertissement succès</value>
+    </data>
+    <data name="Entry0033" xml:space="preserve">
+        <value>Utilisateur succès avertissement application données menu</value>
+    </data>
+    <data name="Entry0034" xml:space="preserve">
+        <value>Avertissement message</value>
+    </data>
+    <data name="Entry0035" xml:space="preserve">
+        <value>Bouton menu erreur interface application bienvenue</value>
+    </data>
+    <data name="Entry0036" xml:space="preserve">
+        <value>Fenêtre menu statut système bouton dialogue</value>
+    </data>
+    <data name="Entry0037" xml:space="preserve">
+        <value>Avertissement menu système interface barre</value>
+    </data>
+    <data name="Entry0038" xml:space="preserve">
+        <value>Message statut utilisateur information erreur</value>
+    </data>
+    <data name="Entry0039" xml:space="preserve">
+        <value>Bienvenue menu système</value>
+    </data>
+    <data name="Entry0040" xml:space="preserve">
+        <value>Avertissement information</value>
+    </data>
+    <data name="Entry0041" xml:space="preserve">
+        <value>Avertissement monde système dialogue bouton message</value>
+    </data>
+    <data name="Entry0042" xml:space="preserve">
+        <value>Monde processus utilisateur</value>
+    </data>
+    <data name="Entry0043" xml:space="preserve">
+        <value>Données utilisateur menu statut</value>
+    </data>
+    <data name="Entry0044" xml:space="preserve">
+        <value>Processus erreur application barre message</value>
+    </data>
+    <data name="Entry0045" xml:space="preserve">
+        <value>Utilisateur succès message erreur</value>
+    </data>
+    <data name="Entry0046" xml:space="preserve">
+        <value>Interface système statut données monde processus</value>
+    </data>
+    <data name="Entry0047" xml:space="preserve">
+        <value>Erreur utilisateur statut bouton {0} {1}</value>
+    </data>
+    <data name="Entry0048" xml:space="preserve">
+        <value>Application erreur {0}</value>
+    </data>
+    <data name="Entry0049" xml:space="preserve">
+        <value>Dialogue menu</value>
+    </data>
+    <data name="Entry0050" xml:space="preserve">
+        <value>Interface bienvenue information</value>
+    </data>
+    <data name="Entry0051" xml:space="preserve">
+        <value>Message application bonjour statut</value>
+    </data>
+    <data name="Entry0052" xml:space="preserve">
+        <value>{0} Barre bienvenue avertissement statut</value>
+    </data>
+    <data name="Entry0053" xml:space="preserve">
+        <value>Processus bouton dialogue barre succès</value>
+    </data>
+    <data name="Entry0054" xml:space="preserve">
+        <value>Statut interface</value>
+    </data>
+    <data name="Entry0055" xml:space="preserve">
+        <value>Statut menu message erreur barre {0}</value>
+    </data>
+    <data name="Entry0056" xml:space="preserve">
+        <value>Utilisateur dialogue avertissement bonjour</value>
+    </data>
+    <data name="Entry0057" xml:space="preserve">
+        <value>Bienvenue interface utilisateur statut processus dialogue</value>
+    </data>
+    <data name="Entry0058" xml:space="preserve">
+        <value>{1} {0} Bonjour succès</value>
+    </data>
+    <data name="Entry0059" xml:space="preserve">
+        <value>Utilisateur succès</value>
+    </data>
+    <data name="Entry0060" xml:space="preserve">
+        <value>Message fenêtre processus menu</value>
+    </data>
+    <data name="Entry0061" xml:space="preserve">
+        <value>Processus système bonjour données interface</value>
+    </data>
+    <data name="Entry0062" xml:space="preserve">
+        <value>Application statut message information</value>
+    </data>
+    <data name="Entry0063" xml:space="preserve">
+        <value>Application monde fenêtre avertissement interface menu</value>
+    </data>
+    <data name="Entry0064" xml:space="preserve">
+        <value>Fenêtre information barre utilisateur interface dialogue {0} {1}</value>
+    </data>
+    <data name="Entry0065" xml:space="preserve">
+        <value>Succès bouton données système application interface</value>
+    </data>
+    <data name="Entry0066" xml:space="preserve">
+        <value>Avertissement erreur utilisateur</value>
+    </data>
+    <data name="Entry0067" xml:space="preserve">
+        <value>Avertissement monde dialogue</value>
+    </data>
+    <data name="Entry0068" xml:space="preserve">
+        <value>Fenêtre succès avertissement monde</value>
+    </data>
+    <data name="Entry0069" xml:space="preserve">
+        <value>Utilisateur barre succès processus bonjour</value>
+    </data>
+    <data name="Entry0070" xml:space="preserve">
+        <value>Menu application statut</value>
+    </data>
+    <data name="Entry0071" xml:space="preserve">
+        <value>Dialogue statut</value>
+    </data>
+    <data name="Entry0072" xml:space="preserve">
+        <value>Monde erreur utilisateur données menu</value>
+    </data>
+    <data name="Entry0073" xml:space="preserve">
+        <value>Système menu avertissement bonjour bienvenue</value>
+    </data>
+    <data name="Entry0074" xml:space="preserve">
+        <value>{2} {0} Processus données avertissement {1}</value>
+    </data>
+    <data name="Entry0075" xml:space="preserve">
+        <value>Interface bienvenue dialogue succès utilisateur</value>
+    </data>
+    <data name="Entry0076" xml:space="preserve">
+        <value>Statut bienvenue fenêtre message</value>
+    </data>
+    <data name="Entry0077" xml:space="preserve">
+        <value>Application information</value>
+    </data>
+    <data name="Entry0078" xml:space="preserve">
+        <value>Menu message données utilisateur</value>
+    </data>
+    <data name="Entry0079" xml:space="preserve">
+        <value>Système processus interface application</value>
+    </data>
+    <data name="Entry0080" xml:space="preserve">
+        <value>Bienvenue processus dialogue utilisateur</value>
+    </data>
+    <data name="Entry0081" xml:space="preserve">
+        <value>Statut bienvenue succès processus fenêtre application</value>
+    </data>
+    <data name="Entry0082" xml:space="preserve">
+        <value>Message bonjour données système</value>
+    </data>
+    <data name="Entry0083" xml:space="preserve">
+        <value>{0} Message dialogue</value>
+    </data>
+    <data name="Entry0084" xml:space="preserve">
+        <value>Barre avertissement application bonjour données</value>
+    </data>
+    <data name="Entry0085" xml:space="preserve">
+        <value>Utilisateur menu interface fenêtre application {0}</value>
+    </data>
+    <data name="Entry0086" xml:space="preserve">
+        <value>{1} Données système {0}</value>
+    </data>
+    <data name="Entry0087" xml:space="preserve">
+        <value>Données bouton {0}</value>
+    </data>
+    <data name="Entry0088" xml:space="preserve">
+        <value>Application barre bienvenue données</value>
+    </data>
+    <data name="Entry0089" xml:space="preserve">
+        <value>Information monde</value>
+    </data>
+    <data name="Entry0090" xml:space="preserve">
+        <value>{2} {0} Bouton bonjour avertissement message interface fenêtre {1} {3}</value>
+    </data>
+    <data name="Entry0091" xml:space="preserve">
+        <value>Bouton fenêtre statut succès</value>
+    </data>
+    <data name="Entry0092" xml:space="preserve">
+        <value>{0} Interface erreur application bienvenue {1}</value>
+    </data>
+    <data name="Entry0093" xml:space="preserve">
+        <value>{3} {2} {1} Information succès bouton bonjour interface {0}</value>
+    </data>
+    <data name="Entry0094" xml:space="preserve">
+        <value>Information application dialogue</value>
+    </data>
+    <data name="Entry0095" xml:space="preserve">
+        <value>Bouton processus avertissement menu</value>
+    </data>
+    <data name="Entry0096" xml:space="preserve">
+        <value>Succès utilisateur données interface bonjour barre</value>
+    </data>
+    <data name="Entry0097" xml:space="preserve">
+        <value>Utilisateur dialogue</value>
+    </data>
+    <data name="Entry0098" xml:space="preserve">
+        <value>Bonjour interface avertissement</value>
+    </data>
+    <data name="Entry0099" xml:space="preserve">
+        <value>Données application bonjour</value>
+    </data>
+    <data name="Entry0100" xml:space="preserve">
+        <value>Menu application bonjour dialogue message monde {0}</value>
+    </data>
+    <data name="Entry0101" xml:space="preserve">
+        <value>Dialogue barre interface bouton processus utilisateur</value>
+    </data>
+    <data name="Entry0102" xml:space="preserve">
+        <value>Avertissement bouton</value>
+    </data>
+    <data name="Entry0103" xml:space="preserve">
+        <value>Système application barre</value>
+    </data>
+    <data name="Entry0104" xml:space="preserve">
+        <value>Statut fenêtre interface processus utilisateur</value>
+    </data>
+    <data name="Entry0105" xml:space="preserve">
+        <value>{3} {1} Menu dialogue bienvenue {0} {2}</value>
+    </data>
+    <data name="Entry0106" xml:space="preserve">
+        <value>Information système monde message bouton succès</value>
+    </data>
+    <data name="Entry0107" xml:space="preserve">
+        <value>Application statut interface succès menu</value>
+    </data>
+    <data name="Entry0108" xml:space="preserve">
+        <value>Utilisateur fenêtre bienvenue message avertissement</value>
+    </data>
+    <data name="Entry0109" xml:space="preserve">
+        <value>Avertissement barre message données</value>
+    </data>
+    <data name="Entry0110" xml:space="preserve">
+        <value>Fenêtre dialogue</value>
+    </data>
+    <data name="Entry0111" xml:space="preserve">
+        <value>Statut système</value>
+    </data>
+    <data name="Entry0112" xml:space="preserve">
+        <value>Bienvenue bonjour bouton statut application</value>
+    </data>
+    <data name="Entry0113" xml:space="preserve">
+        <value>Utilisateur monde</value>
+    </data>
+    <data name="Entry0114" xml:space="preserve">
+        <value>Bienvenue bonjour dialogue interface barre</value>
+    </data>
+    <data name="Entry0115" xml:space="preserve">
+        <value>Application fenêtre message {0} {1}</value>
+    </data>
+    <data name="Entry0116" xml:space="preserve">
+        <value>Fenêtre application information succès dialogue</value>
+    </data>
+    <data name="Entry0117" xml:space="preserve">
+        <value>Message monde bouton menu avertissement bienvenue</value>
+    </data>
+    <data name="Entry0118" xml:space="preserve">
+        <value>{1} Barre processus interface avertissement statut erreur {0} {2}</value>
+    </data>
+    <data name="Entry0119" xml:space="preserve">
+        <value>{0} Système bonjour bienvenue</value>
+    </data>
+    <data name="Entry0120" xml:space="preserve">
+        <value>Utilisateur dialogue menu</value>
+    </data>
+    <data name="Entry0121" xml:space="preserve">
+        <value>Succès erreur bonjour fenêtre monde dialogue</value>
+    </data>
+    <data name="Entry0122" xml:space="preserve">
+        <value>Statut fenêtre processus</value>
+    </data>
+    <data name="Entry0123" xml:space="preserve">
+        <value>Fenêtre bouton</value>
+    </data>
+    <data name="Entry0124" xml:space="preserve">
+        <value>Données avertissement erreur menu</value>
+    </data>
+    <data name="Entry0125" xml:space="preserve">
+        <value>Processus dialogue monde statut menu</value>
+    </data>
+    <data name="Entry0126" xml:space="preserve">
+        <value>Succès statut monde avertissement</value>
+    </data>
+    <data name="Entry0127" xml:space="preserve">
+        <value>Succès monde erreur système bonjour barre</value>
+    </data>
+    <data name="Entry0128" xml:space="preserve">
+        <value>Données succès monde bonjour information message</value>
+    </data>
+    <data name="Entry0129" xml:space="preserve">
+        <value>Système succès dialogue</value>
+    </data>
+    <data name="Entry0130" xml:space="preserve">
+        <value>Succès application menu utilisateur données barre</value>
+    </data>
+    <data name="Entry0131" xml:space="preserve">
+        <value>{1} Erreur information barre utilisateur avertissement fenêtre {0} {2} {3}</value>
+    </data>
+    <data name="Entry0132" xml:space="preserve">
+        <value>Succès statut bonjour dialogue</value>
+    </data>
+    <data name="Entry0133" xml:space="preserve">
+        <value>Données monde bienvenue dialogue message processus {0} {1}</value>
+    </data>
+    <data name="Entry0134" xml:space="preserve">
+        <value>Interface processus bonjour barre message</value>
+    </data>
+    <data name="Entry0135" xml:space="preserve">
+        <value>Message information bienvenue bouton {0} {1}</value>
+    </data>
+    <data name="Entry0136" xml:space="preserve">
+        <value>Statut bienvenue avertissement</value>
+    </data>
+    <data name="Entry0137" xml:space="preserve">
+        <value>{2} Erreur dialogue message système information {0} {1}</value>
+    </data>
+    <data name="Entry0138" xml:space="preserve">
+        <value>Données erreur bonjour utilisateur</value>
+    </data>
+    <data name="Entry0139" xml:space="preserve">
+        <value>Fenêtre monde dialogue</value>
+    </data>
+    <data name="Entry0140" xml:space="preserve">
+        <value>Message information bienvenue bouton processus</value>
+    </data>
+    <data name="Entry0141" xml:space="preserve">
+        <value>Dialogue données bouton</value>
+    </data>
+    <data name="Entry0142" xml:space="preserve">
+        <value>Données dialogue menu bienvenue</value>
+    </data>
+    <data name="Entry0143" xml:space="preserve">
+        <value>Dialogue menu succès processus interface avertissement</value>
+    </data>
+    <data name="Entry0144" xml:space="preserve">
+        <value>Bonjour données information message interface</value>
+    </data>
+    <data name="Entry0145" xml:space="preserve">
+        <value>Message interface application bienvenue système information {0} {1} {2}</value>
+    </data>
+    <data name="Entry0146" xml:space="preserve">
+        <value>Statut monde système bienvenue bonjour processus</value>
+    </data>
+    <data name="Entry0147" xml:space="preserve">
+        <value>Bienvenue avertissement utilisateur</value>
+    </data>
+    <data name="Entry0148" xml:space="preserve">
+        <value>Utilisateur dialogue interface</value>
+    </data>
+    <data name="Entry0149" xml:space="preserve">
+        <value>Bouton bienvenue fenêtre information interface</value>
+    </data>
+    <data name="Entry0150" xml:space="preserve">
+        <value>Dialogue menu erreur utilisateur bouton</value>
+    </data>
+    <data name="Entry0151" xml:space="preserve">
+        <value>Barre dialogue fenêtre processus</value>
+    </data>
+    <data name="Entry0152" xml:space="preserve">
+        <value>Utilisateur application dialogue menu</value>
+    </data>
+    <data name="Entry0153" xml:space="preserve">
+        <value>Données erreur application fenêtre avertissement dialogue</value>
+    </data>
+    <data name="Entry0154" xml:space="preserve">
+        <value>Avertissement statut interface menu utilisateur</value>
+    </data>
+    <data name="Entry0155" xml:space="preserve">
+        <value>Erreur succès processus</value>
+    </data>
+    <data name="Entry0156" xml:space="preserve">
+        <value>Bouton succès</value>
+    </data>
+    <data name="Entry0157" xml:space="preserve">
+        <value>Interface bouton utilisateur système monde</value>
+    </data>
+    <data name="Entry0158" xml:space="preserve">
+        <value>Interface bouton message barre</value>
+    </data>
+    <data name="Entry0159" xml:space="preserve">
+        <value>Monde données bouton application bonjour dialogue</value>
+    </data>
+    <data name="Entry0160" xml:space="preserve">
+        <value>Information monde statut données</value>
+    </data>
+    <data name="Entry0161" xml:space="preserve">
+        <value>Information erreur bienvenue monde fenêtre</value>
+    </data>
+    <data name="Entry0162" xml:space="preserve">
+        <value>Processus données utilisateur menu erreur fenêtre</value>
+    </data>
+    <data name="Entry0163" xml:space="preserve">
+        <value>Application fenêtre bouton interface erreur barre</value>
+    </data>
+    <data name="Entry0164" xml:space="preserve">
+        <value>Fenêtre bonjour information application utilisateur</value>
+    </data>
+    <data name="Entry0165" xml:space="preserve">
+        <value>Avertissement monde {0}</value>
+    </data>
+    <data name="Entry0166" xml:space="preserve">
+        <value>Statut bienvenue processus barre monde</value>
+    </data>
+    <data name="Entry0167" xml:space="preserve">
+        <value>Dialogue information bienvenue données erreur système</value>
+    </data>
+    <data name="Entry0168" xml:space="preserve">
+        <value>Succès erreur dialogue bonjour</value>
+    </data>
+    <data name="Entry0169" xml:space="preserve">
+        <value>Processus avertissement</value>
+    </data>
+    <data name="Entry0170" xml:space="preserve">
+        <value>Statut utilisateur dialogue barre message erreur</value>
+    </data>
+    <data name="Entry0171" xml:space="preserve">
+        <value>Fenêtre processus message</value>
+    </data>
+    <data name="Entry0172" xml:space="preserve">
+        <value>Barre menu</value>
+    </data>
+    <data name="Entry0173" xml:space="preserve">
+        <value>Bouton monde</value>
+    </data>
+    <data name="Entry0174" xml:space="preserve">
+        <value>Bouton données</value>
+    </data>
+    <data name="Entry0175" xml:space="preserve">
+        <value>Message erreur bouton fenêtre données monde</value>
+    </data>
+    <data name="Entry0176" xml:space="preserve">
+        <value>Processus avertissement bonjour données</value>
+    </data>
+    <data name="Entry0177" xml:space="preserve">
+        <value>Information système interface bonjour barre bouton</value>
+    </data>
+    <data name="Entry0178" xml:space="preserve">
+        <value>{0} Fenêtre succès</value>
+    </data>
+    <data name="Entry0179" xml:space="preserve">
+        <value>Erreur bonjour dialogue menu</value>
+    </data>
+    <data name="Entry0180" xml:space="preserve">
+        <value>Utilisateur application</value>
+    </data>
+    <data name="Entry0181" xml:space="preserve">
+        <value>Utilisateur interface bienvenue succès</value>
+    </data>
+    <data name="Entry0182" xml:space="preserve">
+        <value>Dialogue fenêtre application statut données bonjour</value>
+    </data>
+    <data name="Entry0183" xml:space="preserve">
+        <value>{0} Succès message bonjour {1}</value>
+    </data>
+    <data name="Entry0184" xml:space="preserve">
+        <value>Dialogue processus menu</value>
+    </data>
+    <data name="Entry0185" xml:space="preserve">
+        <value>Interface dialogue message système</value>
+    </data>
+    <data name="Entry0186" xml:space="preserve">
+        <value>Avertissement message dialogue interface données barre</value>
+    </data>
+    <data name="Entry0187" xml:space="preserve">
+        <value>Barre erreur bonjour application statut succès {0} {1}</value>
+    </data>
+    <data name="Entry0188" xml:space="preserve">
+        <value>Menu monde application données avertissement succès</value>
+    </data>
+    <data name="Entry0189" xml:space="preserve">
+        <value>{0} Information erreur monde statut système {1}</value>
+    </data>
+    <data name="Entry0190" xml:space="preserve">
+        <value>Bonjour succès processus barre statut</value>
+    </data>
+    <data name="Entry0191" xml:space="preserve">
+        <value>{1} Bonjour système menu {0} {2}</value>
+    </data>
+    <data name="Entry0192" xml:space="preserve">
+        <value>Message interface processus monde</value>
+    </data>
+    <data name="Entry0193" xml:space="preserve">
+        <value>Données bienvenue barre succès</value>
+    </data>
+    <data name="Entry0194" xml:space="preserve">
+        <value>{2} Processus application {0} {1}</value>
+    </data>
+    <data name="Entry0195" xml:space="preserve">
+        <value>Succès message statut bonjour avertissement</value>
+    </data>
+    <data name="Entry0196" xml:space="preserve">
+        <value>Bienvenue données utilisateur information avertissement</value>
+    </data>
+    <data name="Entry0197" xml:space="preserve">
+        <value>Interface dialogue avertissement message fenêtre</value>
+    </data>
+    <data name="Entry0198" xml:space="preserve">
+        <value>Application message bonjour système</value>
+    </data>
+    <data name="Entry0199" xml:space="preserve">
+        <value>{2} {1} Dialogue bouton barre fenêtre menu {0}</value>
+    </data>
+    <data name="Entry0200" xml:space="preserve">
+        <value>Dialogue avertissement</value>
+    </data>
+    <data name="Entry0201" xml:space="preserve">
+        <value>Application système processus</value>
+    </data>
+    <data name="Entry0202" xml:space="preserve">
+        <value>{1} Processus bienvenue monde erreur message {0} {2}</value>
+    </data>
+    <data name="Entry0203" xml:space="preserve">
+        <value>Succès processus bonjour utilisateur fenêtre</value>
+    </data>
+    <data name="Entry0204" xml:space="preserve">
+        <value>Utilisateur bienvenue interface</value>
+    </data>
+    <data name="Entry0205" xml:space="preserve">
+        <value>Monde bonjour avertissement processus données</value>
+    </data>
+    <data name="Entry0206" xml:space="preserve">
+        <value>Erreur statut utilisateur bonjour</value>
+    </data>
+    <data name="Entry0207" xml:space="preserve">
+        <value>Avertissement interface</value>
+    </data>
+    <data name="Entry0208" xml:space="preserve">
+        <value>Application information erreur monde fenêtre utilisateur</value>
+    </data>
+    <data name="Entry0209" xml:space="preserve">
+        <value>Processus données fenêtre message bienvenue</value>
+    </data>
+    <data name="Entry0210" xml:space="preserve">
+        <value>Données information dialogue</value>
+    </data>
+    <data name="Entry0211" xml:space="preserve">
+        <value>Succès monde dialogue utilisateur</value>
+    </data>
+    <data name="Entry0212" xml:space="preserve">
+        <value>Données dialogue bienvenue application</value>
+    </data>
+    <data name="Entry0213" xml:space="preserve">
+        <value>Interface système processus</value>
+    </data>
+    <data name="Entry0214" xml:space="preserve">
+        <value>{3} {2} Application information {0} {1}</value>
+    </data>
+    <data name="Entry0215" xml:space="preserve">
+        <value>Menu application barre message</value>
+    </data>
+    <data name="Entry0216" xml:space="preserve">
+        <value>{1} Bienvenue succès erreur statut {0}</value>
+    </data>
+    <data name="Entry0217" xml:space="preserve">
+        <value>Avertissement erreur statut données utilisateur fenêtre</value>
+    </data>
+    <data name="Entry0218" xml:space="preserve">
+        <value>{1} {0} Bouton avertissement processus {2} {3}</value>
+    </data>
+    <data name="Entry0219" xml:space="preserve">
+        <value>Menu avertissement fenêtre erreur monde</value>
+    </data>
+    <data name="Entry0220" xml:space="preserve">
+        <value>Fenêtre information erreur interface processus message</value>
+    </data>
+    <data name="Entry0221" xml:space="preserve">
+        <value>Bouton application système</value>
+    </data>
+    <data name="Entry0222" xml:space="preserve">
+        <value>{3} {2} Barre succès avertissement erreur {0} {1}</value>
+    </data>
+    <data name="Entry0223" xml:space="preserve">
+        <value>Barre interface erreur bouton</value>
+    </data>
+    <data name="Entry0224" xml:space="preserve">
+        <value>Utilisateur bonjour système</value>
+    </data>
+    <data name="Entry0225" xml:space="preserve">
+        <value>Bouton système fenêtre monde</value>
+    </data>
+    <data name="Entry0226" xml:space="preserve">
+        <value>Bienvenue utilisateur</value>
+    </data>
+    <data name="Entry0227" xml:space="preserve">
+        <value>Succès fenêtre dialogue utilisateur processus monde</value>
+    </data>
+    <data name="Entry0228" xml:space="preserve">
+        <value>Bouton processus monde dialogue données</value>
+    </data>
+    <data name="Entry0229" xml:space="preserve">
+        <value>Système processus interface bonjour application bouton</value>
+    </data>
+    <data name="Entry0230" xml:space="preserve">
+        <value>Monde données barre erreur bouton</value>
+    </data>
+    <data name="Entry0231" xml:space="preserve">
+        <value>Bonjour bouton</value>
+    </data>
+    <data name="Entry0232" xml:space="preserve">
+        <value>{1} Information erreur monde application processus {0}</value>
+    </data>
+    <data name="Entry0233" xml:space="preserve">
+        <value>Données succès application</value>
+    </data>
+    <data name="Entry0234" xml:space="preserve">
+        <value>Données fenêtre bienvenue bonjour</value>
+    </data>
+    <data name="Entry0235" xml:space="preserve">
+        <value>Bonjour avertissement</value>
+    </data>
+    <data name="Entry0236" xml:space="preserve">
+        <value>Bouton utilisateur barre</value>
+    </data>
+    <data name="Entry0237" xml:space="preserve">
+        <value>Avertissement application</value>
+    </data>
+    <data name="Entry0238" xml:space="preserve">
+        <value>Interface processus utilisateur</value>
+    </data>
+    <data name="Entry0239" xml:space="preserve">
+        <value>Information système</value>
+    </data>
+    <data name="Entry0240" xml:space="preserve">
+        <value>Bienvenue bouton processus menu bonjour {0}</value>
+    </data>
+    <data name="Entry0241" xml:space="preserve">
+        <value>Bonjour monde erreur dialogue système</value>
+    </data>
+    <data name="Entry0242" xml:space="preserve">
+        <value>Erreur processus dialogue</value>
+    </data>
+    <data name="Entry0243" xml:space="preserve">
+        <value>Monde erreur utilisateur bonjour application</value>
+    </data>
+    <data name="Entry0244" xml:space="preserve">
+        <value>Interface application fenêtre statut menu</value>
+    </data>
+    <data name="Entry0245" xml:space="preserve">
+        <value>Processus interface avertissement</value>
+    </data>
+    <data name="Entry0246" xml:space="preserve">
+        <value>Erreur information barre statut interface</value>
+    </data>
+    <data name="Entry0247" xml:space="preserve">
+        <value>Erreur barre information monde</value>
+    </data>
+    <data name="Entry0248" xml:space="preserve">
+        <value>Succès avertissement statut données bouton application</value>
+    </data>
+    <data name="Entry0249" xml:space="preserve">
+        <value>Erreur monde</value>
+    </data>
+    <data name="Entry0250" xml:space="preserve">
+        <value>Fenêtre utilisateur interface menu barre données</value>
+    </data>
+    <data name="Entry0251" xml:space="preserve">
+        <value>Menu message application utilisateur données</value>
+    </data>
+    <data name="Entry0252" xml:space="preserve">
+        <value>Application processus</value>
+    </data>
+    <data name="Entry0253" xml:space="preserve">
+        <value>Système barre</value>
+    </data>
+    <data name="Entry0254" xml:space="preserve">
+        <value>Monde dialogue</value>
+    </data>
+    <data name="Entry0255" xml:space="preserve">
+        <value>{2} {1} {0} Bonjour dialogue erreur information bouton application</value>
+    </data>
+    <data name="Entry0256" xml:space="preserve">
+        <value>Bonjour succès message</value>
+    </data>
+    <data name="Entry0257" xml:space="preserve">
+        <value>Barre erreur bienvenue</value>
+    </data>
+    <data name="Entry0258" xml:space="preserve">
+        <value>Monde message bouton</value>
+    </data>
+    <data name="Entry0259" xml:space="preserve">
+        <value>Dialogue bonjour bienvenue fenêtre données utilisateur</value>
+    </data>
+    <data name="Entry0260" xml:space="preserve">
+        <value>{0} Données interface dialogue bienvenue fenêtre {1}</value>
+    </data>
+    <data name="Entry0261" xml:space="preserve">
+        <value>Monde application bienvenue fenêtre</value>
+    </data>
+    <data name="Entry0262" xml:space="preserve">
+        <value>Utilisateur dialogue</value>
+    </data>
+    <data name="Entry0263" xml:space="preserve">
+        <value>Information bouton</value>
+    </data>
+    <data name="Entry0264" xml:space="preserve">
+        <value>Barre dialogue</value>
+    </data>
+    <data name="Entry0265" xml:space="preserve">
+        <value>Avertissement dialogue</value>
+    </data>
+    <data name="Entry0266" xml:space="preserve">
+        <value>Processus bouton information</value>
+    </data>
+    <data name="Entry0267" xml:space="preserve">
+        <value>Fenêtre bouton système barre</value>
+    </data>
+    <data name="Entry0268" xml:space="preserve">
+        <value>Système utilisateur avertissement</value>
+    </data>
+    <data name="Entry0269" xml:space="preserve">
+        <value>Bonjour succès bouton dialogue</value>
+    </data>
+    <data name="Entry0270" xml:space="preserve">
+        <value>Message erreur bonjour monde</value>
+    </data>
+    <data name="Entry0271" xml:space="preserve">
+        <value>Système utilisateur statut succès dialogue processus</value>
+    </data>
+    <data name="Entry0272" xml:space="preserve">
+        <value>Fenêtre monde utilisateur dialogue processus bonjour</value>
+    </data>
+    <data name="Entry0273" xml:space="preserve">
+        <value>Succès information utilisateur menu fenêtre</value>
+    </data>
+    <data name="Entry0274" xml:space="preserve">
+        <value>Menu dialogue monde</value>
+    </data>
+    <data name="Entry0275" xml:space="preserve">
+        <value>Bouton dialogue avertissement bonjour bienvenue message</value>
+    </data>
+    <data name="Entry0276" xml:space="preserve">
+        <value>Processus information avertissement succès erreur données</value>
+    </data>
+    <data name="Entry0277" xml:space="preserve">
+        <value>Interface bonjour barre bienvenue statut</value>
+    </data>
+    <data name="Entry0278" xml:space="preserve">
+        <value>Application dialogue interface</value>
+    </data>
+    <data name="Entry0279" xml:space="preserve">
+        <value>Message statut application information</value>
+    </data>
+    <data name="Entry0280" xml:space="preserve">
+        <value>Message processus erreur information barre bouton</value>
+    </data>
+    <data name="Entry0281" xml:space="preserve">
+        <value>Bienvenue système</value>
+    </data>
+    <data name="Entry0282" xml:space="preserve">
+        <value>Message application bienvenue</value>
+    </data>
+    <data name="Entry0283" xml:space="preserve">
+        <value>Monde erreur données succès bonjour système</value>
+    </data>
+    <data name="Entry0284" xml:space="preserve">
+        <value>Bienvenue statut succès application erreur bonjour</value>
+    </data>
+    <data name="Entry0285" xml:space="preserve">
+        <value>Bonjour succès avertissement</value>
+    </data>
+    <data name="Entry0286" xml:space="preserve">
+        <value>Dialogue processus interface information bouton utilisateur</value>
+    </data>
+    <data name="Entry0287" xml:space="preserve">
+        <value>Application système dialogue succès information statut</value>
+    </data>
+    <data name="Entry0288" xml:space="preserve">
+        <value>Menu dialogue succès</value>
+    </data>
+    <data name="Entry0289" xml:space="preserve">
+        <value>Dialogue bonjour information bouton</value>
+    </data>
+    <data name="Entry0290" xml:space="preserve">
+        <value>{2} {1} Données monde {0}</value>
+    </data>
+    <data name="Entry0291" xml:space="preserve">
+        <value>Utilisateur interface</value>
+    </data>
+    <data name="Entry0292" xml:space="preserve">
+        <value>Utilisateur information système</value>
+    </data>
+    <data name="Entry0293" xml:space="preserve">
+        <value>Succès menu données dialogue bouton utilisateur</value>
+    </data>
+    <data name="Entry0294" xml:space="preserve">
+        <value>Interface utilisateur</value>
+    </data>
+    <data name="Entry0295" xml:space="preserve">
+        <value>Dialogue avertissement</value>
+    </data>
+    <data name="Entry0296" xml:space="preserve">
+        <value>Barre interface succès données bienvenue information</value>
+    </data>
+    <data name="Entry0297" xml:space="preserve">
+        <value>Message fenêtre processus utilisateur succès</value>
+    </data>
+    <data name="Entry0298" xml:space="preserve">
+        <value>Application message utilisateur statut système</value>
+    </data>
+    <data name="Entry0299" xml:space="preserve">
+        <value>{0} Fenêtre application menu bienvenue message succès {1}</value>
+    </data>
+    <data name="Entry0300" xml:space="preserve">
+        <value>Système bonjour processus succès bienvenue erreur</value>
+    </data>
+    <data name="Entry0301" xml:space="preserve">
+        <value>Information bienvenue fenêtre</value>
+    </data>
+    <data name="Entry0302" xml:space="preserve">
+        <value>Interface bienvenue</value>
+    </data>
+    <data name="Entry0303" xml:space="preserve">
+        <value>Menu interface application information données utilisateur</value>
+    </data>
+    <data name="Entry0304" xml:space="preserve">
+        <value>{0} Fenêtre dialogue bonjour {1}</value>
+    </data>
+    <data name="Entry0305" xml:space="preserve">
+        <value>Bouton avertissement système application fenêtre processus</value>
+    </data>
+    <data name="Entry0306" xml:space="preserve">
+        <value>Information erreur</value>
+    </data>
+    <data name="Entry0307" xml:space="preserve">
+        <value>Application avertissement</value>
+    </data>
+    <data name="Entry0308" xml:space="preserve">
+        <value>Information utilisateur bienvenue dialogue</value>
+    </data>
+    <data name="Entry0309" xml:space="preserve">
+        <value>Information barre erreur statut</value>
+    </data>
+    <data name="Entry0310" xml:space="preserve">
+        <value>Interface système</value>
+    </data>
+    <data name="Entry0311" xml:space="preserve">
+        <value>Données application processus</value>
+    </data>
+    <data name="Entry0312" xml:space="preserve">
+        <value>Avertissement information bouton barre erreur bienvenue</value>
+    </data>
+    <data name="Entry0313" xml:space="preserve">
+        <value>Système statut menu avertissement dialogue</value>
+    </data>
+    <data name="Entry0314" xml:space="preserve">
+        <value>{2} {1} Avertissement statut fenêtre utilisateur information erreur {0} {3}</value>
+    </data>
+    <data name="Entry0315" xml:space="preserve">
+        <value>Information utilisateur monde</value>
+    </data>
+    <data name="Entry0316" xml:space="preserve">
+        <value>Fenêtre bonjour processus système application</value>
+    </data>
+    <data name="Entry0317" xml:space="preserve">
+        <value>Erreur interface succès bienvenue fenêtre</value>
+    </data>
+    <data name="Entry0318" xml:space="preserve">
+        <value>Données application statut</value>
+    </data>
+    <data name="Entry0319" xml:space="preserve">
+        <value>{1} Utilisateur application avertissement {0} {2} {3}</value>
+    </data>
+    <data name="Entry0320" xml:space="preserve">
+        <value>Barre utilisateur bienvenue données</value>
+    </data>
+    <data name="Entry0321" xml:space="preserve">
+        <value>Système application statut bouton données dialogue</value>
+    </data>
+    <data name="Entry0322" xml:space="preserve">
+        <value>Dialogue monde bouton</value>
+    </data>
+    <data name="Entry0323" xml:space="preserve">
+        <value>Erreur processus {0}</value>
+    </data>
+    <data name="Entry0324" xml:space="preserve">
+        <value>Application information système {0} {1} {2} {3}</value>
+    </data>
+    <data name="Entry0325" xml:space="preserve">
+        <value>Dialogue bienvenue système avertissement</value>
+    </data>
+    <data name="Entry0326" xml:space="preserve">
+        <value>Processus bouton</value>
+    </data>
+    <data name="Entry0327" xml:space="preserve">
+        <value>Application fenêtre</value>
+    </data>
+    <data name="Entry0328" xml:space="preserve">
+        <value>Information dialogue</value>
+    </data>
+    <data name="Entry0329" xml:space="preserve">
+        <value>Information avertissement bonjour menu</value>
+    </data>
+    <data name="Entry0330" xml:space="preserve">
+        <value>Menu dialogue</value>
+    </data>
+    <data name="Entry0331" xml:space="preserve">
+        <value>Statut utilisateur bouton interface</value>
+    </data>
+    <data name="Entry0332" xml:space="preserve">
+        <value>Processus succès</value>
+    </data>
+    <data name="Entry0333" xml:space="preserve">
+        <value>Fenêtre système avertissement</value>
+    </data>
+    <data name="Entry0334" xml:space="preserve">
+        <value>Message menu</value>
+    </data>
+    <data name="Entry0335" xml:space="preserve">
+        <value>{1} Erreur barre {0} {2}</value>
+    </data>
+    <data name="Entry0336" xml:space="preserve">
+        <value>Données bouton</value>
+    </data>
+    <data name="Entry0337" xml:space="preserve">
+        <value>Dialogue bonjour</value>
+    </data>
+    <data name="Entry0338" xml:space="preserve">
+        <value>Statut bienvenue utilisateur</value>
+    </data>
+    <data name="Entry0339" xml:space="preserve">
+        <value>Barre fenêtre monde</value>
+    </data>
+    <data name="Entry0340" xml:space="preserve">
+        <value>Statut dialogue erreur</value>
+    </data>
+    <data name="Entry0341" xml:space="preserve">
+        <value>Utilisateur dialogue information bonjour barre processus</value>
+    </data>
+    <data name="Entry0342" xml:space="preserve">
+        <value>Interface application statut utilisateur bonjour</value>
+    </data>
+    <data name="Entry0343" xml:space="preserve">
+        <value>Fenêtre données application message interface</value>
+    </data>
+    <data name="Entry0344" xml:space="preserve">
+        <value>Bonjour données</value>
+    </data>
+    <data name="Entry0345" xml:space="preserve">
+        <value>{3} {0} Bouton statut avertissement interface bonjour {1} {2}</value>
+    </data>
+    <data name="Entry0346" xml:space="preserve">
+        <value>Succès barre</value>
+    </data>
+    <data name="Entry0347" xml:space="preserve">
+        <value>Bienvenue avertissement bonjour application menu</value>
+    </data>
+    <data name="Entry0348" xml:space="preserve">
+        <value>Monde interface processus information</value>
+    </data>
+    <data name="Entry0349" xml:space="preserve">
+        <value>Bouton information message bonjour</value>
+    </data>
+    <data name="Entry0350" xml:space="preserve">
+        <value>Fenêtre dialogue barre bouton bonjour</value>
+    </data>
+    <data name="Entry0351" xml:space="preserve">
+        <value>Dialogue bienvenue message</value>
+    </data>
+    <data name="Entry0352" xml:space="preserve">
+        <value>Erreur message</value>
+    </data>
+    <data name="Entry0353" xml:space="preserve">
+        <value>Dialogue avertissement erreur système</value>
+    </data>
+    <data name="Entry0354" xml:space="preserve">
+        <value>Dialogue erreur</value>
+    </data>
+    <data name="Entry0355" xml:space="preserve">
+        <value>Application menu données système</value>
+    </data>
+    <data name="Entry0356" xml:space="preserve">
+        <value>Erreur bienvenue utilisateur système succès</value>
+    </data>
+    <data name="Entry0357" xml:space="preserve">
+        <value>Message bonjour</value>
+    </data>
+    <data name="Entry0358" xml:space="preserve">
+        <value>Barre succès</value>
+    </data>
+    <data name="Entry0359" xml:space="preserve">
+        <value>Application erreur</value>
+    </data>
+    <data name="Entry0360" xml:space="preserve">
+        <value>Barre dialogue utilisateur succès bouton application</value>
+    </data>
+    <data name="Entry0361" xml:space="preserve">
+        <value>{1} {0} Statut information bouton fenêtre {2}</value>
+    </data>
+    <data name="Entry0362" xml:space="preserve">
+        <value>Statut données</value>
+    </data>
+    <data name="Entry0363" xml:space="preserve">
+        <value>Erreur statut</value>
+    </data>
+    <data name="Entry0364" xml:space="preserve">
+        <value>{0} Bienvenue bonjour processus dialogue</value>
+    </data>
+    <data name="Entry0365" xml:space="preserve">
+        <value>Application données</value>
+    </data>
+    <data name="Entry0366" xml:space="preserve">
+        <value>Erreur dialogue système</value>
+    </data>
+    <data name="Entry0367" xml:space="preserve">
+        <value>Dialogue avertissement interface monde données fenêtre</value>
+    </data>
+    <data name="Entry0368" xml:space="preserve">
+        <value>Données utilisateur barre interface information bouton</value>
+    </data>
+    <data name="Entry0369" xml:space="preserve">
+        <value>{1} Processus statut monde application bouton interface {0}</value>
+    </data>
+    <data name="Entry0370" xml:space="preserve">
+        <value>Fenêtre monde message système {0}</value>
+    </data>
+    <data name="Entry0371" xml:space="preserve">
+        <value>Message statut fenêtre</value>
+    </data>
+    <data name="Entry0372" xml:space="preserve">
+        <value>Bienvenue utilisateur succès information menu</value>
+    </data>
+    <data name="Entry0373" xml:space="preserve">
+        <value>Bonjour avertissement bienvenue</value>
+    </data>
+    <data name="Entry0374" xml:space="preserve">
+        <value>Monde bouton système dialogue utilisateur application</value>
+    </data>
+    <data name="Entry0375" xml:space="preserve">
+        <value>Dialogue bienvenue succès utilisateur monde</value>
+    </data>
+    <data name="Entry0376" xml:space="preserve">
+        <value>Utilisateur barre interface bouton statut fenêtre</value>
+    </data>
+    <data name="Entry0377" xml:space="preserve">
+        <value>Monde utilisateur</value>
+    </data>
+    <data name="Entry0378" xml:space="preserve">
+        <value>Information système message application</value>
+    </data>
+    <data name="Entry0379" xml:space="preserve">
+        <value>Dialogue succès avertissement erreur système bouton</value>
+    </data>
+    <data name="Entry0380" xml:space="preserve">
+        <value>Interface utilisateur information menu statut</value>
+    </data>
+    <data name="Entry0381" xml:space="preserve">
+        <value>Bienvenue barre avertissement système information fenêtre</value>
+    </data>
+    <data name="Entry0382" xml:space="preserve">
+        <value>Données information bonjour</value>
+    </data>
+    <data name="Entry0383" xml:space="preserve">
+        <value>Système menu succès application barre</value>
+    </data>
+    <data name="Entry0384" xml:space="preserve">
+        <value>Monde erreur menu fenêtre application utilisateur</value>
+    </data>
+    <data name="Entry0385" xml:space="preserve">
+        <value>Bienvenue application message avertissement dialogue fenêtre</value>
+    </data>
+    <data name="Entry0386" xml:space="preserve">
+        <value>{0} Menu erreur système {1} {2}</value>
+    </data>
+    <data name="Entry0387" xml:space="preserve">
+        <value>Système bonjour application processus utilisateur</value>
+    </data>
+    <data name="Entry0388" xml:space="preserve">
+        <value>Bonjour menu application système monde</value>
+    </data>
+    <data name="Entry0389" xml:space="preserve">
+        <value>{0} Fenêtre statut dialogue {1}</value>
+    </data>
+    <data name="Entry0390" xml:space="preserve">
+        <value>Avertissement message dialogue application interface</value>
+    </data>
+    <data name="Entry0391" xml:space="preserve">
+        <value>Bonjour monde</value>
+    </data>
+    <data name="Entry0392" xml:space="preserve">
+        <value>Bienvenue statut succès processus information fenêtre</value>
+    </data>
+    <data name="Entry0393" xml:space="preserve">
+        <value>{0} Fenêtre information message erreur</value>
+    </data>
+    <data name="Entry0394" xml:space="preserve">
+        <value>Statut données application</value>
+    </data>
+    <data name="Entry0395" xml:space="preserve">
+        <value>Fenêtre bouton message</value>
+    </data>
+    <data name="Entry0396" xml:space="preserve">
+        <value>{3} {2} {0} Interface bonjour système barre {1}</value>
+    </data>
+    <data name="Entry0397" xml:space="preserve">
+        <value>Bonjour statut</value>
+    </data>
+    <data name="Entry0398" xml:space="preserve">
+        <value>Bouton dialogue bienvenue processus avertissement utilisateur {0}</value>
+    </data>
+    <data name="Entry0399" xml:space="preserve">
+        <value>{0} Application bouton statut utilisateur interface {1}</value>
+    </data>
+    <data name="Entry0400" xml:space="preserve">
+        <value>{0} Barre utilisateur {1}</value>
+    </data>
+    <data name="Entry0401" xml:space="preserve">
+        <value>Menu bienvenue succès bonjour dialogue bouton</value>
+    </data>
+    <data name="Entry0402" xml:space="preserve">
+        <value>Interface dialogue système données menu bienvenue</value>
+    </data>
+    <data name="Entry0403" xml:space="preserve">
+        <value>Bienvenue bonjour utilisateur succès</value>
+    </data>
+    <data name="Entry0404" xml:space="preserve">
+        <value>{2} {1} Message système bouton application fenêtre données {0}</value>
+    </data>
+    <data name="Entry0405" xml:space="preserve">
+        <value>{2} {1} Système menu {0}</value>
+    </data>
+    <data name="Entry0406" xml:space="preserve">
+        <value>Avertissement monde bouton menu</value>
+    </data>
+    <data name="Entry0407" xml:space="preserve">
+        <value>Menu bienvenue processus fenêtre</value>
+    </data>
+    <data name="Entry0408" xml:space="preserve">
+        <value>Utilisateur dialogue données message</value>
+    </data>
+    <data name="Entry0409" xml:space="preserve">
+        <value>Interface données bonjour bouton succès erreur</value>
+    </data>
+    <data name="Entry0410" xml:space="preserve">
+        <value>Bonjour erreur succès application barre</value>
+    </data>
+    <data name="Entry0411" xml:space="preserve">
+        <value>Message dialogue</value>
+    </data>
+    <data name="Entry0412" xml:space="preserve">
+        <value>Bienvenue application statut bouton</value>
+    </data>
+    <data name="Entry0413" xml:space="preserve">
+        <value>Monde données processus interface bonjour information</value>
+    </data>
+    <data name="Entry0414" xml:space="preserve">
+        <value>Utilisateur application</value>
+    </data>
+    <data name="Entry0415" xml:space="preserve">
+        <value>Système information avertissement erreur utilisateur interface</value>
+    </data>
+    <data name="Entry0416" xml:space="preserve">
+        <value>Bonjour avertissement application</value>
+    </data>
+    <data name="Entry0417" xml:space="preserve">
+        <value>{0} Information bonjour erreur processus {1} {2}</value>
+    </data>
+    <data name="Entry0418" xml:space="preserve">
+        <value>Dialogue avertissement application</value>
+    </data>
+    <data name="Entry0419" xml:space="preserve">
+        <value>Statut fenêtre système utilisateur</value>
+    </data>
+    <data name="Entry0420" xml:space="preserve">
+        <value>{1} {0} Barre succès</value>
+    </data>
+    <data name="Entry0421" xml:space="preserve">
+        <value>{2} {0} Interface fenêtre bienvenue {1} {3}</value>
+    </data>
+    <data name="Entry0422" xml:space="preserve">
+        <value>Bouton information message menu</value>
+    </data>
+    <data name="Entry0423" xml:space="preserve">
+        <value>Succès application</value>
+    </data>
+    <data name="Entry0424" xml:space="preserve">
+        <value>{3} {0} Information fenêtre interface {1} {2}</value>
+    </data>
+    <data name="Entry0425" xml:space="preserve">
+        <value>{2} {1} Statut avertissement bonjour {0} {3}</value>
+    </data>
+    <data name="Entry0426" xml:space="preserve">
+        <value>{2} {1} {0} Système barre {3}</value>
+    </data>
+    <data name="Entry0427" xml:space="preserve">
+        <value>{1} {0} Bouton dialogue données statut bienvenue {2}</value>
+    </data>
+    <data name="Entry0428" xml:space="preserve">
+        <value>Bouton monde dialogue</value>
+    </data>
+    <data name="Entry0429" xml:space="preserve">
+        <value>Message information application</value>
+    </data>
+    <data name="Entry0430" xml:space="preserve">
+        <value>Bouton interface</value>
+    </data>
+    <data name="Entry0431" xml:space="preserve">
+        <value>Avertissement succès fenêtre bonjour système bienvenue</value>
+    </data>
+    <data name="Entry0432" xml:space="preserve">
+        <value>Bouton message interface fenêtre</value>
+    </data>
+    <data name="Entry0433" xml:space="preserve">
+        <value>Avertissement statut</value>
+    </data>
+    <data name="Entry0434" xml:space="preserve">
+        <value>Utilisateur message bouton avertissement</value>
+    </data>
+    <data name="Entry0435" xml:space="preserve">
+        <value>Avertissement dialogue</value>
+    </data>
+    <data name="Entry0436" xml:space="preserve">
+        <value>Erreur avertissement fenêtre menu message interface</value>
+    </data>
+    <data name="Entry0437" xml:space="preserve">
+        <value>Avertissement bouton</value>
+    </data>
+    <data name="Entry0438" xml:space="preserve">
+        <value>Succès message</value>
+    </data>
+    <data name="Entry0439" xml:space="preserve">
+        <value>{0} Bienvenue bonjour {1} {2} {3}</value>
+    </data>
+    <data name="Entry0440" xml:space="preserve">
+        <value>Information erreur application interface barre monde</value>
+    </data>
+    <data name="Entry0441" xml:space="preserve">
+        <value>Avertissement message utilisateur succès</value>
+    </data>
+    <data name="Entry0442" xml:space="preserve">
+        <value>Barre bienvenue</value>
+    </data>
+    <data name="Entry0443" xml:space="preserve">
+        <value>Monde information données processus</value>
+    </data>
+    <data name="Entry0444" xml:space="preserve">
+        <value>Monde dialogue fenêtre application statut</value>
+    </data>
+    <data name="Entry0445" xml:space="preserve">
+        <value>Bienvenue fenêtre statut monde</value>
+    </data>
+    <data name="Entry0446" xml:space="preserve">
+        <value>Bonjour message</value>
+    </data>
+    <data name="Entry0447" xml:space="preserve">
+        <value>Bonjour processus barre menu</value>
+    </data>
+    <data name="Entry0448" xml:space="preserve">
+        <value>Processus succès barre monde application bienvenue</value>
+    </data>
+    <data name="Entry0449" xml:space="preserve">
+        <value>{3} {2} {1} {0} Processus menu monde information</value>
+    </data>
+    <data name="Entry0450" xml:space="preserve">
+        <value>Information avertissement monde fenêtre</value>
+    </data>
+    <data name="Entry0451" xml:space="preserve">
+        <value>Bienvenue information fenêtre application données</value>
+    </data>
+    <data name="Entry0452" xml:space="preserve">
+        <value>Succès interface information</value>
+    </data>
+    <data name="Entry0453" xml:space="preserve">
+        <value>Menu application interface statut système fenêtre</value>
+    </data>
+    <data name="Entry0454" xml:space="preserve">
+        <value>Interface fenêtre barre succès information</value>
+    </data>
+    <data name="Entry0455" xml:space="preserve">
+        <value>Fenêtre bienvenue message succès {0}</value>
+    </data>
+    <data name="Entry0456" xml:space="preserve">
+        <value>Menu bonjour statut information erreur processus</value>
+    </data>
+    <data name="Entry0457" xml:space="preserve">
+        <value>Données système menu barre</value>
+    </data>
+    <data name="Entry0458" xml:space="preserve">
+        <value>{2} {1} {0} Interface processus erreur message système</value>
+    </data>
+    <data name="Entry0459" xml:space="preserve">
+        <value>{2} Bonjour monde {0} {1}</value>
+    </data>
+    <data name="Entry0460" xml:space="preserve">
+        <value>Avertissement bienvenue barre système</value>
+    </data>
+    <data name="Entry0461" xml:space="preserve">
+        <value>Application monde fenêtre</value>
+    </data>
+    <data name="Entry0462" xml:space="preserve">
+        <value>Avertissement interface dialogue succès système statut</value>
+    </data>
+    <data name="Entry0463" xml:space="preserve">
+        <value>Monde interface bouton application</value>
+    </data>
+    <data name="Entry0464" xml:space="preserve">
+        <value>Succès bonjour application erreur utilisateur monde</value>
+    </data>
+    <data name="Entry0465" xml:space="preserve">
+        <value>{2} Application avertissement {0} {1} {3}</value>
+    </data>
+    <data name="Entry0466" xml:space="preserve">
+        <value>Erreur succès</value>
+    </data>
+    <data name="Entry0467" xml:space="preserve">
+        <value>{1} {0} Utilisateur succès</value>
+    </data>
+    <data name="Entry0468" xml:space="preserve">
+        <value>Menu monde barre statut</value>
+    </data>
+    <data name="Entry0469" xml:space="preserve">
+        <value>Données dialogue utilisateur application avertissement {0} {1} {2}</value>
+    </data>
+    <data name="Entry0470" xml:space="preserve">
+        <value>Processus menu bienvenue</value>
+    </data>
+    <data name="Entry0471" xml:space="preserve">
+        <value>Application barre statut</value>
+    </data>
+    <data name="Entry0472" xml:space="preserve">
+        <value>Statut application utilisateur fenêtre bonjour bienvenue</value>
+    </data>
+    <data name="Entry0473" xml:space="preserve">
+        <value>{3} Barre utilisateur application dialogue {0} {1} {2}</value>
+    </data>
+    <data name="Entry0474" xml:space="preserve">
+        <value>{2} Bouton information bonjour {0} {1}</value>
+    </data>
+    <data name="Entry0475" xml:space="preserve">
+        <value>Information utilisateur fenêtre données</value>
+    </data>
+    <data name="Entry0476" xml:space="preserve">
+        <value>Message statut avertissement</value>
+    </data>
+    <data name="Entry0477" xml:space="preserve">
+        <value>{0} Barre succès dialogue information erreur</value>
+    </data>
+    <data name="Entry0478" xml:space="preserve">
+        <value>Utilisateur fenêtre dialogue bouton</value>
+    </data>
+    <data name="Entry0479" xml:space="preserve">
+        <value>Bienvenue information menu fenêtre système</value>
+    </data>
+    <data name="Entry0480" xml:space="preserve">
+        <value>Bouton application données utilisateur fenêtre</value>
+    </data>
+    <data name="Entry0481" xml:space="preserve">
+        <value>Système avertissement monde dialogue</value>
+    </data>
+    <data name="Entry0482" xml:space="preserve">
+        <value>Application données système bonjour interface</value>
+    </data>
+    <data name="Entry0483" xml:space="preserve">
+        <value>Bouton système information barre bonjour interface {0}</value>
+    </data>
+    <data name="Entry0484" xml:space="preserve">
+        <value>Message interface</value>
+    </data>
+    <data name="Entry0485" xml:space="preserve">
+        <value>{3} {1} Interface bienvenue barre {0} {2}</value>
+    </data>
+    <data name="Entry0486" xml:space="preserve">
+        <value>Menu information message</value>
+    </data>
+    <data name="Entry0487" xml:space="preserve">
+        <value>{1} {0} Statut données erreur bonjour menu</value>
+    </data>
+    <data name="Entry0488" xml:space="preserve">
+        <value>Données menu information bonjour statut succès</value>
+    </data>
+    <data name="Entry0489" xml:space="preserve">
+        <value>Bouton barre données utilisateur</value>
+    </data>
+    <data name="Entry0490" xml:space="preserve">
+        <value>Processus information application menu</value>
+    </data>
+    <data name="Entry0491" xml:space="preserve">
+        <value>Erreur données barre</value>
+    </data>
+    <data name="Entry0492" xml:space="preserve">
+        <value>Menu statut monde bienvenue</value>
+    </data>
+    <data name="Entry0493" xml:space="preserve">
+        <value>Processus erreur interface information monde bienvenue</value>
+    </data>
+    <data name="Entry0494" xml:space="preserve">
+        <value>Fenêtre interface bonjour statut</value>
+    </data>
+    <data name="Entry0495" xml:space="preserve">
+        <value>Système interface statut processus bonjour information {0}</value>
+    </data>
+    <data name="Entry0496" xml:space="preserve">
+        <value>Application processus message</value>
+    </data>
+    <data name="Entry0497" xml:space="preserve">
+        <value>Message bienvenue bouton avertissement</value>
+    </data>
+    <data name="Entry0498" xml:space="preserve">
+        <value>{0} Dialogue bienvenue système utilisateur processus</value>
+    </data>
+    <data name="Entry0499" xml:space="preserve">
+        <value>Menu fenêtre processus bouton interface</value>
+    </data>
+    <data name="Entry0500" xml:space="preserve">
+        <value>Avertissement statut</value>
+    </data>
+    <data name="Entry0501" xml:space="preserve">
+        <value>{1} {0} Interface dialogue bienvenue avertissement erreur statut {2}</value>
+    </data>
+    <data name="Entry0502" xml:space="preserve">
+        <value>Bouton application bonjour</value>
+    </data>
+    <data name="Entry0503" xml:space="preserve">
+        <value>Utilisateur système données barre</value>
+    </data>
+    <data name="Entry0504" xml:space="preserve">
+        <value>Erreur avertissement</value>
+    </data>
+    <data name="Entry0505" xml:space="preserve">
+        <value>Menu processus bouton message</value>
+    </data>
+    <data name="Entry0506" xml:space="preserve">
+        <value>Dialogue barre</value>
+    </data>
+    <data name="Entry0507" xml:space="preserve">
+        <value>Monde barre processus données avertissement</value>
+    </data>
+    <data name="Entry0508" xml:space="preserve">
+        <value>{1} {0} Succès message interface fenêtre {2} {3}</value>
+    </data>
+    <data name="Entry0509" xml:space="preserve">
+        <value>Bienvenue avertissement erreur</value>
+    </data>
+    <data name="Entry0510" xml:space="preserve">
+        <value>{3} {2} {1} {0} Interface bouton avertissement</value>
+    </data>
+    <data name="Entry0511" xml:space="preserve">
+        <value>Interface bonjour succès utilisateur information erreur</value>
+    </data>
+    <data name="Entry0512" xml:space="preserve">
+        <value>{1} Utilisateur interface monde {0}</value>
+    </data>
+    <data name="Entry0513" xml:space="preserve">
+        <value>Bienvenue statut</value>
+    </data>
+    <data name="Entry0514" xml:space="preserve">
+        <value>{1} Système menu utilisateur {0} {2}</value>
+    </data>
+    <data name="Entry0515" xml:space="preserve">
+        <value>Fenêtre information bouton avertissement bonjour</value>
+    </data>
+    <data name="Entry0516" xml:space="preserve">
+        <value>Bienvenue barre processus succès fenêtre</value>
+    </data>
+    <data name="Entry0517" xml:space="preserve">
+        <value>{3} {1} {0} Message avertissement bouton menu système erreur {2}</value>
+    </data>
+    <data name="Entry0518" xml:space="preserve">
+        <value>Message données système menu interface</value>
+    </data>
+    <data name="Entry0519" xml:space="preserve">
+        <value>{0} Succès interface {1} {2}</value>
+    </data>
+    <data name="Entry0520" xml:space="preserve">
+        <value>Avertissement données dialogue utilisateur barre bienvenue</value>
+    </data>
+    <data name="Entry0521" xml:space="preserve">
+        <value>Avertissement bonjour application statut barre bienvenue</value>
+    </data>
+    <data name="Entry0522" xml:space="preserve">
+        <value>Information menu erreur bonjour succès</value>
+    </data>
+    <data name="Entry0523" xml:space="preserve">
+        <value>{2} {1} {0} Bouton avertissement système fenêtre monde bienvenue</value>
+    </data>
+    <data name="Entry0524" xml:space="preserve">
+        <value>Fenêtre processus succès</value>
+    </data>
+    <data name="Entry0525" xml:space="preserve">
+        <value>Système interface menu barre bienvenue information</value>
+    </data>
+    <data name="Entry0526" xml:space="preserve">
+        <value>Fenêtre avertissement interface bonjour bouton données</value>
+    </data>
+    <data name="Entry0527" xml:space="preserve">
+        <value>Information erreur processus bienvenue bonjour</value>
+    </data>
+    <data name="Entry0528" xml:space="preserve">
+        <value>Menu message</value>
+    </data>
+    <data name="Entry0529" xml:space="preserve">
+        <value>Information interface erreur fenêtre</value>
+    </data>
+    <data name="Entry0530" xml:space="preserve">
+        <value>Application utilisateur données message fenêtre</value>
+    </data>
+    <data name="Entry0531" xml:space="preserve">
+        <value>Menu erreur message dialogue succès</value>
+    </data>
+    <data name="Entry0532" xml:space="preserve">
+        <value>Processus monde</value>
+    </data>
+    <data name="Entry0533" xml:space="preserve">
+        <value>Fenêtre interface succès système {0} {1}</value>
+    </data>
+    <data name="Entry0534" xml:space="preserve">
+        <value>Message interface</value>
+    </data>
+    <data name="Entry0535" xml:space="preserve">
+        <value>Avertissement processus</value>
+    </data>
+    <data name="Entry0536" xml:space="preserve">
+        <value>Processus bienvenue données information application</value>
+    </data>
+    <data name="Entry0537" xml:space="preserve">
+        <value>Données dialogue système bonjour</value>
+    </data>
+    <data name="Entry0538" xml:space="preserve">
+        <value>Données dialogue information fenêtre processus</value>
+    </data>
+    <data name="Entry0539" xml:space="preserve">
+        <value>Barre utilisateur monde données erreur interface</value>
+    </data>
+    <data name="Entry0540" xml:space="preserve">
+        <value>Barre bonjour bienvenue données application utilisateur</value>
+    </data>
+    <data name="Entry0541" xml:space="preserve">
+        <value>Système menu information message utilisateur bonjour</value>
+    </data>
+    <data name="Entry0542" xml:space="preserve">
+        <value>{3} {1} {0} Statut message données information {2}</value>
+    </data>
+    <data name="Entry0543" xml:space="preserve">
+        <value>Avertissement données message bienvenue utilisateur</value>
+    </data>
+    <data name="Entry0544" xml:space="preserve">
+        <value>Dialogue erreur message statut utilisateur</value>
+    </data>
+    <data name="Entry0545" xml:space="preserve">
+        <value>Bonjour dialogue système menu barre interface</value>
+    </data>
+    <data name="Entry0546" xml:space="preserve">
+        <value>Monde barre système utilisateur bouton dialogue</value>
+    </data>
+    <data name="Entry0547" xml:space="preserve">
+        <value>Bouton monde avertissement succès fenêtre erreur</value>
+    </data>
+    <data name="Entry0548" xml:space="preserve">
+        <value>{3} {1} Succès utilisateur application barre {0} {2}</value>
+    </data>
+    <data name="Entry0549" xml:space="preserve">
+        <value>Données statut</value>
+    </data>
+    <data name="Entry0550" xml:space="preserve">
+        <value>Système monde données menu application</value>
+    </data>
+    <data name="Entry0551" xml:space="preserve">
+        <value>Fenêtre erreur</value>
+    </data>
+    <data name="Entry0552" xml:space="preserve">
+        <value>{2} {1} Message erreur {0}</value>
+    </data>
+    <data name="Entry0553" xml:space="preserve">
+        <value>Succès système</value>
+    </data>
+    <data name="Entry0554" xml:space="preserve">
+        <value>{1} Interface processus bienvenue menu dialogue {0}</value>
+    </data>
+    <data name="Entry0555" xml:space="preserve">
+        <value>Bienvenue avertissement message monde</value>
+    </data>
+    <data name="Entry0556" xml:space="preserve">
+        <value>{1} Bonjour monde statut dialogue bouton {0} {2}</value>
+    </data>
+    <data name="Entry0557" xml:space="preserve">
+        <value>Menu succès message</value>
+    </data>
+    <data name="Entry0558" xml:space="preserve">
+        <value>Processus dialogue</value>
+    </data>
+    <data name="Entry0559" xml:space="preserve">
+        <value>Succès statut dialogue application monde</value>
+    </data>
+    <data name="Entry0560" xml:space="preserve">
+        <value>Application interface message information utilisateur système</value>
+    </data>
+    <data name="Entry0561" xml:space="preserve">
+        <value>{1} {0} Bouton succès barre</value>
+    </data>
+    <data name="Entry0562" xml:space="preserve">
+        <value>{0} Données fenêtre système menu processus</value>
+    </data>
+    <data name="Entry0563" xml:space="preserve">
+        <value>Utilisateur erreur fenêtre</value>
+    </data>
+    <data name="Entry0564" xml:space="preserve">
+        <value>Processus utilisateur succès</value>
+    </data>
+    <data name="Entry0565" xml:space="preserve">
+        <value>Dialogue bienvenue utilisateur bonjour</value>
+    </data>
+    <data name="Entry0566" xml:space="preserve">
+        <value>{2} {1} Dialogue processus information bouton interface {0}</value>
+    </data>
+    <data name="Entry0567" xml:space="preserve">
+        <value>Bienvenue processus</value>
+    </data>
+    <data name="Entry0568" xml:space="preserve">
+        <value>Bouton processus</value>
+    </data>
+    <data name="Entry0569" xml:space="preserve">
+        <value>Interface barre données système</value>
+    </data>
+    <data name="Entry0570" xml:space="preserve">
+        <value>{1} {0} Processus bonjour monde système interface message {2}</value>
+    </data>
+    <data name="Entry0571" xml:space="preserve">
+        <value>Données menu</value>
+    </data>
+    <data name="Entry0572" xml:space="preserve">
+        <value>Interface succès erreur</value>
+    </data>
+    <data name="Entry0573" xml:space="preserve">
+        <value>Fenêtre bienvenue menu avertissement processus</value>
+    </data>
+    <data name="Entry0574" xml:space="preserve">
+        <value>Monde utilisateur avertissement données bonjour</value>
+    </data>
+    <data name="Entry0575" xml:space="preserve">
+        <value>Bouton monde information avertissement processus message</value>
+    </data>
+    <data name="Entry0576" xml:space="preserve">
+        <value>Interface message bonjour succès statut barre</value>
+    </data>
+    <data name="Entry0577" xml:space="preserve">
+        <value>Statut dialogue utilisateur</value>
+    </data>
+    <data name="Entry0578" xml:space="preserve">
+        <value>Application succès fenêtre processus message</value>
+    </data>
+    <data name="Entry0579" xml:space="preserve">
+        <value>Dialogue interface</value>
+    </data>
+    <data name="Entry0580" xml:space="preserve">
+        <value>Données menu</value>
+    </data>
+    <data name="Entry0581" xml:space="preserve">
+        <value>Utilisateur succès</value>
+    </data>
+    <data name="Entry0582" xml:space="preserve">
+        <value>Bonjour données bienvenue application interface barre</value>
+    </data>
+    <data name="Entry0583" xml:space="preserve">
+        <value>Application utilisateur bienvenue</value>
+    </data>
+    <data name="Entry0584" xml:space="preserve">
+        <value>Avertissement bienvenue bouton erreur</value>
+    </data>
+    <data name="Entry0585" xml:space="preserve">
+        <value>Information menu application fenêtre</value>
+    </data>
+    <data name="Entry0586" xml:space="preserve">
+        <value>Interface bonjour dialogue fenêtre bouton</value>
+    </data>
+    <data name="Entry0587" xml:space="preserve">
+        <value>Bonjour données</value>
+    </data>
+    <data name="Entry0588" xml:space="preserve">
+        <value>{0} Erreur bouton menu bienvenue bonjour {1}</value>
+    </data>
+    <data name="Entry0589" xml:space="preserve">
+        <value>Erreur message fenêtre</value>
+    </data>
+    <data name="Entry0590" xml:space="preserve">
+        <value>Fenêtre erreur bonjour processus barre utilisateur</value>
+    </data>
+    <data name="Entry0591" xml:space="preserve">
+        <value>Application erreur utilisateur bouton message</value>
+    </data>
+    <data name="Entry0592" xml:space="preserve">
+        <value>Message erreur</value>
+    </data>
+    <data name="Entry0593" xml:space="preserve">
+        <value>{2} {1} {0} Dialogue bienvenue fenêtre monde interface</value>
+    </data>
+    <data name="Entry0594" xml:space="preserve">
+        <value>Avertissement monde</value>
+    </data>
+    <data name="Entry0595" xml:space="preserve">
+        <value>Menu message système</value>
+    </data>
+    <data name="Entry0596" xml:space="preserve">
+        <value>Données système</value>
+    </data>
+    <data name="Entry0597" xml:space="preserve">
+        <value>Erreur données menu avertissement succès</value>
+    </data>
+    <data name="Entry0598" xml:space="preserve">
+        <value>Système message processus bonjour erreur</value>
+    </data>
+    <data name="Entry0599" xml:space="preserve">
+        <value>Bienvenue fenêtre bonjour interface menu</value>
+    </data>
+    <data name="Entry0600" xml:space="preserve">
+        <value>Avertissement bienvenue information bouton erreur application</value>
+    </data>
+    <data name="Entry0601" xml:space="preserve">
+        <value>Statut menu avertissement</value>
+    </data>
+    <data name="Entry0602" xml:space="preserve">
+        <value>Statut processus monde données bonjour barre</value>
+    </data>
+    <data name="Entry0603" xml:space="preserve">
+        <value>Système menu fenêtre application avertissement utilisateur {0}</value>
+    </data>
+    <data name="Entry0604" xml:space="preserve">
+        <value>Barre bienvenue fenêtre interface</value>
+    </data>
+    <data name="Entry0605" xml:space="preserve">
+        <value>{1} {0} Application monde bonjour données avertissement</value>
+    </data>
+    <data name="Entry0606" xml:space="preserve">
+        <value>Bonjour système</value>
+    </data>
+    <data name="Entry0607" xml:space="preserve">
+        <value>Monde barre système bouton</value>
+    </data>
+    <data name="Entry0608" xml:space="preserve">
+        <value>Interface statut menu bonjour</value>
+    </data>
+    <data name="Entry0609" xml:space="preserve">
+        <value>Bonjour bienvenue succès interface dialogue avertissement</value>
+    </data>
+    <data name="Entry0610" xml:space="preserve">
+        <value>Erreur fenêtre avertissement données application</value>
+    </data>
+    <data name="Entry0611" xml:space="preserve">
+        <value>Erreur système statut</value>
+    </data>
+    <data name="Entry0612" xml:space="preserve">
+        <value>{1} Bouton interface monde {0}</value>
+    </data>
+    <data name="Entry0613" xml:space="preserve">
+        <value>Menu interface bienvenue barre</value>
+    </data>
+    <data name="Entry0614" xml:space="preserve">
+        <value>Utilisateur bonjour {0}</value>
+    </data>
+    <data name="Entry0615" xml:space="preserve">
+        <value>Statut menu processus succès</value>
+    </data>
+    <data name="Entry0616" xml:space="preserve">
+        <value>Interface fenêtre bonjour</value>
+    </data>
+    <data name="Entry0617" xml:space="preserve">
+        <value>Statut fenêtre processus</value>
+    </data>
+    <data name="Entry0618" xml:space="preserve">
+        <value>Bouton bienvenue erreur information système bonjour {0}</value>
+    </data>
+    <data name="Entry0619" xml:space="preserve">
+        <value>Avertissement message erreur statut monde</value>
+    </data>
+    <data name="Entry0620" xml:space="preserve">
+        <value>Application erreur message fenêtre monde</value>
+    </data>
+    <data name="Entry0621" xml:space="preserve">
+        <value>Message application statut</value>
+    </data>
+    <data name="Entry0622" xml:space="preserve">
+        <value>{2} Processus bonjour bienvenue {0} {1} {3}</value>
+    </data>
+    <data name="Entry0623" xml:space="preserve">
+        <value>Interface statut application utilisateur système erreur</value>
+    </data>
+    <data name="Entry0624" xml:space="preserve">
+        <value>Bouton fenêtre menu information dialogue</value>
+    </data>
+    <data name="Entry0625" xml:space="preserve">
+        <value>Dialogue système</value>
+    </data>
+    <data name="Entry0626" xml:space="preserve">
+        <value>Barre avertissement</value>
+    </data>
+    <data name="Entry0627" xml:space="preserve">
+        <value>Processus fenêtre</value>
+    </data>
+    <data name="Entry0628" xml:space="preserve">
+        <value>Application utilisateur barre monde dialogue</value>
+    </data>
+    <data name="Entry0629" xml:space="preserve">
+        <value>Processus application interface bonjour information barre</value>
+    </data>
+    <data name="Entry0630" xml:space="preserve">
+        <value>Utilisateur bienvenue barre</value>
+    </data>
+    <data name="Entry0631" xml:space="preserve">
+        <value>Statut application interface bonjour</value>
+    </data>
+    <data name="Entry0632" xml:space="preserve">
+        <value>Avertissement statut information fenêtre</value>
+    </data>
+    <data name="Entry0633" xml:space="preserve">
+        <value>Système menu dialogue</value>
+    </data>
+    <data name="Entry0634" xml:space="preserve">
+        <value>Processus information données</value>
+    </data>
+    <data name="Entry0635" xml:space="preserve">
+        <value>Information utilisateur application bienvenue</value>
+    </data>
+    <data name="Entry0636" xml:space="preserve">
+        <value>Dialogue interface information monde utilisateur</value>
+    </data>
+    <data name="Entry0637" xml:space="preserve">
+        <value>Application processus avertissement données interface menu</value>
+    </data>
+    <data name="Entry0638" xml:space="preserve">
+        <value>Bonjour bienvenue fenêtre</value>
+    </data>
+    <data name="Entry0639" xml:space="preserve">
+        <value>Processus information</value>
+    </data>
+    <data name="Entry0640" xml:space="preserve">
+        <value>Fenêtre message bouton processus utilisateur</value>
+    </data>
+    <data name="Entry0641" xml:space="preserve">
+        <value>Monde application barre message statut succès</value>
+    </data>
+    <data name="Entry0642" xml:space="preserve">
+        <value>{2} {1} {0} Données avertissement utilisateur {3}</value>
+    </data>
+    <data name="Entry0643" xml:space="preserve">
+        <value>Avertissement interface information utilisateur</value>
+    </data>
+    <data name="Entry0644" xml:space="preserve">
+        <value>Application statut</value>
+    </data>
+    <data name="Entry0645" xml:space="preserve">
+        <value>Bonjour menu</value>
+    </data>
+    <data name="Entry0646" xml:space="preserve">
+        <value>Menu dialogue</value>
+    </data>
+    <data name="Entry0647" xml:space="preserve">
+        <value>Fenêtre monde statut dialogue</value>
+    </data>
+    <data name="Entry0648" xml:space="preserve">
+        <value>Erreur information données</value>
+    </data>
+    <data name="Entry0649" xml:space="preserve">
+        <value>{1} {0} Avertissement application erreur monde système</value>
+    </data>
+    <data name="Entry0650" xml:space="preserve">
+        <value>Processus utilisateur statut</value>
+    </data>
+    <data name="Entry0651" xml:space="preserve">
+        <value>Système application données succès</value>
+    </data>
+    <data name="Entry0652" xml:space="preserve">
+        <value>Utilisateur succès bouton dialogue information</value>
+    </data>
+    <data name="Entry0653" xml:space="preserve">
+        <value>Système message statut processus bienvenue</value>
+    </data>
+    <data name="Entry0654" xml:space="preserve">
+        <value>Succès bonjour information</value>
+    </data>
+    <data name="Entry0655" xml:space="preserve">
+        <value>Succès bienvenue barre</value>
+    </data>
+    <data name="Entry0656" xml:space="preserve">
+        <value>Barre information processus statut menu données</value>
+    </data>
+    <data name="Entry0657" xml:space="preserve">
+        <value>{2} {1} Bienvenue interface succès {0}</value>
+    </data>
+    <data name="Entry0658" xml:space="preserve">
+        <value>Bonjour menu processus</value>
+    </data>
+    <data name="Entry0659" xml:space="preserve">
+        <value>Bienvenue bouton statut interface</value>
+    </data>
+    <data name="Entry0660" xml:space="preserve">
+        <value>{2} {1} Menu utilisateur fenêtre {0}</value>
+    </data>
+    <data name="Entry0661" xml:space="preserve">
+        <value>Bonjour message données avertissement application système</value>
+    </data>
+    <data name="Entry0662" xml:space="preserve">
+        <value>{2} {1} {0} Message système erreur monde statut succès</value>
+    </data>
+    <data name="Entry0663" xml:space="preserve">
+        <value>Message données</value>
+    </data>
+    <data name="Entry0664" xml:space="preserve">
+        <value>{1} Données utilisateur bouton information système erreur {0}</value>
+    </data>
+    <data name="Entry0665" xml:space="preserve">
+        <value>{0} Message application bienvenue bouton dialogue</value>
+    </data>
+    <data name="Entry0666" xml:space="preserve">
+        <value>Monde bouton</value>
+    </data>
+    <data name="Entry0667" xml:space="preserve">
+        <value>Succès bonjour interface menu processus</value>
+    </data>
+    <data name="Entry0668" xml:space="preserve">
+        <value>Avertissement bonjour erreur statut bienvenue bouton</value>
+    </data>
+    <data name="Entry0669" xml:space="preserve">
+        <value>Fenêtre processus barre</value>
+    </data>
+    <data name="Entry0670" xml:space="preserve">
+        <value>Information bonjour</value>
+    </data>
+    <data name="Entry0671" xml:space="preserve">
+        <value>Processus système</value>
+    </data>
+    <data name="Entry0672" xml:space="preserve">
+        <value>{2} Système statut bonjour succès données processus {0} {1} {3}</value>
+    </data>
+    <data name="Entry0673" xml:space="preserve">
+        <value>Erreur processus interface {0} {1} {2}</value>
+    </data>
+    <data name="Entry0674" xml:space="preserve">
+        <value>Application utilisateur</value>
+    </data>
+    <data name="Entry0675" xml:space="preserve">
+        <value>Barre processus erreur application statut</value>
+    </data>
+    <data name="Entry0676" xml:space="preserve">
+        <value>{2} Processus statut information bienvenue {0} {1}</value>
+    </data>
+    <data name="Entry0677" xml:space="preserve">
+        <value>{0} Processus information avertissement succès menu utilisateur</value>
+    </data>
+    <data name="Entry0678" xml:space="preserve">
+        <value>Fenêtre erreur bonjour</value>
+    </data>
+    <data name="Entry0679" xml:space="preserve">
+        <value>Barre message bonjour information dialogue</value>
+    </data>
+    <data name="Entry0680" xml:space="preserve">
+        <value>Dialogue barre</value>
+    </data>
+    <data name="Entry0681" xml:space="preserve">
+        <value>Monde barre fenêtre</value>
+    </data>
+    <data name="Entry0682" xml:space="preserve">
+        <value>Bonjour barre bouton dialogue message</value>
+    </data>
+    <data name="Entry0683" xml:space="preserve">
+        <value>Monde fenêtre bienvenue utilisateur succès bouton</value>
+    </data>
+    <data name="Entry0684" xml:space="preserve">
+        <value>Données application utilisateur</value>
+    </data>
+    <data name="Entry0685" xml:space="preserve">
+        <value>Monde fenêtre bonjour application message</value>
+    </data>
+    <data name="Entry0686" xml:space="preserve">
+        <value>Information statut monde fenêtre données menu</value>
+    </data>
+    <data name="Entry0687" xml:space="preserve">
+        <value>Fenêtre avertissement monde information processus système</value>
+    </data>
+    <data name="Entry0688" xml:space="preserve">
+        <value>{3} {2} {1} {0} Application avertissement utilisateur fenêtre</value>
+    </data>
+    <data name="Entry0689" xml:space="preserve">
+        <value>Erreur utilisateur bienvenue menu succès</value>
+    </data>
+    <data name="Entry0690" xml:space="preserve">
+        <value>Fenêtre barre</value>
+    </data>
+    <data name="Entry0691" xml:space="preserve">
+        <value>Données bouton utilisateur interface bienvenue application</value>
+    </data>
+    <data name="Entry0692" xml:space="preserve">
+        <value>Système barre bienvenue monde succès</value>
+    </data>
+    <data name="Entry0693" xml:space="preserve">
+        <value>Données bonjour</value>
+    </data>
+    <data name="Entry0694" xml:space="preserve">
+        <value>{2} {1} Données fenêtre avertissement processus {0}</value>
+    </data>
+    <data name="Entry0695" xml:space="preserve">
+        <value>Information interface fenêtre</value>
+    </data>
+    <data name="Entry0696" xml:space="preserve">
+        <value>Information erreur message succès données statut</value>
+    </data>
+    <data name="Entry0697" xml:space="preserve">
+        <value>Dialogue barre erreur processus application utilisateur</value>
+    </data>
+    <data name="Entry0698" xml:space="preserve">
+        <value>{2} Bienvenue menu interface succès {0} {1}</value>
+    </data>
+    <data name="Entry0699" xml:space="preserve">
+        <value>Fenêtre message système information barre utilisateur</value>
+    </data>
+    <data name="Entry0700" xml:space="preserve">
+        <value>{0} Bienvenue monde {1} {2}</value>
+    </data>
+    <data name="Entry0701" xml:space="preserve">
+        <value>Erreur information barre données monde</value>
+    </data>
+    <data name="Entry0702" xml:space="preserve">
+        <value>Bonjour erreur</value>
+    </data>
+    <data name="Entry0703" xml:space="preserve">
+        <value>Données dialogue bonjour utilisateur succès monde</value>
+    </data>
+    <data name="Entry0704" xml:space="preserve">
+        <value>Avertissement barre statut monde bonjour dialogue</value>
+    </data>
+    <data name="Entry0705" xml:space="preserve">
+        <value>Erreur fenêtre dialogue application avertissement processus</value>
+    </data>
+    <data name="Entry0706" xml:space="preserve">
+        <value>Message bienvenue monde erreur</value>
+    </data>
+    <data name="Entry0707" xml:space="preserve">
+        <value>Succès fenêtre avertissement utilisateur erreur bouton</value>
+    </data>
+    <data name="Entry0708" xml:space="preserve">
+        <value>Message succès fenêtre dialogue</value>
+    </data>
+    <data name="Entry0709" xml:space="preserve">
+        <value>Dialogue statut message succès barre</value>
+    </data>
+    <data name="Entry0710" xml:space="preserve">
+        <value>{0} Erreur information succès interface dialogue monde {1}</value>
+    </data>
+    <data name="Entry0711" xml:space="preserve">
+        <value>Information avertissement système barre fenêtre application</value>
+    </data>
+    <data name="Entry0712" xml:space="preserve">
+        <value>Menu succès avertissement erreur</value>
+    </data>
+    <data name="Entry0713" xml:space="preserve">
+        <value>{1} {0} Processus système utilisateur bouton {2}</value>
+    </data>
+    <data name="Entry0714" xml:space="preserve">
+        <value>Dialogue utilisateur avertissement erreur barre</value>
+    </data>
+    <data name="Entry0715" xml:space="preserve">
+        <value>Application bonjour message statut</value>
+    </data>
+    <data name="Entry0716" xml:space="preserve">
+        <value>Interface données processus succès</value>
+    </data>
+    <data name="Entry0717" xml:space="preserve">
+        <value>Information avertissement application bonjour succès</value>
+    </data>
+    <data name="Entry0718" xml:space="preserve">
+        <value>Fenêtre statut</value>
+    </data>
+    <data name="Entry0719" xml:space="preserve">
+        <value>Fenêtre erreur processus interface</value>
+    </data>
+    <data name="Entry0720" xml:space="preserve">
+        <value>Menu succès</value>
+    </data>
+    <data name="Entry0721" xml:space="preserve">
+        <value>Monde processus bouton barre message bonjour</value>
+    </data>
+    <data name="Entry0722" xml:space="preserve">
+        <value>Information interface système application</value>
+    </data>
+    <data name="Entry0723" xml:space="preserve">
+        <value>Système erreur</value>
+    </data>
+    <data name="Entry0724" xml:space="preserve">
+        <value>Succès avertissement statut bienvenue</value>
+    </data>
+    <data name="Entry0725" xml:space="preserve">
+        <value>Application information</value>
+    </data>
+    <data name="Entry0726" xml:space="preserve">
+        <value>Barre statut menu utilisateur message application</value>
+    </data>
+    <data name="Entry0727" xml:space="preserve">
+        <value>Succès bouton bonjour utilisateur données menu</value>
+    </data>
+    <data name="Entry0728" xml:space="preserve">
+        <value>Statut système utilisateur bouton données message</value>
+    </data>
+    <data name="Entry0729" xml:space="preserve">
+        <value>Information avertissement interface système</value>
+    </data>
+    <data name="Entry0730" xml:space="preserve">
+        <value>Bienvenue message bouton processus bonjour</value>
+    </data>
+    <data name="Entry0731" xml:space="preserve">
+        <value>Message barre statut processus menu</value>
+    </data>
+    <data name="Entry0732" xml:space="preserve">
+        <value>Données information bouton monde</value>
+    </data>
+    <data name="Entry0733" xml:space="preserve">
+        <value>Bonjour message avertissement information</value>
+    </data>
+    <data name="Entry0734" xml:space="preserve">
+        <value>{3} {2} {1} Système message processus dialogue avertissement application {0}</value>
+    </data>
+    <data name="Entry0735" xml:space="preserve">
+        <value>Message monde fenêtre information menu bonjour</value>
+    </data>
+    <data name="Entry0736" xml:space="preserve">
+        <value>Application menu système fenêtre bienvenue information</value>
+    </data>
+    <data name="Entry0737" xml:space="preserve">
+        <value>Succès bouton message utilisateur interface bonjour</value>
+    </data>
+    <data name="Entry0738" xml:space="preserve">
+        <value>Données menu utilisateur processus interface</value>
+    </data>
+    <data name="Entry0739" xml:space="preserve">
+        <value>Monde information bienvenue bouton utilisateur erreur</value>
+    </data>
+    <data name="Entry0740" xml:space="preserve">
+        <value>Barre bouton</value>
+    </data>
+    <data name="Entry0741" xml:space="preserve">
+        <value>{1} {0} Erreur système</value>
+    </data>
+    <data name="Entry0742" xml:space="preserve">
+        <value>{0} Bienvenue barre bonjour application</value>
+    </data>
+    <data name="Entry0743" xml:space="preserve">
+        <value>{2} Fenêtre menu processus barre {0} {1}</value>
+    </data>
+    <data name="Entry0744" xml:space="preserve">
+        <value>Bienvenue fenêtre utilisateur avertissement menu</value>
+    </data>
+    <data name="Entry0745" xml:space="preserve">
+        <value>{0} Menu fenêtre système utilisateur application barre {1}</value>
+    </data>
+    <data name="Entry0746" xml:space="preserve">
+        <value>Interface menu monde</value>
+    </data>
+    <data name="Entry0747" xml:space="preserve">
+        <value>Menu interface statut</value>
+    </data>
+    <data name="Entry0748" xml:space="preserve">
+        <value>{3} {2} {1} Système message données barre {0}</value>
+    </data>
+    <data name="Entry0749" xml:space="preserve">
+        <value>{2} {1} {0} Statut bonjour application {3}</value>
+    </data>
+    <data name="Entry0750" xml:space="preserve">
+        <value>Utilisateur application monde dialogue système statut</value>
+    </data>
+    <data name="Entry0751" xml:space="preserve">
+        <value>Statut dialogue interface</value>
+    </data>
+    <data name="Entry0752" xml:space="preserve">
+        <value>Avertissement menu</value>
+    </data>
+    <data name="Entry0753" xml:space="preserve">
+        <value>Interface avertissement système dialogue processus monde</value>
+    </data>
+    <data name="Entry0754" xml:space="preserve">
+        <value>Barre système utilisateur</value>
+    </data>
+    <data name="Entry0755" xml:space="preserve">
+        <value>Information données bouton erreur</value>
+    </data>
+    <data name="Entry0756" xml:space="preserve">
+        <value>{1} {0} Données message</value>
+    </data>
+    <data name="Entry0757" xml:space="preserve">
+        <value>Système bienvenue</value>
+    </data>
+    <data name="Entry0758" xml:space="preserve">
+        <value>Système bouton application interface erreur statut</value>
+    </data>
+    <data name="Entry0759" xml:space="preserve">
+        <value>Bouton application interface utilisateur</value>
+    </data>
+    <data name="Entry0760" xml:space="preserve">
+        <value>Statut fenêtre application</value>
+    </data>
+    <data name="Entry0761" xml:space="preserve">
+        <value>Message menu statut système bienvenue succès</value>
+    </data>
+    <data name="Entry0762" xml:space="preserve">
+        <value>Succès message données monde utilisateur</value>
+    </data>
+    <data name="Entry0763" xml:space="preserve">
+        <value>Bonjour monde avertissement dialogue système information</value>
+    </data>
+    <data name="Entry0764" xml:space="preserve">
+        <value>Succès information processus</value>
+    </data>
+    <data name="Entry0765" xml:space="preserve">
+        <value>Erreur utilisateur information</value>
+    </data>
+    <data name="Entry0766" xml:space="preserve">
+        <value>Utilisateur fenêtre</value>
+    </data>
+    <data name="Entry0767" xml:space="preserve">
+        <value>Monde information message succès</value>
+    </data>
+    <data name="Entry0768" xml:space="preserve">
+        <value>Erreur monde message processus</value>
+    </data>
+    <data name="Entry0769" xml:space="preserve">
+        <value>Utilisateur bienvenue</value>
+    </data>
+    <data name="Entry0770" xml:space="preserve">
+        <value>Données dialogue interface succès</value>
+    </data>
+    <data name="Entry0771" xml:space="preserve">
+        <value>Monde processus</value>
+    </data>
+    <data name="Entry0772" xml:space="preserve">
+        <value>Dialogue barre menu</value>
+    </data>
+    <data name="Entry0773" xml:space="preserve">
+        <value>Information système interface</value>
+    </data>
+    <data name="Entry0774" xml:space="preserve">
+        <value>Succès avertissement monde application processus</value>
+    </data>
+    <data name="Entry0775" xml:space="preserve">
+        <value>{1} Barre monde menu {0} {2} {3}</value>
+    </data>
+    <data name="Entry0776" xml:space="preserve">
+        <value>Bonjour monde utilisateur barre fenêtre</value>
+    </data>
+    <data name="Entry0777" xml:space="preserve">
+        <value>Bonjour menu</value>
+    </data>
+    <data name="Entry0778" xml:space="preserve">
+        <value>{0} Données application bonjour information interface {1} {2}</value>
+    </data>
+    <data name="Entry0779" xml:space="preserve">
+        <value>Système message succès bonjour application fenêtre</value>
+    </data>
+    <data name="Entry0780" xml:space="preserve">
+        <value>Information application interface fenêtre barre monde</value>
+    </data>
+    <data name="Entry0781" xml:space="preserve">
+        <value>Bienvenue erreur processus fenêtre barre</value>
+    </data>
+    <data name="Entry0782" xml:space="preserve">
+        <value>Application bonjour bouton dialogue</value>
+    </data>
+    <data name="Entry0783" xml:space="preserve">
+        <value>Application bouton fenêtre données</value>
+    </data>
+    <data name="Entry0784" xml:space="preserve">
+        <value>{3} {2} {1} {0} Interface processus</value>
+    </data>
+    <data name="Entry0785" xml:space="preserve">
+        <value>Information dialogue bouton succès</value>
+    </data>
+    <data name="Entry0786" xml:space="preserve">
+        <value>{1} Système application utilisateur dialogue monde {0}</value>
+    </data>
+    <data name="Entry0787" xml:space="preserve">
+        <value>Barre données application</value>
+    </data>
+    <data name="Entry0788" xml:space="preserve">
+        <value>Données dialogue monde menu</value>
+    </data>
+    <data name="Entry0789" xml:space="preserve">
+        <value>Fenêtre menu statut avertissement monde</value>
+    </data>
+    <data name="Entry0790" xml:space="preserve">
+        <value>Application dialogue données fenêtre information</value>
+    </data>
+    <data name="Entry0791" xml:space="preserve">
+        <value>{1} Message bienvenue menu {0}</value>
+    </data>
+    <data name="Entry0792" xml:space="preserve">
+        <value>Utilisateur application avertissement message bouton données</value>
+    </data>
+    <data name="Entry0793" xml:space="preserve">
+        <value>Avertissement bouton dialogue application information succès</value>
+    </data>
+    <data name="Entry0794" xml:space="preserve">
+        <value>{0} Message système processus</value>
+    </data>
+    <data name="Entry0795" xml:space="preserve">
+        <value>Statut barre</value>
+    </data>
+    <data name="Entry0796" xml:space="preserve">
+        <value>Utilisateur information monde</value>
+    </data>
+    <data name="Entry0797" xml:space="preserve">
+        <value>Avertissement bouton</value>
+    </data>
+    <data name="Entry0798" xml:space="preserve">
+        <value>{1} Système avertissement monde bonjour application bouton {0}</value>
+    </data>
+    <data name="Entry0799" xml:space="preserve">
+        <value>Fenêtre erreur menu</value>
+    </data>
+    <data name="Entry0800" xml:space="preserve">
+        <value>Bonjour avertissement processus succès utilisateur menu</value>
+    </data>
+    <data name="Entry0801" xml:space="preserve">
+        <value>{0} Bienvenue données système</value>
+    </data>
+    <data name="Entry0802" xml:space="preserve">
+        <value>Fenêtre processus</value>
+    </data>
+    <data name="Entry0803" xml:space="preserve">
+        <value>Avertissement dialogue barre message menu monde</value>
+    </data>
+    <data name="Entry0804" xml:space="preserve">
+        <value>Statut barre bienvenue système</value>
+    </data>
+    <data name="Entry0805" xml:space="preserve">
+        <value>Bouton barre erreur</value>
+    </data>
+    <data name="Entry0806" xml:space="preserve">
+        <value>Menu succès message application bienvenue</value>
+    </data>
+    <data name="Entry0807" xml:space="preserve">
+        <value>{0} Bouton bienvenue monde</value>
+    </data>
+    <data name="Entry0808" xml:space="preserve">
+        <value>{2} {1} Données interface barre message statut {0} {3}</value>
+    </data>
+    <data name="Entry0809" xml:space="preserve">
+        <value>Fenêtre bouton message dialogue</value>
+    </data>
+    <data name="Entry0810" xml:space="preserve">
+        <value>Information fenêtre bonjour succès application</value>
+    </data>
+    <data name="Entry0811" xml:space="preserve">
+        <value>Avertissement données message</value>
+    </data>
+    <data name="Entry0812" xml:space="preserve">
+        <value>Utilisateur succès système données information</value>
+    </data>
+    <data name="Entry0813" xml:space="preserve">
+        <value>{0} Utilisateur interface message {1}</value>
+    </data>
+    <data name="Entry0814" xml:space="preserve">
+        <value>Dialogue statut menu</value>
+    </data>
+    <data name="Entry0815" xml:space="preserve">
+        <value>Bonjour message avertissement</value>
+    </data>
+    <data name="Entry0816" xml:space="preserve">
+        <value>Statut avertissement interface application</value>
+    </data>
+    <data name="Entry0817" xml:space="preserve">
+        <value>{2} {1} Fenêtre statut {0}</value>
+    </data>
+    <data name="Entry0818" xml:space="preserve">
+        <value>Système processus message monde</value>
+    </data>
+    <data name="Entry0819" xml:space="preserve">
+        <value>Système données information bonjour</value>
+    </data>
+    <data name="Entry0820" xml:space="preserve">
+        <value>Statut avertissement système message</value>
+    </data>
+    <data name="Entry0821" xml:space="preserve">
+        <value>Menu utilisateur</value>
+    </data>
+    <data name="Entry0822" xml:space="preserve">
+        <value>Barre interface application utilisateur</value>
+    </data>
+    <data name="Entry0823" xml:space="preserve">
+        <value>Application information utilisateur bouton dialogue</value>
+    </data>
+    <data name="Entry0824" xml:space="preserve">
+        <value>Dialogue message application fenêtre processus</value>
+    </data>
+    <data name="Entry0825" xml:space="preserve">
+        <value>Succès monde utilisateur dialogue application bonjour</value>
+    </data>
+    <data name="Entry0826" xml:space="preserve">
+        <value>Message processus application statut</value>
+    </data>
+    <data name="Entry0827" xml:space="preserve">
+        <value>Avertissement bouton</value>
+    </data>
+    <data name="Entry0828" xml:space="preserve">
+        <value>Bonjour interface</value>
+    </data>
+    <data name="Entry0829" xml:space="preserve">
+        <value>{1} {0} Processus fenêtre</value>
+    </data>
+    <data name="Entry0830" xml:space="preserve">
+        <value>Application menu fenêtre bouton</value>
+    </data>
+    <data name="Entry0831" xml:space="preserve">
+        <value>Données information fenêtre erreur {0}</value>
+    </data>
+    <data name="Entry0832" xml:space="preserve">
+        <value>Statut système menu</value>
+    </data>
+    <data name="Entry0833" xml:space="preserve">
+        <value>Interface barre</value>
+    </data>
+    <data name="Entry0834" xml:space="preserve">
+        <value>Menu monde données barre message erreur</value>
+    </data>
+    <data name="Entry0835" xml:space="preserve">
+        <value>Barre interface succès avertissement</value>
+    </data>
+    <data name="Entry0836" xml:space="preserve">
+        <value>Processus bouton statut bienvenue message {0}</value>
+    </data>
+    <data name="Entry0837" xml:space="preserve">
+        <value>Monde données message utilisateur menu bonjour</value>
+    </data>
+    <data name="Entry0838" xml:space="preserve">
+        <value>Message menu barre bonjour</value>
+    </data>
+    <data name="Entry0839" xml:space="preserve">
+        <value>Système menu utilisateur avertissement</value>
+    </data>
+    <data name="Entry0840" xml:space="preserve">
+        <value>Interface fenêtre statut</value>
+    </data>
+    <data name="Entry0841" xml:space="preserve">
+        <value>{1} {0} Fenêtre statut {2}</value>
+    </data>
+    <data name="Entry0842" xml:space="preserve">
+        <value>Message fenêtre application monde menu</value>
+    </data>
+    <data name="Entry0843" xml:space="preserve">
+        <value>Bonjour menu bouton</value>
+    </data>
+    <data name="Entry0844" xml:space="preserve">
+        <value>Avertissement message barre</value>
+    </data>
+    <data name="Entry0845" xml:space="preserve">
+        <value>{2} {1} {0} Information bouton</value>
+    </data>
+    <data name="Entry0846" xml:space="preserve">
+        <value>Système bienvenue dialogue</value>
+    </data>
+    <data name="Entry0847" xml:space="preserve">
+        <value>Avertissement bienvenue bonjour processus message</value>
+    </data>
+    <data name="Entry0848" xml:space="preserve">
+        <value>Monde données fenêtre bonjour avertissement</value>
+    </data>
+    <data name="Entry0849" xml:space="preserve">
+        <value>Dialogue succès avertissement bonjour</value>
+    </data>
+    <data name="Entry0850" xml:space="preserve">
+        <value>Interface succès</value>
+    </data>
+    <data name="Entry0851" xml:space="preserve">
+        <value>{1} Avertissement interface système message processus statut {0} {2} {3}</value>
+    </data>
+    <data name="Entry0852" xml:space="preserve">
+        <value>{2} {1} {0} Statut données</value>
+    </data>
+    <data name="Entry0853" xml:space="preserve">
+        <value>Monde succès barre</value>
+    </data>
+    <data name="Entry0854" xml:space="preserve">
+        <value>Système monde succès processus menu</value>
+    </data>
+    <data name="Entry0855" xml:space="preserve">
+        <value>Statut interface</value>
+    </data>
+    <data name="Entry0856" xml:space="preserve">
+        <value>Menu statut information</value>
+    </data>
+    <data name="Entry0857" xml:space="preserve">
+        <value>Fenêtre monde barre message dialogue bouton</value>
+    </data>
+    <data name="Entry0858" xml:space="preserve">
+        <value>Barre bienvenue statut bonjour utilisateur données</value>
+    </data>
+    <data name="Entry0859" xml:space="preserve">
+        <value>{1} {0} Processus bienvenue dialogue avertissement application monde {2}</value>
+    </data>
+    <data name="Entry0860" xml:space="preserve">
+        <value>Interface monde barre succès</value>
+    </data>
+    <data name="Entry0861" xml:space="preserve">
+        <value>{0} Données barre {1}</value>
+    </data>
+    <data name="Entry0862" xml:space="preserve">
+        <value>{0} Fenêtre monde interface information système</value>
+    </data>
+    <data name="Entry0863" xml:space="preserve">
+        <value>{1} {0} Menu monde bienvenue erreur information</value>
+    </data>
+    <data name="Entry0864" xml:space="preserve">
+        <value>Interface barre succès message</value>
+    </data>
+    <data name="Entry0865" xml:space="preserve">
+        <value>Message bouton barre statut</value>
+    </data>
+    <data name="Entry0866" xml:space="preserve">
+        <value>Bouton bonjour utilisateur menu avertissement</value>
+    </data>
+    <data name="Entry0867" xml:space="preserve">
+        <value>Statut erreur bouton menu système</value>
+    </data>
+    <data name="Entry0868" xml:space="preserve">
+        <value>Menu application utilisateur barre</value>
+    </data>
+    <data name="Entry0869" xml:space="preserve">
+        <value>Succès menu</value>
+    </data>
+    <data name="Entry0870" xml:space="preserve">
+        <value>Bouton interface barre fenêtre</value>
+    </data>
+    <data name="Entry0871" xml:space="preserve">
+        <value>Données utilisateur statut</value>
+    </data>
+    <data name="Entry0872" xml:space="preserve">
+        <value>{1} Erreur bonjour {0}</value>
+    </data>
+    <data name="Entry0873" xml:space="preserve">
+        <value>{3} {2} {0} Application interface fenêtre monde {1}</value>
+    </data>
+    <data name="Entry0874" xml:space="preserve">
+        <value>Bienvenue menu données statut message</value>
+    </data>
+    <data name="Entry0875" xml:space="preserve">
+        <value>Bienvenue données dialogue statut information message {0} {1}</value>
+    </data>
+    <data name="Entry0876" xml:space="preserve">
+        <value>{0} Interface statut</value>
+    </data>
+    <data name="Entry0877" xml:space="preserve">
+        <value>{0} Avertissement statut bienvenue bouton application barre {1} {2}</value>
+    </data>
+    <data name="Entry0878" xml:space="preserve">
+        <value>Message information bienvenue dialogue avertissement</value>
+    </data>
+    <data name="Entry0879" xml:space="preserve">
+        <value>Système information application statut barre</value>
+    </data>
+    <data name="Entry0880" xml:space="preserve">
+        <value>Erreur monde processus fenêtre</value>
+    </data>
+    <data name="Entry0881" xml:space="preserve">
+        <value>Erreur bouton processus succès</value>
+    </data>
+    <data name="Entry0882" xml:space="preserve">
+        <value>Succès bienvenue statut système menu bouton</value>
+    </data>
+    <data name="Entry0883" xml:space="preserve">
+        <value>Données menu barre message bonjour</value>
+    </data>
+    <data name="Entry0884" xml:space="preserve">
+        <value>Bouton avertissement</value>
+    </data>
+    <data name="Entry0885" xml:space="preserve">
+        <value>Information dialogue</value>
+    </data>
+    <data name="Entry0886" xml:space="preserve">
+        <value>Application monde information erreur</value>
+    </data>
+    <data name="Entry0887" xml:space="preserve">
+        <value>{2} Message statut erreur utilisateur avertissement bouton {0} {1}</value>
+    </data>
+    <data name="Entry0888" xml:space="preserve">
+        <value>Système application utilisateur</value>
+    </data>
+    <data name="Entry0889" xml:space="preserve">
+        <value>{1} Barre bouton fenêtre avertissement dialogue {0} {2} {3}</value>
+    </data>
+    <data name="Entry0890" xml:space="preserve">
+        <value>Message barre données succès</value>
+    </data>
+    <data name="Entry0891" xml:space="preserve">
+        <value>Processus bouton menu</value>
+    </data>
+    <data name="Entry0892" xml:space="preserve">
+        <value>Monde dialogue erreur application</value>
+    </data>
+    <data name="Entry0893" xml:space="preserve">
+        <value>Monde dialogue bouton</value>
+    </data>
+    <data name="Entry0894" xml:space="preserve">
+        <value>{1} Bienvenue menu bonjour succès information système {0}</value>
+    </data>
+    <data name="Entry0895" xml:space="preserve">
+        <value>Bonjour erreur dialogue système bouton monde</value>
+    </data>
+    <data name="Entry0896" xml:space="preserve">
+        <value>Processus fenêtre interface barre information</value>
+    </data>
+    <data name="Entry0897" xml:space="preserve">
+        <value>Utilisateur dialogue interface</value>
+    </data>
+    <data name="Entry0898" xml:space="preserve">
+        <value>Dialogue message avertissement</value>
+    </data>
+    <data name="Entry0899" xml:space="preserve">
+        <value>Barre utilisateur avertissement</value>
+    </data>
+    <data name="Entry0900" xml:space="preserve">
+        <value>Processus message application avertissement système erreur</value>
+    </data>
+    <data name="Entry0901" xml:space="preserve">
+        <value>Succès statut processus information</value>
+    </data>
+    <data name="Entry0902" xml:space="preserve">
+        <value>Bonjour fenêtre statut données</value>
+    </data>
+    <data name="Entry0903" xml:space="preserve">
+        <value>Succès données système application</value>
+    </data>
+    <data name="Entry0904" xml:space="preserve">
+        <value>{0} Message information application</value>
+    </data>
+    <data name="Entry0905" xml:space="preserve">
+        <value>Avertissement fenêtre données processus</value>
+    </data>
+    <data name="Entry0906" xml:space="preserve">
+        <value>Données monde processus</value>
+    </data>
+    <data name="Entry0907" xml:space="preserve">
+        <value>Information bouton statut menu message utilisateur</value>
+    </data>
+    <data name="Entry0908" xml:space="preserve">
+        <value>{1} Données système bonjour message interface {0}</value>
+    </data>
+    <data name="Entry0909" xml:space="preserve">
+        <value>Avertissement monde application</value>
+    </data>
+    <data name="Entry0910" xml:space="preserve">
+        <value>Interface processus erreur données application message</value>
+    </data>
+    <data name="Entry0911" xml:space="preserve">
+        <value>Interface succès</value>
+    </data>
+    <data name="Entry0912" xml:space="preserve">
+        <value>Bienvenue processus</value>
+    </data>
+    <data name="Entry0913" xml:space="preserve">
+        <value>Bouton message monde bienvenue utilisateur</value>
+    </data>
+    <data name="Entry0914" xml:space="preserve">
+        <value>{1} {0} Application fenêtre</value>
+    </data>
+    <data name="Entry0915" xml:space="preserve">
+        <value>Système message</value>
+    </data>
+    <data name="Entry0916" xml:space="preserve">
+        <value>Avertissement système monde interface</value>
+    </data>
+    <data name="Entry0917" xml:space="preserve">
+        <value>Utilisateur message bienvenue</value>
+    </data>
+    <data name="Entry0918" xml:space="preserve">
+        <value>Menu données</value>
+    </data>
+    <data name="Entry0919" xml:space="preserve">
+        <value>Avertissement fenêtre bonjour</value>
+    </data>
+    <data name="Entry0920" xml:space="preserve">
+        <value>Message succès menu monde système bienvenue</value>
+    </data>
+    <data name="Entry0921" xml:space="preserve">
+        <value>Processus message application erreur données succès {0} {1}</value>
+    </data>
+    <data name="Entry0922" xml:space="preserve">
+        <value>{2} {1} {0} Interface bienvenue application utilisateur menu</value>
+    </data>
+    <data name="Entry0923" xml:space="preserve">
+        <value>{1} Menu statut application système {0}</value>
+    </data>
+    <data name="Entry0924" xml:space="preserve">
+        <value>Statut succès message utilisateur processus données</value>
+    </data>
+    <data name="Entry0925" xml:space="preserve">
+        <value>Monde bouton données barre information</value>
+    </data>
+    <data name="Entry0926" xml:space="preserve">
+        <value>Information erreur</value>
+    </data>
+    <data name="Entry0927" xml:space="preserve">
+        <value>Système bonjour fenêtre</value>
+    </data>
+    <data name="Entry0928" xml:space="preserve">
+        <value>Processus bonjour application {0}</value>
+    </data>
+    <data name="Entry0929" xml:space="preserve">
+        <value>Utilisateur menu dialogue</value>
+    </data>
+    <data name="Entry0930" xml:space="preserve">
+        <value>Statut information fenêtre dialogue bienvenue application</value>
+    </data>
+    <data name="Entry0931" xml:space="preserve">
+        <value>Monde dialogue</value>
+    </data>
+    <data name="Entry0932" xml:space="preserve">
+        <value>{1} {0} Dialogue avertissement</value>
+    </data>
+    <data name="Entry0933" xml:space="preserve">
+        <value>Système données succès bouton monde bonjour</value>
+    </data>
+    <data name="Entry0934" xml:space="preserve">
+        <value>Avertissement barre données message bienvenue menu</value>
+    </data>
+    <data name="Entry0935" xml:space="preserve">
+        <value>Succès application message erreur bonjour bienvenue</value>
+    </data>
+    <data name="Entry0936" xml:space="preserve">
+        <value>Utilisateur succès {0}</value>
+    </data>
+    <data name="Entry0937" xml:space="preserve">
+        <value>{0} Dialogue système message statut données erreur {1} {2} {3}</value>
+    </data>
+    <data name="Entry0938" xml:space="preserve">
+        <value>{1} Système application bienvenue {0} {2} {3}</value>
+    </data>
+    <data name="Entry0939" xml:space="preserve">
+        <value>Système bonjour processus</value>
+    </data>
+    <data name="Entry0940" xml:space="preserve">
+        <value>Bonjour système données</value>
+    </data>
+    <data name="Entry0941" xml:space="preserve">
+        <value>Utilisateur statut</value>
+    </data>
+    <data name="Entry0942" xml:space="preserve">
+        <value>Interface application bouton bonjour</value>
+    </data>
+    <data name="Entry0943" xml:space="preserve">
+        <value>Système application monde avertissement fenêtre</value>
+    </data>
+    <data name="Entry0944" xml:space="preserve">
+        <value>Processus menu statut</value>
+    </data>
+    <data name="Entry0945" xml:space="preserve">
+        <value>{1} Barre fenêtre message bienvenue {0}</value>
+    </data>
+    <data name="Entry0946" xml:space="preserve">
+        <value>Information dialogue processus message succès utilisateur</value>
+    </data>
+    <data name="Entry0947" xml:space="preserve">
+        <value>Processus monde barre</value>
+    </data>
+    <data name="Entry0948" xml:space="preserve">
+        <value>Données monde information interface</value>
+    </data>
+    <data name="Entry0949" xml:space="preserve">
+        <value>Dialogue succès</value>
+    </data>
+    <data name="Entry0950" xml:space="preserve">
+        <value>Bouton application barre bienvenue</value>
+    </data>
+    <data name="Entry0951" xml:space="preserve">
+        <value>Avertissement dialogue système</value>
+    </data>
+    <data name="Entry0952" xml:space="preserve">
+        <value>Application menu</value>
+    </data>
+    <data name="Entry0953" xml:space="preserve">
+        <value>Erreur bonjour fenêtre application processus message</value>
+    </data>
+    <data name="Entry0954" xml:space="preserve">
+        <value>Monde erreur interface avertissement dialogue utilisateur</value>
+    </data>
+    <data name="Entry0955" xml:space="preserve">
+        <value>Bouton bonjour barre dialogue bienvenue application</value>
+    </data>
+    <data name="Entry0956" xml:space="preserve">
+        <value>{3} {2} {1} Système erreur fenêtre succès {0}</value>
+    </data>
+    <data name="Entry0957" xml:space="preserve">
+        <value>{3} {0} Système dialogue {1} {2}</value>
+    </data>
+    <data name="Entry0958" xml:space="preserve">
+        <value>Utilisateur bienvenue menu application bouton</value>
+    </data>
+    <data name="Entry0959" xml:space="preserve">
+        <value>Bonjour données bouton dialogue statut information</value>
+    </data>
+    <data name="Entry0960" xml:space="preserve">
+        <value>Statut information utilisateur</value>
+    </data>
+    <data name="Entry0961" xml:space="preserve">
+        <value>Erreur succès fenêtre processus message</value>
+    </data>
+    <data name="Entry0962" xml:space="preserve">
+        <value>{1} Monde avertissement bouton utilisateur bienvenue {0}</value>
+    </data>
+    <data name="Entry0963" xml:space="preserve">
+        <value>Interface menu application erreur données</value>
+    </data>
+    <data name="Entry0964" xml:space="preserve">
+        <value>Monde bonjour bouton données statut</value>
+    </data>
+    <data name="Entry0965" xml:space="preserve">
+        <value>Processus statut barre monde avertissement message</value>
+    </data>
+    <data name="Entry0966" xml:space="preserve">
+        <value>Succès dialogue bonjour données utilisateur</value>
+    </data>
+    <data name="Entry0967" xml:space="preserve">
+        <value>Processus fenêtre données information statut</value>
+    </data>
+    <data name="Entry0968" xml:space="preserve">
+        <value>Système bienvenue utilisateur interface</value>
+    </data>
+    <data name="Entry0969" xml:space="preserve">
+        <value>Erreur système bouton bienvenue</value>
+    </data>
+    <data name="Entry0970" xml:space="preserve">
+        <value>Données bienvenue menu bouton message bonjour</value>
+    </data>
+    <data name="Entry0971" xml:space="preserve">
+        <value>Monde système erreur application message statut</value>
+    </data>
+    <data name="Entry0972" xml:space="preserve">
+        <value>Message information avertissement menu barre bonjour</value>
+    </data>
+    <data name="Entry0973" xml:space="preserve">
+        <value>Monde dialogue processus</value>
+    </data>
+    <data name="Entry0974" xml:space="preserve">
+        <value>Interface application erreur statut</value>
+    </data>
+    <data name="Entry0975" xml:space="preserve">
+        <value>{0} Succès avertissement erreur</value>
+    </data>
+    <data name="Entry0976" xml:space="preserve">
+        <value>Bouton bonjour menu processus système bienvenue</value>
+    </data>
+    <data name="Entry0977" xml:space="preserve">
+        <value>{3} {2} {0} Données bouton avertissement bonjour statut processus {1}</value>
+    </data>
+    <data name="Entry0978" xml:space="preserve">
+        <value>Fenêtre données application message</value>
+    </data>
+    <data name="Entry0979" xml:space="preserve">
+        <value>Bonjour bouton succès utilisateur interface</value>
+    </data>
+    <data name="Entry0980" xml:space="preserve">
+        <value>Bienvenue monde données bonjour succès information</value>
+    </data>
+    <data name="Entry0981" xml:space="preserve">
+        <value>Bonjour succès système menu bienvenue</value>
+    </data>
+    <data name="Entry0982" xml:space="preserve">
+        <value>Interface message bienvenue bonjour menu</value>
+    </data>
+    <data name="Entry0983" xml:space="preserve">
+        <value>Fenêtre système application statut dialogue</value>
+    </data>
+    <data name="Entry0984" xml:space="preserve">
+        <value>Information message système bonjour fenêtre bouton</value>
+    </data>
+    <data name="Entry0985" xml:space="preserve">
+        <value>Données succès bonjour information interface</value>
+    </data>
+    <data name="Entry0986" xml:space="preserve">
+        <value>Application bonjour interface</value>
+    </data>
+    <data name="Entry0987" xml:space="preserve">
+        <value>Statut fenêtre</value>
+    </data>
+    <data name="Entry0988" xml:space="preserve">
+        <value>{3} {1} {0} Succès bonjour {2}</value>
+    </data>
+    <data name="Entry0989" xml:space="preserve">
+        <value>Fenêtre processus avertissement</value>
+    </data>
+    <data name="Entry0990" xml:space="preserve">
+        <value>Application système bonjour</value>
+    </data>
+    <data name="Entry0991" xml:space="preserve">
+        <value>Système processus utilisateur interface statut barre</value>
+    </data>
+    <data name="Entry0992" xml:space="preserve">
+        <value>Statut erreur bienvenue fenêtre monde</value>
+    </data>
+    <data name="Entry0993" xml:space="preserve">
+        <value>{2} Information fenêtre bouton monde dialogue {0} {1}</value>
+    </data>
+    <data name="Entry0994" xml:space="preserve">
+        <value>Monde interface bouton</value>
+    </data>
+    <data name="Entry0995" xml:space="preserve">
+        <value>Processus avertissement fenêtre message bonjour interface {0}</value>
+    </data>
+    <data name="Entry0996" xml:space="preserve">
+        <value>{0} Monde système menu succès application {1}</value>
+    </data>
+    <data name="Entry0997" xml:space="preserve">
+        <value>Monde données dialogue bouton</value>
+    </data>
+    <data name="Entry0998" xml:space="preserve">
+        <value>Système succès</value>
+    </data>
+    <data name="Entry0999" xml:space="preserve">
+        <value>{1} {0} Message application bouton {2}</value>
+    </data>
+    <data name="Entry1000" xml:space="preserve">
+        <value>Succès données dialogue système processus barre</value>
+    </data>
+</root>
